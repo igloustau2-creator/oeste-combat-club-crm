@@ -15,7 +15,7 @@ export default async function Insights() {
   const cls = (a: { classes: number }[]) => a.reduce((x, y) => x + y.classes, 0);
   const unA = un.filter(x => !x.is_minor), unM = un.filter(x => x.is_minor);
   const a = fun.all;
-  const who = (id: number, name: string | null) => <Link href={`/contacts/${id}`}>{name || id}</Link>;
+  const who = (id: number, name: string | null) => <><Link href={`/contacts/${id}`}>{name || id}</Link> <span className="muted">#{id}</span></>;
   const none = (cols: number) => <tr><td colSpan={cols} className="muted">{F.L('Nobody right now.', 'Nadie ahora mismo.')}</td></tr>;
 
   const riskT = (

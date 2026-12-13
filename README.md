@@ -13,13 +13,14 @@ The gym hears about the same person from five places. The front desk bills them 
 
 | Tab | What staff see |
 |---|---|
-| Contacts | Everyone, with stage, who can be messaged and last activity. Each profile shows the timeline, consent per channel and the source rows behind it. |
+| Contacts | Everyone, with their contact ID, stage, who can be messaged and last activity. Each profile shows the timeline, consent per channel and the source rows behind it. |
 | Segments | Audiences stored as rules, counted live, with the consent floor applied. Export to CSV or copy for Google Sheets. |
 | Data quality | Usable email, consent, merged duplicates, unresolved rows, no activity in 24 months, reachable on no channel. Every figure has its denominator. |
 | Matching | The review queue (name + city matches are never merged without a person), the five matching rules, and an accuracy check. |
 | Insights | Trial funnel, drop-off risk, no-shows, busiest classes. |
 | Activity | Every staff action, with undo. The manager can restore the initial load. |
 | Rules | How each derived field is calculated, and the tables behind the CRM. |
+| Database | Every table in the browser, page by page and searchable: the five raw sources exactly as received, and every table the CRM builds from them. Manager and front desk only, because it shows emails and phones. |
 
 ## Data model
 

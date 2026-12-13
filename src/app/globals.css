@@ -287,3 +287,4 @@ details>summary{list-style:revert}
 .crmmain details.more{border-top:1px solid var(--line)}
 .strip .seg button[aria-pressed=true]{background:#fff;color:var(--blk)}
 .pickrow .menu.on>summary{border-color:var(--line)}.pickrow .menu[open]>summary{border-color:var(--ink)}
+.crmmain .dbtable td,.crmmain .dbtable th{font-size:13px}

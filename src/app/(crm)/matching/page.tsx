@@ -65,7 +65,7 @@ export default async function Matching() {
             const names = x.contacts.map(y => { const cc = w.byId[C.rootOf(w.st, y)]; return { y, name: cc?.name || String(y) }; });
             return (
               <tr key={x.review_id}>
-                <td title={names.map(n => n.name).join(' / ') + (R.pii && x.basis ? ' · ' + x.basis : '')}>{names.map((n, i) => <span key={n.y}>{i > 0 && <span className="muted"> / </span>}<Link href={`/contacts/${n.y}`}>{n.name}</Link></span>)}</td>
+                <td title={names.map(n => n.name + ' #' + n.y).join(' / ') + (R.pii && x.basis ? ' · ' + x.basis : '')}>{names.map((n, i) => <span key={n.y}>{i > 0 && <span className="muted"> / </span>}<Link href={`/contacts/${n.y}`}>{n.name}</Link> <span className="muted">#{n.y}</span></span>)}</td>
                 <td title={F.REASON()[x.reason] || x.reason}>{F.REASON()[x.reason] || x.reason}</td>
                 <td>{x.status === 'open'
                   ? R.decide && <span className="row" style={{ gap: 6, flexWrap: 'nowrap' }}><ActionButton action={approveReview.bind(null, x.review_id)} label={F.L('Same', 'Misma')} title={F.L('Same person: merge', 'Misma persona: fusionar')} /><ActionButton action={rejectReview.bind(null, x.review_id)} label={F.L('Different', 'Distintas')} title={F.L('Different people: keep apart', 'Personas distintas: separar')} /></span>

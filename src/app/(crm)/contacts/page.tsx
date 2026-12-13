@@ -60,14 +60,16 @@ export default async function Contacts({ searchParams }: PageProps<'/contacts'>)
       <div className="scroll">
         <table className="stack">
           <colgroup>
-            <col style={{ width: '26%' }} />
-            <col style={{ width: pii ? '28%' : '22%' }} />
+            <col style={{ width: '7%' }} />
+            <col style={{ width: '23%' }} />
+            <col style={{ width: pii ? '24%' : '22%' }} />
             <col style={{ width: '12%' }} />
             {pii ? <col style={{ width: '14%' }} /> : <col style={{ width: '14%' }} />}
             <col style={{ width: '12%' }} />
             {pii && <col style={{ width: '8%' }} />}
           </colgroup>
           <thead><tr>
+            <th>ID</th>
             <th>{F.L('Name', 'Nombre')}</th>
             <th>{pii ? F.L('Email or phone', 'Email o teléfono') : F.L('Discipline', 'Disciplina')}</th>
             <th>{F.L('Stage', 'Etapa')}</th>
@@ -78,6 +80,7 @@ export default async function Contacts({ searchParams }: PageProps<'/contacts'>)
           <tbody>
             {shown.map(c => (
               <tr key={c.contact_id}>
+                <td className="muted">{c.contact_id}</td>
                 <td title={c.name || ''}><Link href={`/contacts/${c.contact_id}`}>{c.name || F.L('No usable name', 'Sin nombre válido')}</Link>{c.in_review && <span className="tag">{F.L('review', 'revisar')}</span>}{c.is_minor && <span className="tag">{F.L('minor', 'menor')}</span>}</td>
                 <td title={pii ? c.email || c.phone || '' : ''}>{pii ? c.email || c.phone || '—' : c.top_discipline || '—'}</td>
                 <td>{F.LC()[c.lifecycle]}</td>
@@ -86,7 +89,7 @@ export default async function Contacts({ searchParams }: PageProps<'/contacts'>)
                 {pii && <td className="num">{c.spend ? F.eur(c.spend) : '—'}</td>}
               </tr>
             ))}
-            {!shown.length && <tr><td colSpan={6} className="empty">{F.L('No contact matches these filters.', 'Ningún contacto cumple estos filtros.')}</td></tr>}
+            {!shown.length && <tr><td colSpan={7} className="empty">{F.L('No contact matches these filters.', 'Ningún contacto cumple estos filtros.')}</td></tr>}
           </tbody>
         </table>
       </div>

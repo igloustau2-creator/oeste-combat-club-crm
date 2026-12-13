@@ -232,6 +232,14 @@ create table if not exists crm_state (
 );
 insert into crm_state (id) values (true) on conflict do nothing;
 
+-- Fingerprint of the source files the initial load came from. When the exports are replaced by a
+-- corrected set, db-setup reloads every raw table from scratch instead of mixing old and new rows.
+create table if not exists load_meta (
+  id        boolean primary key default true check (id),
+  data_hash text,
+  loaded_at timestamptz not null default now()
+);
+
 -- ======================================================================
 -- VIEWS: the data-quality panel's queries, runnable in the SQL editor
 -- ======================================================================
@@ -313,7 +321,7 @@ union all select 'reachable_on_no_channel', (select count(*)::int from v where n
 do $$ declare t text; begin
   foreach t in array array['src_billing','src_web_leads','src_app_bookings','src_walk_ins','src_social_dms','contact','contact_source_link',
     'merge_log','review_item','resolution_run','contact_identifier','interaction','consent_event','segment',
-    'staff_action','audit_label','crm_state'] loop
+    'staff_action','audit_label','crm_state','load_meta'] loop
     execute format('alter table %I enable row level security', t);
   end loop;
 end $$;

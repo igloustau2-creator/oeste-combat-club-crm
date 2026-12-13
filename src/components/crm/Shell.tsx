@@ -38,7 +38,7 @@ export async function Nav() {
   const [role, lang] = await Promise.all([getRole(), getLang()]);
   if (!role) return null;
   const F = fmtr(lang);
-  const names: Record<string, string> = { contacts: F.L('Contacts', 'Contactos'), segments: F.L('Segments', 'Segmentos'), quality: F.L('Data quality', 'Calidad del dato'), matching: F.L('Matching', 'Identidades'), insights: F.L('Insights', 'Análisis'), activity: F.L('Activity', 'Actividad'), rules: F.L('Rules', 'Reglas') };
+  const names: Record<string, string> = { contacts: F.L('Contacts', 'Contactos'), segments: F.L('Segments', 'Segmentos'), quality: F.L('Data quality', 'Calidad del dato'), matching: F.L('Matching', 'Identidades'), insights: F.L('Insights', 'Análisis'), activity: F.L('Activity', 'Actividad'), rules: F.L('Rules', 'Reglas'), database: F.L('Database', 'Base de datos') };
   return (
     <nav className="crmnav" aria-label="CRM">
       <NavLinks links={ROLES[role].views.map(v => ({ href: '/' + v, label: names[v] }))} />

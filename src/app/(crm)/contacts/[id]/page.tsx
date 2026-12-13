@@ -50,7 +50,7 @@ export default async function Profile({ params }: PageProps<'/contacts/[id]'>) {
       <div className="grid g2" style={{ alignItems: 'start' }}>
         <div>
           <div className="row" style={{ gap: 8, marginBottom: 6 }}>
-            <span className="muted">{F.L('Contact', 'Contacto')} {id}</span><LifecycleBadge l={c.lifecycle} F={F} />
+            <span className="muted">{F.L('Contact ID', 'ID de contacto')} <b>{id}</b></span><LifecycleBadge l={c.lifecycle} F={F} />
             {c.in_review && <span className="b warn">{F.L('waiting for review', 'pendiente de revisión')}</span>}
             {c.is_minor && <span className="b">{F.L('minor', 'menor')}</span>}
           </div>
