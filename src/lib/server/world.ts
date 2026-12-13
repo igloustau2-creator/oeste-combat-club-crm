@@ -1,5 +1,6 @@
 import 'server-only';
 import { cache } from 'react';
+import { io } from 'next/cache';
 import * as C from '../core';
 import { loadState } from '../store';
 import { db, withRetry } from './db';
@@ -24,7 +25,12 @@ export interface World {
 // and a later request waiting on that promise would hang.
 const g = globalThis as unknown as { __occWorld?: World };
 
-export const getWorld = cache((): Promise<World> => withRetry(loadWorld));
+export const getWorld = cache(async (): Promise<World> => {
+  // Tell Next.js that database I/O follows: this keeps it out of any prerender, where opening a
+  // connection (it draws random numbers) is not allowed and the read would never finish.
+  await io();
+  return withRetry(loadWorld);
+});
 
 async function loadWorld(sql: ReturnType<typeof db>): Promise<World> {
   const [{ version }] = await sql`select version from crm_state where id`;
