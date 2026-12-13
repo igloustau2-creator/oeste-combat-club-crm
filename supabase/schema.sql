@@ -35,6 +35,19 @@ create table if not exists src_app_bookings (       -- class booking app: login 
   batch text not null, loaded_at timestamptz not null default now()
 );
 
+create table if not exists src_walk_ins (           -- front-desk sheet for people who drop in without booking
+  visit_id text primary key, fecha text, nombre text, telefono text, email text, interes text,
+  como_nos_conocio text, acepta_whatsapp text, acepta_email text,  -- paper tick boxes: X or blank
+  atendido_por text,
+  batch text not null, loaded_at timestamptz not null default now()
+);
+
+create table if not exists src_social_dms (         -- Instagram / Facebook inbox export: handle, sometimes a phone
+  message_id text primary key, received_at text, platform text, handle text, display_name text,
+  message text, phone_shared text, email_shared text,
+  batch text not null, loaded_at timestamptz not null default now()
+);
+
 -- Raw rows are immutable. The only delete is the manager's "restore the initial load",
 -- which removes whole late/website batches, never edits a row.
 create or replace function forbid_update() returns trigger language plpgsql as $$
@@ -42,7 +55,7 @@ begin
   raise exception 'raw source rows are immutable (%.%)', tg_table_name, tg_op;
 end $$;
 do $$ declare t text; begin
-  foreach t in array array['src_billing','src_web_leads','src_app_bookings'] loop
+  foreach t in array array['src_billing','src_web_leads','src_app_bookings','src_walk_ins','src_social_dms'] loop
     if not exists (select 1 from pg_trigger where tgname = t || '_immutable') then
       execute format('create trigger %I before update on %I for each row execute function forbid_update()', t || '_immutable', t);
     end if;
@@ -70,10 +83,10 @@ create index if not exists contact_merged_into_idx on contact (merged_into);
 -- Source rows never point at a person directly; links are never rewritten (a merge moves the
 -- contact, not the link), which is what makes every merge reversible.
 create table if not exists contact_source_link (
-  source_name   text not null check (source_name in ('billing','web_leads','app_bookings')),
+  source_name   text not null,     -- checked below (contact_source_link_source_name_check)
   source_row_id text not null,
   contact_id    bigint not null references contact(contact_id),  -- contact at link time; follow merged_into
-  match_method  text not null,      -- email_exact | phone_exact | held_<reason> | name_city_pending | unmatched_new
+  match_method  text not null,      -- email_exact | phone_exact | held_<reason> | name_city_pending | handle_exact | unmatched_new
   match_score   numeric(3,2),       -- null where no match was made
   pass          smallint not null check (pass between 1 and 5),
   run_id        bigint not null,
@@ -124,7 +137,7 @@ create table if not exists resolution_run (
 create table if not exists contact_identifier (
   source_name   text not null,
   source_row_id text not null,
-  kind          text not null check (kind in ('email','phone')),
+  kind          text not null,      -- email | phone | handle (social account as platform:handle); checked below
   value_norm    text not null,
   contact_id    bigint not null references contact(contact_id),
   primary key (source_name, source_row_id, kind)
@@ -139,7 +152,7 @@ create table if not exists interaction (
   source_row_id  text not null,
   contact_id     bigint not null references contact(contact_id),
   occurred_at    timestamptz,       -- null when the source date was unreadable (kept, not guessed)
-  type           text not null check (type in ('purchase','trial_request','class','no_show','cancelled')),
+  type           text not null,     -- checked below (interaction_type_check)
   label          text,
   amount_eur     numeric(10,2),
   discipline     text,
@@ -148,6 +161,17 @@ create table if not exists interaction (
   primary key (source_name, source_row_id)
 );
 create index if not exists interaction_contact_idx on interaction (contact_id);
+
+-- Allowed values, re-applied on every run so a database created before walk-ins and social
+-- messages were connected (13 Dec 2026) picks up the new values.
+alter table contact_source_link drop constraint if exists contact_source_link_source_name_check;
+alter table contact_source_link add constraint contact_source_link_source_name_check
+  check (source_name in ('billing','web_leads','app_bookings','walk_ins','social'));
+alter table contact_identifier drop constraint if exists contact_identifier_kind_check;
+alter table contact_identifier add constraint contact_identifier_kind_check check (kind in ('email','phone','handle'));
+alter table interaction drop constraint if exists interaction_type_check;
+alter table interaction add constraint interaction_type_check
+  check (type in ('purchase','trial_request','walk_in','social_message','class','no_show','cancelled'));
 
 -- [D5] consent per channel, as statements; the current state is the latest statement per channel.
 -- An unticked web box is "no statement", not a withdrawal, so it creates no row.
@@ -256,7 +280,7 @@ create or replace view contact_activity_v as
 select r.root_id as contact_id, max(i.occurred_at) as last_activity
 from contact_root_v r
 left join interaction i on i.contact_id = r.contact_id
-  and i.type in ('purchase','trial_request','class') and not i.duplicate_of_content
+  and i.type in ('purchase','trial_request','walk_in','social_message','class') and not i.duplicate_of_content
 group by r.root_id;
 
 -- The six health figures, each with its denominator.
@@ -287,7 +311,7 @@ union all select 'reachable_on_no_channel', (select count(*)::int from v where n
 -- can read nothing directly. The app reads and writes only from server code, through the
 -- DATABASE_URL connection, which is never sent to the browser.
 do $$ declare t text; begin
-  foreach t in array array['src_billing','src_web_leads','src_app_bookings','contact','contact_source_link',
+  foreach t in array array['src_billing','src_web_leads','src_app_bookings','src_walk_ins','src_social_dms','contact','contact_source_link',
     'merge_log','review_item','resolution_run','contact_identifier','interaction','consent_event','segment',
     'staff_action','audit_label','crm_state'] loop
     execute format('alter table %I enable row level security', t);

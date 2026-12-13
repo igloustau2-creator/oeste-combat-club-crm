@@ -9,7 +9,7 @@ import * as C from './core';
 
 type Sql = postgres.Sql | postgres.TransactionSql;
 type Raw = Record<string, string>;
-const TABLE: Record<C.SourceName, string> = { billing: 'src_billing', web_leads: 'src_web_leads', app_bookings: 'src_app_bookings' };
+const TABLE: Record<C.SourceName, string> = { billing: 'src_billing', web_leads: 'src_web_leads', app_bookings: 'src_app_bookings', walk_ins: 'src_walk_ins', social: 'src_social_dms' };
 const META = new Set(['batch', 'loaded_at']);
 
 // ---------------- reading ----------------
@@ -103,6 +103,7 @@ async function persist(sql: Sql, before: Snap, L: Loaded, actor: string) {
       links.push({ source_name: l.source_name, source_row_id: l.source_row_id, contact_id: l.contact_id, match_method: l.match_method, match_score: l.match_score, pass: l.pass, run_id: l.run });
       if (r.email) ids.push({ source_name: r.src, source_row_id: r.id, kind: 'email', value_norm: r.email, contact_id: l.contact_id });
       if (r.phone) ids.push({ source_name: r.src, source_row_id: r.id, kind: 'phone', value_norm: r.phone, contact_id: l.contact_id });
+      if (r.handle) ids.push({ source_name: r.src, source_row_id: r.id, kind: 'handle', value_norm: r.handle, contact_id: l.contact_id });
       const [it] = C.interactionsOf([r]);
       inter.push({ source_name: r.src, source_row_id: r.id, contact_id: l.contact_id, occurred_at: r.date, type: it.type, label: it.label, amount_eur: it.amount, discipline: it.discipline, channel: it.channel, duplicate_of_content: firstWithSig.get(contentSig(r)) !== k });
       for (const e of C.consentOf([r]).events) consent.push({ source_name: r.src, source_row_id: r.id, channel: e.channel, contact_id: l.contact_id, status: e.status, captured_at: e.at });

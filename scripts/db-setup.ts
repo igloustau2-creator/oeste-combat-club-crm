@@ -22,7 +22,17 @@ async function main() {
   await sql.unsafe(fs.readFileSync(path.join(root, 'supabase/schema.sql'), 'utf8'));
   console.log('[db-setup] schema applied');
 
-  const files = { billing: 'src_billing', web_leads: 'src_web_leads', app_bookings: 'src_app_bookings' } as const;
+  // Walk-ins and social messages were connected on 13 Dec 2026. A database matched before that is
+  // matched again from scratch once, so it holds the same result as a fresh load (and as "restore").
+  const [{ n: had }] = await sql`select count(*)::int as n from contact`;
+  const [{ n: walk }] = await sql`select count(*)::int as n from src_walk_ins`;
+  if (had > 0 && walk === 0) {
+    await sql`truncate consent_event, interaction, contact_identifier, contact_source_link, merge_log, review_item, resolution_run, staff_action, contact restart identity`;
+    await sql`update crm_state set version = version + 1, next_contact_id = 1001, next_merge_id = 1, next_review_id = 1, next_run_id = 1 where id`;
+    console.log('[db-setup] new sources connected: matching everything again from scratch');
+  }
+
+  const files = { billing: 'src_billing', web_leads: 'src_web_leads', app_bookings: 'src_app_bookings', walk_ins: 'src_walk_ins', social: 'src_social_dms' } as const;
   for (const [src, f] of Object.entries(files) as [C.SourceName, string][]) {
     const raws = C.parseCSV(fs.readFileSync(path.join(root, 'data', f + '.csv'), 'utf8'));
     const n = await insertRaw(sql, src, raws, 'initial');

@@ -8,7 +8,7 @@ import { ShowMore } from '@/components/crm/ShowMore';
 
 export const metadata = { title: 'Contact · Oeste Combat Club CRM' };
 
-// One person: fields, consent, everything derived, the timeline from all three sources, and the
+// One person: fields, consent, everything derived, the timeline from every source, and the
 // source rows that were resolved into them with the rule that placed each one.
 export default async function Profile({ params }: PageProps<'/contacts/[id]'>) {
   const { R, F, w } = await crm('contacts');

@@ -67,7 +67,7 @@ export async function rerunMatching(): Promise<Result> {
 export async function importDecemberBatch(): Promise<Result> {
   const a = await deciding(); if ('ok' in a) return a;
   const read = (f: string) => C.parseCSV(fs.readFileSync(path.join(process.cwd(), 'data', f), 'utf8'));
-  const c = await S.ingestBatch(db(), a.role, { billing: read('src_billing_batch2.csv'), web_leads: read('src_web_leads_batch2.csv'), app_bookings: read('src_app_bookings_batch2.csv') }, 'dec-2026');
+  const c = await S.ingestBatch(db(), a.role, { billing: read('src_billing_batch2.csv'), web_leads: read('src_web_leads_batch2.csv'), app_bookings: read('src_app_bookings_batch2.csv'), walk_ins: read('src_walk_ins_batch2.csv'), social: read('src_social_dms_batch2.csv') }, 'dec-2026');
   if (!c) return { ok: false, msg: a.L('The December batch is already in.', 'El lote de diciembre ya está cargado.') };
   return done(a.L(`December batch: ${c.p1.rows} on email, ${c.p2.rows} on phone, ${c.p4.rows} to review, ${c.p5.rows} new.`, `Lote de diciembre: ${c.p1.rows} por email, ${c.p2.rows} por teléfono, ${c.p4.rows} a revisión, ${c.p5.rows} nuevos.`));
 }

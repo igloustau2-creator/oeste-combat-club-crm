@@ -6,7 +6,7 @@ import { db } from '@/lib/server/db';
 const TABLES = [
   'contact', 'contact_identifier', 'contact_source_link', 'interaction', 'consent_event',
   'merge_log', 'review_item', 'resolution_run', 'segment', 'staff_action',
-  'src_billing', 'src_web_leads', 'src_app_bookings',
+  'src_billing', 'src_web_leads', 'src_app_bookings', 'src_walk_ins', 'src_social_dms',
 ] as const;
 
 export async function GET() {

@@ -56,7 +56,7 @@ export default async function Quality() {
           <div className="scroll"><table className="stack">
             <thead><tr><th>{F.L('Source', 'Origen')}</th><th>{F.L('Field', 'Campo')}</th><th className="num">{F.L('Usable', 'Válidos')}</th><th className="num">{F.L('Rejected', 'Rechazados')}</th><th className="num">{F.L('Blank', 'Vacíos')}</th></tr></thead>
             <tbody>
-              {Object.entries(NR).flatMap(([s, o]) => ['email', 'phone', 'name', 'city', 'date'].filter(f => s !== 'app_bookings' || (f !== 'email' && f !== 'city')).map(f => (
+              {Object.entries(NR).flatMap(([s, o]) => ['email', 'phone', 'name', 'city', 'date'].filter(f => s === 'billing' || s === 'web_leads' || (f !== 'city' && (s !== 'app_bookings' || f !== 'email'))).map(f => (
                 <tr key={s + f}><td>{F.SRC()[s]}</td><td>{f}</td><td className="num">{F.n(o[f + '_ok'] || 0)} <span className="muted">/ {F.n(o.rows)}</span></td><td className="num">{o[f + '_rejected'] ? <span className="b bad">{F.n(o[f + '_rejected'])}</span> : '0'}</td><td className="num">{F.n(o[f + '_blank'] || 0)}</td></tr>
               )))}
             </tbody>
