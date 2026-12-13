@@ -111,6 +111,19 @@ function prefixCompatible(a: string, b: string): boolean {
 /** First-name guard used by every pass: nicknames first (Álex = Alejandro), then the prefix rule. */
 export const firstCompatible = (a: string, b: string) => prefixCompatible(canonFirst(a), canonFirst(b));
 
+// ---------------- social handle ----------------
+/** "@Sara.MT" on Instagram → "instagram:sara.mt". Only ever compared with handles on the same platform. */
+export function normHandle(platform: unknown, v: unknown): string | null {
+  if (typeof v !== 'string' || typeof platform !== 'string') return null;
+  const h = v.trim().replace(/^@+/, '').toLowerCase();
+  const pl = platform.trim().toLowerCase();
+  if (!h || !pl || !/^[a-z0-9._]{2,30}$/.test(h)) return null;
+  return pl + ':' + h;
+}
+
+/** A tick on a paper form: X, ✓, sí. Blank means the box was left empty: no statement, not a no. */
+export const isTick = (v: unknown) => typeof v === 'string' && /^(x|✓|✔|si|sí|s|yes)$/i.test(v.trim());
+
 // ---------------- date ----------------
 /**
  * dd/mm/yyyy (billing) or ISO with optional time (web, app). Returns "YYYY-MM-DD" or "YYYY-MM-DDTHH:MM".

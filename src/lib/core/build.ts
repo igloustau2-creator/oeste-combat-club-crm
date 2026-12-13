@@ -1,9 +1,11 @@
 // Golden record: from the resolved source rows to one profile per active contact.
 // Every attribute here is derived from source rows; nothing is typed by hand.
-import { AS_OF, days, discipline, isMobile, normAmount, normYesNo } from './normalise';
+import { AS_OF, days, discipline, isMobile, isTick, normAmount, normYesNo } from './normalise';
 import { SOURCES, rootOf, rowOrder, type Row, type SourceName, type State } from './resolve';
 
-export type InteractionType = 'purchase' | 'trial_request' | 'class' | 'no_show' | 'cancelled';
+export type InteractionType = 'purchase' | 'trial_request' | 'class' | 'no_show' | 'cancelled' | 'walk_in' | 'social_message';
+/** Ways a new person first gets in touch: each one starts the trial funnel. */
+export const LEAD_TYPES: InteractionType[] = ['trial_request', 'walk_in', 'social_message'];
 export interface Interaction {
   type: InteractionType; label: string; amount: number | null; discipline: string | null; channel: string | null;
   coach?: string; booked_at?: string; occurred_at: string | null; source_name: SourceName; source_row_id: string; duplicate_of_content: boolean;
@@ -49,6 +51,8 @@ export function interactionsOf(rows: Row[]): Interaction[] {
     let it: Omit<Interaction, 'occurred_at' | 'source_name' | 'source_row_id' | 'duplicate_of_content'>;
     if (r.src === 'billing') it = { type: 'purchase', label: R.plan, amount: normAmount(R.importe_eur), discipline: null, channel: R.metodo };
     else if (r.src === 'web_leads') it = { type: 'trial_request', label: 'Trial request · ' + R.discipline_interest, amount: null, discipline: R.discipline_interest, channel: R.how_heard };
+    else if (r.src === 'walk_ins') it = { type: 'walk_in', label: 'Walk-in · ' + R.interes, amount: null, discipline: R.interes || null, channel: 'walk-in' };
+    else if (r.src === 'social') it = { type: 'social_message', label: (R.platform === 'facebook' ? 'Facebook' : 'Instagram') + ' message', amount: null, discipline: null, channel: R.platform + ' DM' };
     else it = { type: R.status === 'no_show' ? 'no_show' : R.status === 'cancelled' ? 'cancelled' : 'class', label: R.class, amount: null, discipline: discipline(R.class), channel: 'booking app', coach: R.coach, booked_at: R.booked_at };
     // Decision D7: an exact duplicate submission (same source, same content, different id) is one event, not two.
     const sig = r.src + '|' + JSON.stringify({ ...R, [SOURCES[r.src].id]: null });
@@ -59,7 +63,7 @@ export function interactionsOf(rows: Row[]): Interaction[] {
   return out.sort((a, b) => (b.occurred_at || '').localeCompare(a.occurred_at || ''));
 }
 
-/** Consent statements per channel; the latest one wins (D5). An unticked web box is no statement. */
+/** Consent statements per channel; the latest one wins (D5). An unticked web box is no statement. DMs give none. */
 export function consentOf(rows: Row[]): Consent {
   const ev: ConsentEvent[] = [];
   for (const r of rows) {
@@ -72,6 +76,12 @@ export function consentOf(rows: Row[]): Consent {
       if (normYesNo(r.raw.marketing_optin) === true) ev.push({ channel: 'email', status: 'granted', at: r.date, source: r.key });
       if (normYesNo(r.raw.whatsapp_optin) === true) ev.push({ channel: 'whatsapp', status: 'granted', at: r.date, source: r.key });
     }
+    // The walk-in sheet has paper tick boxes: a tick is consent, an empty box is no statement.
+    if (r.src === 'walk_ins') {
+      if (isTick(r.raw.acepta_email)) ev.push({ channel: 'email', status: 'granted', at: r.date, source: r.key });
+      if (isTick(r.raw.acepta_whatsapp)) ev.push({ channel: 'whatsapp', status: 'granted', at: r.date, source: r.key });
+    }
+    // Decision (13 Dec): a social-media message is never consent to marketing, even when it shares a phone.
   }
   ev.sort((a, b) => a.at.localeCompare(b.at));
   const cur: Partial<Record<'email' | 'whatsapp', ConsentEvent>> = {};
@@ -108,7 +118,7 @@ export function build(rows: Row[], st: State): Contact[] {
     const cancels = all.filter(i => i.type === 'cancelled');
     const buys = real.filter(i => i.type === 'purchase');
     const classes = real.filter(i => i.type === 'class');
-    const pref: SourceName[] = ['billing', 'web_leads', 'app_bookings'];
+    const pref: SourceName[] = ['billing', 'web_leads', 'walk_ins', 'app_bookings', 'social'];
     const accents = (r: Row) => (/[À-ſ]/.test(SOURCES[r.src].map(r.raw).name || '') ? 1 : 0);  // keep the spelling that carries more information
     const named = rs.filter(r => r.name).sort((a, b) => b.name!.tokens.length - a.name!.tokens.length || accents(b) - accents(a) || pref.indexOf(a.src) - pref.indexOf(b.src) || (b.date || '').localeCompare(a.date || ''));
     const emails = [...new Set(rs.slice().reverse().map(r => r.email).filter(Boolean) as string[])];
@@ -125,7 +135,7 @@ export function build(rows: Row[], st: State): Contact[] {
     const spend12 = buys.filter(i => days(i.occurred_at!, AS_OF) <= 365).reduce((a, i) => a + (i.amount || 0), 0);
     const disc: Record<string, number> = {};
     classes.forEach(i => { if (i.discipline) disc[i.discipline] = (disc[i.discipline] || 0) + 1; });
-    real.filter(i => i.type === 'trial_request').forEach(i => { if (i.discipline) disc[i.discipline] = disc[i.discipline] || 0; });
+    real.filter(i => LEAD_TYPES.includes(i.type)).forEach(i => { if (i.discipline) disc[i.discipline] = disc[i.discipline] || 0; });
     const wd: Record<string, number> = {};
     classes.forEach(i => { const k = new Date(i.occurred_at!.slice(0, 10) + 'T00:00:00Z').getUTCDay() + '|' + (i.occurred_at!.slice(11, 13) || ''); wd[k] = (wd[k] || 0) + 1; });
     const topSlot = Object.keys(wd).sort((a, b) => wd[b] - wd[a])[0];

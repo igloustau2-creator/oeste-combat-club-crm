@@ -7,7 +7,7 @@ import * as C from '@/lib/core';
 
 const dir = path.resolve(__dirname, '../data');
 const load = (suffix: string, batch: string) =>
-  ([['billing', 'src_billing'], ['web_leads', 'src_web_leads'], ['app_bookings', 'src_app_bookings']] as const)
+  ([['billing', 'src_billing'], ['web_leads', 'src_web_leads'], ['app_bookings', 'src_app_bookings'], ['walk_ins', 'src_walk_ins'], ['social', 'src_social_dms']] as const)
     .flatMap(([s, f]) => C.parseCSV(fs.readFileSync(path.join(dir, f + suffix + '.csv'), 'utf8')).map(r => C.normaliseRow(s, r, batch)));
 const b1 = load('', 'initial');
 const b2 = load('_batch2', 'dec-2026');
@@ -59,12 +59,12 @@ describe('pass counts on the first load (merge_first, D4)', () => {
   const st = C.newState();
   const c = C.resolve(b1, st, { order: 'merge_first' });
   test('matches the recorded counts', () => {
-    expect(c.input).toBe(3120);
-    expect(c.p1).toEqual({ rows: 961, minted: 248, held: 6 });
-    expect(c.p2).toEqual({ rows: 2101, minted: 18, held: 43 });
+    expect(c.input).toBe(3329);
+    expect(c.p1).toEqual({ rows: 981, minted: 252, held: 6 });
+    expect(c.p2).toEqual({ rows: 2183, minted: 54, held: 43 });
     expect(c.p3).toEqual({ merged: 12, rows: 27, review: 0 });
     expect(c.p4).toEqual({ rows: 49, minted: 6, review: 15, pairs: 9 });
-    expect(c.p5).toEqual({ rows: 9, minted: 9 });
+    expect(c.p5).toEqual({ rows: 116, minted: 51, handle: 65 });
   });
   test('the 12 shared-phone merges are the 12 injected "two emails, one phone" people', () => {
     const defects = JSON.parse(fs.readFileSync(path.join(dir, 'defects.json'), 'utf8')).defects;
@@ -113,5 +113,35 @@ describe('consent floor', () => {
     const csv = C.parseCSV(C.exportCSV(r.audience, 'email', 'Reactivation'));
     expect(csv.length).toBe(r.audience.length);
     expect(Object.keys(csv[0] ?? { contact_id: 1, first_name: 1, email: 1, segment: 1 })).toEqual(['contact_id', 'first_name', 'email', 'segment']);
+  });
+});
+
+describe('walk-ins and social media', () => {
+  const st = C.newState();
+  C.resolve(b1, st);
+  const contacts = C.build(b1, st);
+  const of = (key: string) => contacts.find(c => c.rows.some(r => r.key === key))!;
+  test('every message from one account lands on one contact', () => {
+    const byHandle: Record<string, Set<number>> = {};
+    for (const r of b1) if (r.handle) (byHandle[r.handle] ??= new Set()).add(C.rootOf(st, st.links[r.key].contact_id));
+    expect(Object.values(byHandle).every(s => s.size === 1)).toBe(true);
+  });
+  test('a social message is never consent, even with a phone', () => {
+    for (const c of contacts.filter(x => x.sources.every(s => s === 'social'))) {
+      expect(c.consent.events.length).toBe(0);
+      expect(c.reach_any).toBe(false);
+    }
+  });
+  test('a ticked walk-in box is consent, an empty one is no statement', () => {
+    const ticked = b1.find(r => r.src === 'walk_ins' && r.raw.acepta_whatsapp === 'X')!;
+    expect(of(ticked.key).consent.events.some(e => e.source === ticked.key && e.channel === 'whatsapp' && e.status === 'granted')).toBe(true);
+    const blank = b1.find(r => r.src === 'walk_ins' && !r.raw.acepta_whatsapp && !r.raw.acepta_email)!;
+    expect(of(blank.key).consent.events.some(e => e.source === blank.key)).toBe(false);
+  });
+  test('a walk-in with an unreadable phone and no email becomes its own contact', () => {
+    const bad = b1.filter(r => r.src === 'walk_ins' && !r.phone && !r.email);
+    const defects = JSON.parse(fs.readFileSync(path.join(dir, 'defects.json'), 'utf8')).defects;
+    expect(bad.length).toBe(defects.walkin_phone_unreadable);
+    for (const r of bad) expect(st.links[r.key].match_method).toBe('unmatched_new');
   });
 });

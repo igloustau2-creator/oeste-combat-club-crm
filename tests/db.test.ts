@@ -59,7 +59,7 @@ describe.skipIf(!url)('database round trip', () => {
   });
 
   test('late batch: only new rows are matched, and importing twice changes nothing', async () => {
-    const files = { billing: csv('src_billing_batch2.csv'), web_leads: csv('src_web_leads_batch2.csv'), app_bookings: csv('src_app_bookings_batch2.csv') };
+    const files = { billing: csv('src_billing_batch2.csv'), web_leads: csv('src_web_leads_batch2.csv'), app_bookings: csv('src_app_bookings_batch2.csv'), walk_ins: csv('src_walk_ins_batch2.csv'), social: csv('src_social_dms_batch2.csv') };
     const c = await S.ingestBatch(sql, 'manager', files, 'dec-2026');
     expect(c!.todo).toBe(30);
     expect(await S.ingestBatch(sql, 'manager', files, 'dec-2026')).toBeNull();
@@ -77,8 +77,8 @@ describe.skipIf(!url)('database round trip', () => {
   test('reset brings back exactly the initial load', async () => {
     await S.resetToInitial(sql, 'manager');
     const [{ n }] = await sql`select count(*)::int n from contact_source_link`;
-    expect(n).toBe(3120);
+    expect(n).toBe(3329);
     const [{ k }] = await sql`select count(*)::int k from contact where merged_into is null`;
-    expect(k).toBe(269);
+    expect(k).toBe(351);
   });
 });

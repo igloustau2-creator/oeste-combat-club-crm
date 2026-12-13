@@ -1,6 +1,6 @@
 // Operational insights built on the same derived contacts. Each figure states its denominator.
 import { AS_OF, days } from './normalise';
-import type { Contact } from './build';
+import { LEAD_TYPES, type Contact } from './build';
 
 const median = (a: number[]) => { if (!a.length) return null; const s = a.slice().sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 
@@ -11,7 +11,7 @@ export function trialFunnel(contacts: Contact[]) {
   const all: FunnelRow = { channel: 'All channels', leads: 0, attended: 0, paid: 0, days: [], median_days: null };
   for (const c of contacts) {
     const ev = c.interactions.filter(i => i.occurred_at && !i.duplicate_of_content);
-    const tr = ev.filter(i => i.type === 'trial_request').sort((a, b) => a.occurred_at!.localeCompare(b.occurred_at!))[0];
+    const tr = ev.filter(i => LEAD_TYPES.includes(i.type)).sort((a, b) => a.occurred_at!.localeCompare(b.occurred_at!))[0];
     if (!tr) continue;
     if (ev.some(i => i.type === 'purchase' && i.occurred_at! < tr.occurred_at!)) continue;  // already a member: not a trial lead
     const t0 = tr.occurred_at!;
@@ -55,7 +55,7 @@ export function unpaidTraining(contacts: Contact[]) {
   for (const c of contacts) {
     const ev = c.interactions.filter(i => i.occurred_at && !i.duplicate_of_content);
     const buys = ev.filter(i => i.type === 'purchase').map(i => i.occurred_at!);
-    const trials = ev.filter(i => i.type === 'trial_request').map(i => i.occurred_at!);
+    const trials = ev.filter(i => LEAD_TYPES.includes(i.type)).map(i => i.occurred_at!);
     const classes = ev.filter(i => i.type === 'class').sort((a, b) => a.occurred_at!.localeCompare(b.occurred_at!));
     let freeUsed = false, n = 0;
     let last: string | null = null;

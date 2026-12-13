@@ -12,7 +12,7 @@ export function quality(contacts: Contact[], rows: Row[], st: State): Metric[] {
   const openRows = new Set<string>();
   const openIds = new Set(st.review.filter(r => r.status === 'open').flatMap(r => r.contacts));
   for (const [k, l] of Object.entries(st.links)) if (openIds.has(l.contact_id) && /^held_|name_city/.test(l.match_method)) openRows.add(k);
-  const noId = rows.filter(r => !r.email && !r.phone && st.links[r.key] && st.links[r.key].pass === 5).length;
+  const noId = rows.filter(r => !r.email && !r.phone && !r.handle && st.links[r.key] && st.links[r.key].pass === 5).length;
   const q = (m: string) => `select n, d from data_quality_v where metric = '${m}';`;
   return [
     { key: 'email', n: contacts.filter(c => c.email_usable).length, d: N, dl: 'active contacts', sql: q('usable_email') + "\n-- = active contacts with at least one normalised email (contact_reach_v.email_usable)" },

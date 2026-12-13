@@ -2,17 +2,19 @@
 // Pure logic on an in-memory state that mirrors the tables contact, contact_source_link,
 // merge_log, review_item and resolution_run. src/lib/server/store.ts loads it from Postgres
 // and writes back what changed.
-import { normEmail, normPhone, normName, normCity, normDate, firstCompatible, type NormName } from './normalise';
+import { normEmail, normPhone, normName, normCity, normDate, normHandle, firstCompatible, type NormName } from './normalise';
 
 // ---------------- source adapters: raw row -> comparable values (raw kept untouched) ----------------
-export type SourceName = 'billing' | 'web_leads' | 'app_bookings';
+export type SourceName = 'billing' | 'web_leads' | 'app_bookings' | 'walk_ins' | 'social';
 type Raw = Record<string, string>;
-interface Mapped { email: string | null; phone: string | null; name: string | null; city: string | null; date: string | null }
+interface Mapped { email: string | null; phone: string | null; name: string | null; city: string | null; date: string | null; handle?: string | null }
 
 export const SOURCES: Record<SourceName, { label: string; id: string; table: string; map: (r: Raw) => Mapped }> = {
   billing: { label: 'Front-desk billing', id: 'invoice_no', table: 'src_billing', map: r => ({ email: r.email, phone: r.telefono, name: r.nombre, city: r.localidad, date: r.fecha_pago }) },
   web_leads: { label: 'Web & Instagram trial form', id: 'lead_id', table: 'src_web_leads', map: r => ({ email: r.email, phone: r.phone, name: r.name, city: r.city, date: r.submitted_at }) },
   app_bookings: { label: 'Class booking app', id: 'booking_id', table: 'src_app_bookings', map: r => ({ email: null, phone: r.mobile, name: r.member_name, city: null, date: r.class_start }) },
+  walk_ins: { label: 'Front-desk walk-in sheet', id: 'visit_id', table: 'src_walk_ins', map: r => ({ email: r.email, phone: r.telefono, name: r.nombre, city: null, date: r.fecha }) },
+  social: { label: 'Instagram and Facebook messages', id: 'message_id', table: 'src_social_dms', map: r => ({ email: r.email_shared, phone: r.phone_shared, name: r.display_name, city: null, date: r.received_at, handle: normHandle(r.platform, r.handle) }) },
 };
 export const SOURCE_NAMES = Object.keys(SOURCES) as SourceName[];
 
@@ -20,6 +22,7 @@ export const SOURCE_NAMES = Object.keys(SOURCES) as SourceName[];
 export interface Row {
   key: string; src: SourceName; id: string; batch: string; raw: Raw;
   email: string | null; phone: string | null; name: NormName | null; city: string | null; date: string | null;
+  handle: string | null;  // social only: platform + account, links messages from the same account
   present: { email: boolean; phone: boolean; name: boolean; city: boolean; date: boolean };
 }
 
@@ -28,7 +31,7 @@ export function normaliseRow(src: SourceName, raw: Raw, batch: string): Row {
   const has = (x: string | null) => !!(x && x.trim());
   return {
     key: src + ':' + raw[SOURCES[src].id], src, id: raw[SOURCES[src].id], batch, raw,
-    email: normEmail(m.email), phone: normPhone(m.phone), name: normName(m.name), city: normCity(m.city), date: normDate(m.date),
+    email: normEmail(m.email), phone: normPhone(m.phone), name: normName(m.name), city: normCity(m.city), date: normDate(m.date), handle: m.handle ?? null,
     present: { email: has(m.email), phone: has(m.phone), name: has(m.name), city: has(m.city), date: has(m.date) },
   };
 }
@@ -44,7 +47,7 @@ export interface PassCounts {
   p2: { rows: number; minted: number; held: number };
   p3: { merged: number; rows: number; review: number };
   p4: { rows: number; minted: number; review: number; pairs: number };
-  p5: { rows: number; minted: number };
+  p5: { rows: number; minted: number; handle?: number };
 }
 export interface Run { run: number; order: PassOrder; label: string; counts: PassCounts }
 export type PassOrder = 'guide' | 'merge_first';
@@ -118,7 +121,8 @@ function addReview(st: State, item: Omit<ReviewItem, 'review_id' | 'sig' | 'stat
  *   3  same phone, different emails               → merge contacts and flag (name guard)
  *   2  no email, exact normalised phone           → link (name guard: households share a phone)
  *   4  held rows, and same name + town            → own contact + review item, never merged
- *   5  nothing in common                          → own contact
+ *   5  nothing in common                          → own contact; a social message from an account
+ *                                                    already on a contact joins it (same handle)
  *
  * Decision D4: pass 3 runs before pass 2 ('merge_first'), so a no-email row whose phone belongs to
  * two contacts that are about to be merged lands on the merged contact instead of being held as
@@ -259,9 +263,19 @@ export function resolve(rows: Row[], st: State, opts: { order?: PassOrder; label
     }
   }
   function pass5() {
+    // Messages from one Instagram/Facebook account are one person. A handle never joins anything
+    // else: it only follows the contact its other messages were already placed on.
+    const byHandle: Record<string, number> = {};
+    for (const [k, l] of Object.entries(st.links)) { const r = byKey[k]; if (r?.handle) byHandle[r.handle] ??= rootOf(st, l.contact_id); }
     for (const r of todo) if (!st.links[r.key]) {
+      if (r.handle && byHandle[r.handle]) {
+        link(st, r, rootOf(st, byHandle[r.handle]), 'handle_exact', 0.9, 5, runNo);
+        c.p5.rows++; c.p5.handle = (c.p5.handle || 0) + 1;
+        continue;
+      }
       const cid = mint(st, 5, 'unmatched', runNo);
       link(st, r, cid, 'unmatched_new', null, 5, runNo);
+      if (r.handle) byHandle[r.handle] = cid;
       c.p5.rows++; c.p5.minted++;
     }
   }
