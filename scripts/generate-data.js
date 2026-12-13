@@ -1,5 +1,5 @@
 // Data generator for the Oeste Combat Club CRM. All people are fictional; no real person's data.
-// Deterministic: same seed, same files. Writes three raw source CSVs (+ a late batch),
+// Deterministic: same seed, same files. Writes five raw source CSVs (+ a late batch),
 // a ground-truth file (row -> true person) and the injected-defect manifest.
 // Usage: node scripts/generate-data.js data
 const fs = require('fs');
@@ -275,6 +275,81 @@ for (let i = 0; i < 10; i++) {
   const copy = { ...r, lead_id: 'WL-' + (++lead) }; leads.push([d, copy]); truth['web_leads:' + copy.lead_id] = truth['web_leads:' + r.lead_id]; D('exact_duplicate_web_submissions');
 }
 
+
+// ---------- walk-ins and social media (added 13 Dec) ----------
+// Own random stream, generated after everything else, so every row above stays byte for byte the same.
+let s3 = 4242; const rnd3 = () => { s3 |= 0; s3 = (s3 + 0x6D2B79F5) | 0; let t = Math.imul(s3 ^ (s3 >>> 15), 1 | s3); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+const pick3 = a => a[Math.floor(rnd3() * a.length)];
+const int3 = (a, b) => a + Math.floor(rnd3() * (b - a + 1));
+const ch3 = p => rnd3() < p;
+const date3 = (a, b) => new Date(a.getTime() + Math.floor(rnd3() * ((b.getTime() - a.getTime()) / day)) * day);
+const phone3 = ph => { if (!ph) return ''; if (ph.startsWith('+')) return ph; return pick3([ph, `${ph.slice(0, 3)} ${ph.slice(3, 6)} ${ph.slice(6)}`, `${ph.slice(0, 3)}.${ph.slice(3, 6)}.${ph.slice(6)}`, `+34 ${ph}`, `${ph.slice(0, 3)} ${ph.slice(3, 5)} ${ph.slice(5, 7)} ${ph.slice(7)}`]); };
+const walkins = [], dms = [];
+let wid = 6000, mid = 30000;
+const handwritten = p => { const r = rnd3(); if (r < 0.25) return deacc(`${p.first} ${p.l1}`).toLowerCase(); if (r < 0.4) return p.first; if (r < 0.55) return deacc(`${p.first} ${p.l1}`).toUpperCase(); return `${p.first} ${p.l1}`; };
+const HEARD = ['pasaba por aquí', 'un amigo', 'instagram', 'google maps', 'vive cerca', 'flyer'];
+function addWalkin(p, d, o = {}) {
+  const em = o.email !== undefined ? o.email : (p.email && ch3(0.4) ? p.email : '');
+  const row = {
+    visit_id: 'WI-' + (++wid), fecha: dmy(d), nombre: o.name || handwritten(p), telefono: o.phone !== undefined ? o.phone : phone3(p.phone),
+    email: em, interes: p.disc === 'Kids' ? 'Kids' : p.disc, como_nos_conocio: pick3(HEARD),
+    acepta_whatsapp: ch3(0.5) ? 'X' : '', acepta_email: em && ch3(0.45) ? 'X' : '', atendido_por: pick3(['Lorena', 'Dani', 'Lorena', 'Marcos']),
+  };
+  walkins.push([d, row]); truth['walk_ins:' + row.visit_id] = p.pid; return row;
+}
+const MSGS = ['Hola! ¿Precio del muay thai?', '¿Hay clase de prueba gratis?', '¿Horarios de BJJ para adultos?', '¿Tenéis clases para niños?', 'Info de MMA porfa', '¿Se puede ir sin experiencia?', '¿Cuánto cuesta el mes?', 'Buenas, ¿abrís en agosto?', '¿Hacéis clases de boxeo para chicas?'];
+const mkHandle = p => deacc(pick3([`${p.first}${p.l1}`, `${p.first}.${p.l1[0]}`, `${p.first}_${pick3(['fit', 'mt', 'bjj', 'box', 'fighter'])}`, `${p.first}${int3(80, 99)}`, `${p.first}.${p.l1}.${int3(1, 9)}`])).toLowerCase();
+const displayName = p => { const r = rnd3(); if (r < 0.2) return `${p.first} 🥊`; if (r < 0.35) return p.first.toUpperCase(); if (r < 0.5) return `${p.first} ${p.l1[0]}.`; return `${p.first} ${p.l1}`; };
+function addDms(p, d0, n, sharePhone, shareEmail) {
+  const platform = ch3(0.8) ? 'instagram' : 'facebook';
+  const handle = mkHandle(p) + (ch3(0.3) ? int3(1, 99) : '');
+  const dn = displayName(p);
+  const phoneAt = sharePhone ? int3(0, n - 1) : -1, emailAt = shareEmail ? int3(0, n - 1) : -1;
+  for (let k = 0; k < n; k++) {
+    const d = addDays(d0, k * int3(0, 6)); if (d > AS_OF) break;
+    const row = {
+      message_id: (platform === 'instagram' ? 'IG-' : 'FB-') + (++mid), received_at: `${iso(d)}T${pad(int3(8, 23))}:${pad(int3(0, 59))}:00`, platform,
+      handle: (ch3(0.5) ? '@' : '') + handle, display_name: dn, message: pick3(MSGS),
+      phone_shared: k === phoneAt ? phone3(p.phone) : '', email_shared: k === emailAt && p.email ? p.email : '',
+    };
+    dms.push([d, row]); truth['social:' + row.message_id] = p.pid;
+  }
+}
+// W1) people already in the CRM who first came through the door without booking
+const adults = persons.filter(p => ['member', 'prospect', 'dropin'].includes(p.persona) && p.phone && !p.phone.startsWith('+'));
+// They walk in a few days before their first trial, class or payment: that visit is how they started.
+const firstSeen = {};
+for (const [src, arr, idk] of [['billing', billing, 'invoice_no'], ['web_leads', leads, 'lead_id'], ['app_bookings', checkins, 'booking_id']]) {
+  for (const [d, r] of arr) { const pid = truth[src + ':' + r[idk]]; if (!firstSeen[pid] || d < firstSeen[pid]) firstSeen[pid] = d; }
+}
+const before = (p, a, b) => { const d = addDays(firstSeen[p.pid] || AS_OF, -int3(a, b)); return d.getUTCDay() === 0 ? addDays(d, -1) : d; };
+const walked = new Set();
+for (let i = 0; i < 40; i++) { let p = pick3(adults); while (walked.has(p.pid)) p = pick3(adults); walked.add(p.pid); addWalkin(p, before(p, 1, 10)); D('walkin_known_people'); }
+// W2) walk-ins who never came back: only this visit, phone always, email sometimes
+for (let i = 0; i < 25; i++) {
+  const p = mkPerson({ persona: 'walkin', noEmail: rnd3() < 0.7 });
+  const d = date3(new Date(Date.UTC(2023, 0, 1)), AS_OF);
+  addWalkin(p, d);
+  if (i < 5) { addWalkin(p, addDays(d, int3(3, 20)) > AS_OF ? addDays(d, -int3(3, 20)) : addDays(d, int3(3, 20))); D('walkin_second_visit_same_phone'); }
+}
+// W3) handwriting nobody can read: phone with a digit missing, no email (can only become its own contact)
+for (let i = 0; i < 4; i++) {
+  const p = mkPerson({ persona: 'walkin', noEmail: true });
+  addWalkin(p, date3(new Date(Date.UTC(2024, 0, 1)), AS_OF), { phone: p.phone.slice(0, 8), email: '' }); D('walkin_phone_unreadable');
+}
+// S1) people who only ever wrote on Instagram or Facebook
+for (let i = 0; i < 45; i++) {
+  const p = mkPerson({ persona: 'social', noEmail: rnd3() < 0.8 });
+  addDms(p, date3(new Date(Date.UTC(2024, 0, 1)), AS_OF), int3(1, 3), ch3(0.3), ch3(0.15));
+}
+// S2) people already in the CRM who also wrote a DM: most leave a phone, some only the handle
+const known = persons.filter(p => ['member', 'prospect'].includes(p.persona) && p.phone && !p.phone.startsWith('+'));
+for (let i = 0; i < 25; i++) {
+  let p = pick3(known); while (walked.has(p.pid)) p = pick3(known); walked.add(p.pid); const share = ch3(0.6);
+  addDms(p, before(p, 2, 20), int3(1, 2), share, false);
+  D(share ? 'social_known_people_phone_shared' : 'social_known_people_handle_only');
+}
+
 // ---------- split batch 1 / batch 2, sort, write ----------
 const byDate = a => a.sort((x, y) => x[0] - y[0]);
 function write(name, rows, cols) {
@@ -290,6 +365,8 @@ const counts = {
   billing: write('src_billing', billing, ['invoice_no', 'fecha_pago', 'nombre', 'email', 'telefono', 'localidad', 'plan', 'importe_eur', 'metodo', 'acepta_newsletter']),
   web_leads: write('src_web_leads', leads, ['lead_id', 'submitted_at', 'name', 'email', 'phone', 'discipline_interest', 'how_heard', 'city', 'marketing_optin', 'whatsapp_optin']),
   app_bookings: write('src_app_bookings', checkins, ['booking_id', 'class_start', 'booked_at', 'member_name', 'mobile', 'class', 'coach', 'status']),
+  walk_ins: write('src_walk_ins', walkins, ['visit_id', 'fecha', 'nombre', 'telefono', 'email', 'interes', 'como_nos_conocio', 'acepta_whatsapp', 'acepta_email', 'atendido_por']),
+  social: write('src_social_dms', dms, ['message_id', 'received_at', 'platform', 'handle', 'display_name', 'message', 'phone_shared', 'email_shared']),
 };
 // Row-level formatting defects are recounted from the rows actually written (exact, not estimated at injection)
 for (const k of ['email_trailing_space','phone_format_variants','name_first_only','name_accents_dropped','name_surname_comma_upper','name_nickname','email_mixed_case','name_double_space','name_lowercase']) delete defects[k];

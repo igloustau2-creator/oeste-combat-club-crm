@@ -13,14 +13,24 @@
   "app_bookings": [
    2092,
    25
+  ],
+  "walk_ins": [
+   74,
+   0
+  ],
+  "social": [
+   135,
+   0
   ]
  },
- "persons": 255,
+ "persons": 329,
  "personaCount": {
   "member": 142,
   "prospect": 89,
   "dropin": 18,
-  "kid": 6
+  "kid": 6,
+  "walkin": 29,
+  "social": 45
  },
  "defects": {
   "app_no_show": 136,
@@ -38,7 +48,12 @@
   "foreign_mobile_people": 3,
   "consent_conflict_optin_then_desk_no": 5,
   "email_placeholder_or_broken": 6,
-  "exact_duplicate_web_submissions": 10
+  "exact_duplicate_web_submissions": 10,
+  "walkin_known_people": 40,
+  "walkin_second_visit_same_phone": 5,
+  "walkin_phone_unreadable": 4,
+  "social_known_people_phone_shared": 18,
+  "social_known_people_handle_only": 7
  },
  "formatting": {
   "billing: email with leading/trailing space": 80,
