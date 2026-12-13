@@ -54,6 +54,8 @@ export function NextClasses() {
       if (d === 0) continue;
       for (const [t, row] of TT) if (row[d] && (k > 0 || t > hm)) out.push({ k, d, t, n: row[d] });
     }
+    // The next classes depend on the visitor's clock, so they can only be worked out after hydration.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setList(out.slice(0, 3));
   }, []);
   const lab = (x: { k: number; d: number }) => (x.k === 0 ? 'Hoy' : x.k === 1 ? 'Mañana' : DAYS[x.d - 1]);
