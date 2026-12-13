@@ -1,5 +1,5 @@
 visit_id,fecha,nombre,telefono,email,interes,como_nos_conocio,acepta_whatsapp,acepta_email,atendido_por
-WI-6039,22/08/2022,samuel castro,650 484 006,samuel.castro23@outlook.es,MMA,pasaba por aquí,,,Lorena
+WI-6039,22/08/2022,samuel castro,650 484 006,samuel.castro23@icloud.com,MMA,pasaba por aquí,,,Lorena
 WI-6026,14/11/2022,Óscar Díaz,+34 655039440,,Muay Thai,vive cerca,,,Lorena
 WI-6029,03/12/2022,Natalia,667190905,,Muay Thai,google maps,,,Marcos
 WI-6015,13/12/2022,NATALIA GARCIA,644 182 798,,Kickboxing,un amigo,,,Marcos
@@ -9,17 +9,17 @@ WI-6050,20/01/2023,andres nunez,652888884,,MMA,instagram,,,Dani
 WI-6055,27/02/2023,Ángel Vázquez,677 72 16 04,,BJJ,vive cerca,X,,Dani
 WI-6063,27/03/2023,borja rubio,677 594 406,,MMA,un amigo,,,Lorena
 WI-6066,05/04/2023,pablo martinez,670.389.728,pablo.martinez67@gmail.com,BJJ,un amigo,X,X,Lorena
-WI-6024,02/05/2023,Óscar Ortiz,+34 621454667,oscar.ortiz@gmail.com,BJJ,flyer,,,Dani
+WI-6024,02/05/2023,Óscar Ortiz,+34 621454667,oscar.ortiz@hotmail.com,BJJ,flyer,,,Dani
 WI-6059,19/06/2023,Nerea Moreno,664 808 638,,BJJ,instagram,X,,Marcos
-WI-6020,01/07/2023,BORJA GARCIA,643 643 125,borja.garcia71@gmail.com,Muay Thai,google maps,X,,Lorena
+WI-6020,01/07/2023,BORJA GARCIA,643 643 125,borja.garcia71@hotmail.com,Muay Thai,google maps,X,,Lorena
 WI-6065,23/07/2023,BORJA DIAZ,600 401 777,,Muay Thai,google maps,,,Marcos
-WI-6043,01/08/2023,Héctor Peñalver,642.669.538,hector.penalver38@hotmail.com,Kickboxing,vive cerca,,X,Lorena
-WI-6023,09/08/2023,beatriz martin,604.699.067,beatriz.martin@outlook.es,Kickboxing,flyer,,X,Dani
-WI-6044,10/08/2023,Héctor,642669538,hector.penalver38@hotmail.com,Kickboxing,google maps,,X,Marcos
+WI-6043,01/08/2023,Héctor Peñalver,642.669.538,hector.penalver38@hotmail.es,Kickboxing,vive cerca,,X,Lorena
+WI-6023,09/08/2023,beatriz martin,604.699.067,beatriz.martin@yahoo.es,Kickboxing,flyer,,X,Dani
+WI-6044,10/08/2023,Héctor,642669538,hector.penalver38@hotmail.es,Kickboxing,google maps,,X,Marcos
 WI-6034,02/09/2023,María Ramos,683.708.181,maria.ramos74@gmail.com,Kickboxing,instagram,X,X,Lorena
-WI-6028,05/09/2023,inigo martin,648.025.197,inigo.martin@outlook.es,MMA,google maps,,,Dani
+WI-6028,05/09/2023,inigo martin,648.025.197,inigo.martin@icloud.com,MMA,google maps,,,Dani
 WI-6056,30/09/2023,laura martinez,668.663.820,,Muay Thai,google maps,,,Dani
-WI-6012,13/10/2023,JULIA GARRIDO,621 05 97 13,julia.garrido@outlook.es,Boxeo,google maps,X,,Dani
+WI-6012,13/10/2023,JULIA GARRIDO,621 05 97 13,julia.garrido@icloud.com,Boxeo,google maps,X,,Dani
 WI-6030,13/10/2023,Sergio,+34 642141043,,Muay Thai,vive cerca,,,Lorena
 WI-6011,25/10/2023,HECTOR CORTES,693552522,,Muay Thai,vive cerca,,,Lorena
 WI-6008,22/11/2023,Pablo Castro,609 18 69 47,pablo.castro@gmail.com,Boxeo,vive cerca,,X,Marcos
@@ -31,7 +31,7 @@ WI-6041,15/01/2024,Mario Blanco,692428018,,BJJ,un amigo,,,Marcos
 WI-6042,28/01/2024,Mario Blanco,692428018,,BJJ,un amigo,,,Lorena
 WI-6072,30/01/2024,Carmen,61638526,,Muay Thai,google maps,,,Dani
 WI-6052,03/02/2024,Diego González,639 12 93 13,,MMA,un amigo,,,Lorena
-WI-6037,24/02/2024,Andrés,+34 688116533,andres.otero82@outlook.es,Boxeo,instagram,X,X,Lorena
+WI-6037,24/02/2024,Andrés,+34 688116533,andres.otero82@yahoo.es,Boxeo,instagram,X,X,Lorena
 WI-6007,26/02/2024,leire otero,646 425 774,,Boxeo,vive cerca,X,,Marcos
 WI-6036,05/03/2024,JOAQUIN GARRIDO,643797721,joaquin.garrido12@gmail.com,Muay Thai,google maps,X,,Dani
 WI-6060,19/03/2024,Víctor Gil,671.017.567,,Muay Thai,un amigo,,,Lorena
@@ -41,14 +41,14 @@ WI-6045,02/06/2024,Ángel,654.788.948,,Muay Thai,vive cerca,,,Dani
 WI-6046,14/06/2024,Ángel Hernández,654 78 89 48,,Muay Thai,flyer,,,Lorena
 WI-6057,14/06/2024,Ainhoa Iglesias,+34 676816819,ainhoa.iglesias@gmail.com,Muay Thai,instagram,X,X,Lorena
 WI-6070,29/06/2024,Daniel Martínez,613.079.005,,MMA,un amigo,X,,Lorena
-WI-6027,20/07/2024,fernando gil,663.278.267,fernando.gil92@yahoo.es,BJJ,pasaba por aquí,X,X,Dani
+WI-6027,20/07/2024,fernando gil,663.278.267,fernando.gil92@outlook.com,BJJ,pasaba por aquí,X,X,Dani
 WI-6006,23/07/2024,Alejandro López,691.716.954,,Kickboxing,vive cerca,,,Marcos
-WI-6022,24/12/2024,María Serrano,607431856,maria.serrano29@yahoo.es,MMA,pasaba por aquí,X,X,Marcos
+WI-6022,24/12/2024,María Serrano,607431856,maria.serrano29@icloud.com,MMA,pasaba por aquí,X,X,Marcos
 WI-6040,04/01/2025,rodrigo lozano,627 82 47 57,,Boxeo,vive cerca,X,,Marcos
 WI-6017,01/03/2025,raquel marin,635.601.137,raquel.marin@gmail.com,BJJ,pasaba por aquí,X,,Lorena
-WI-6038,11/03/2025,tomas molina,605.952.807,tomas.molina@icloud.com,Kickboxing,flyer,X,X,Dani
+WI-6038,11/03/2025,tomas molina,605.952.807,tomas.molina@telefonica.net,Kickboxing,flyer,X,X,Dani
 WI-6014,12/03/2025,Hugo Blanco,604 02 90 85,,Kickboxing,un amigo,X,,Dani
-WI-6047,24/03/2025,Sergio,+34 629421679,sergio.castro@hotmail.com,Muay Thai,pasaba por aquí,X,,Lorena
+WI-6047,24/03/2025,Sergio,+34 629421679,sergio.castro@outlook.es,Muay Thai,pasaba por aquí,X,,Lorena
 WI-6048,10/04/2025,SERGIO CASTRO,629 42 16 79,,Muay Thai,google maps,X,,Lorena
 WI-6005,08/05/2025,Lucía Navarro,675 059 530,,Muay Thai,flyer,X,,Marcos
 WI-6071,22/05/2025,tomas lopez,62639774,,MMA,pasaba por aquí,X,,Lorena

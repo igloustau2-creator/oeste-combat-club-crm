@@ -37,7 +37,8 @@ const CITY_VARIANTS = {
   'Las Rozas': ['Las Rozas', 'Las Rozas de Madrid', 'las rozas'],
   'Madrid': ['Madrid', 'madrid', 'MADRID'],
 };
-const DOM = [['gmail.com', 50], ['hotmail.com', 18], ['yahoo.es', 8], ['outlook.es', 12], ['icloud.com', 12]];
+// The mix Spanish gyms see: Gmail first, then Hotmail/Outlook, iCloud, Yahoo and the old Telefónica addresses
+const DOM = [['gmail.com', 40], ['hotmail.com', 15], ['hotmail.es', 6], ['outlook.es', 9], ['outlook.com', 4], ['icloud.com', 8], ['yahoo.es', 6], ['yahoo.com', 2], ['live.com', 3], ['telefonica.net', 3], ['movistar.es', 2], ['msn.com', 1], ['proton.me', 1]];
 const wpick = arr => { const t = arr.reduce((a, x) => a + x[1], 0); let r = rnd() * t; for (const [v, w] of arr) { if ((r -= w) < 0) return v; } return arr[0][0]; };
 const DISC = ['Muay Thai', 'BJJ', 'MMA', 'Boxeo', 'Kickboxing'];
 const CLASSES = { 'Muay Thai': ['Muay Thai · Inicio', 'Muay Thai · Avanzado', 'Muay Thai Sparring'], 'BJJ': ['BJJ Gi · Todos', 'BJJ No-Gi', 'BJJ Open Mat'], 'MMA': ['MMA Fundamentos', 'MMA Pro'], 'Boxeo': ['Boxeo · Técnica', 'Boxeo Sparring'], 'Kickboxing': ['Kick · Inicio', 'Kickboxing Cardio'], 'Kids': ['Kids BJJ', 'Kids Kickboxing'] };

@@ -1,271 +1,271 @@
 invoice_no,fecha_pago,nombre,email,telefono,localidad,plan,importe_eur,metodo,acepta_newsletter
-FV-24063,03/09/2022,Samuel Castro Moreno,samuel.castro23@outlook.es,650484006,Pozuelo ,Trimestral Ilimitado,"189,00",bizum,si
+FV-24063,03/09/2022,Samuel Castro Moreno,samuel.castro23@icloud.com,650484006,Pozuelo ,Trimestral Ilimitado,"189,00",bizum,si
 FV-24620,08/09/2022,"JIMÉNEZ MOLINA, ÁNGEL",angel.jimenez69@gmail.com ,34657873956,Boadilla,Mensual Ilimitado,"69,00",efectivo,No
-FV-24343,22/09/2022,"MEDINA IGLESIAS, NOELIA",noelia.medina31@gmail.com,+34 689 96 66 80,aravaca,Mensual Ilimitado,"69,00",tarjeta,
-FV-24184,02/10/2022,Nerea Domínguez Rodríguez,nerea.dominguez@hotmail.com,0034645109976,Aravaca,Bono 10 clases,"90,00",domiciliación,S
-FV-24158,04/10/2022,"DOMÍNGUEZ MORENO, HÉCTOR",hector.dominguez@gmail.com,681-812-802,MADRID,Mensual Ilimitado,"69,00",tarjeta,
+FV-24343,22/09/2022,"MEDINA IGLESIAS, NOELIA",noelia.medina31@hotmail.com,+34 689 96 66 80,aravaca,Mensual Ilimitado,"69,00",tarjeta,
+FV-24184,02/10/2022,Nerea Domínguez Rodríguez,nerea.dominguez@outlook.es,0034645109976,Aravaca,Bono 10 clases,"90,00",domiciliación,S
+FV-24158,04/10/2022,"DOMÍNGUEZ MORENO, HÉCTOR",hector.dominguez@hotmail.com,681-812-802,MADRID,Mensual Ilimitado,"69,00",tarjeta,
 FV-24621,08/10/2022,Angel Jimenez Molina,Angel.jimenez69@gmail.com,+34 657 87 39 56,boadilla del monte,Mensual Ilimitado,"69,00",bizum,No
-FV-24344,22/10/2022,"MEDINA IGLESIAS, NOELIA",noelia.medina31@gmail.com,+34 689 96 66 80,Aravaca (Madrid),Mensual Ilimitado,"69,00",domiciliación,
+FV-24344,22/10/2022,"MEDINA IGLESIAS, NOELIA",noelia.medina31@hotmail.com,+34 689 96 66 80,Aravaca (Madrid),Mensual Ilimitado,"69,00",domiciliación,
 FV-24159,03/11/2022,"DOMÍNGUEZ MORENO, HÉCTOR",,+34681812802,MADRID,Mensual Ilimitado,"69,00",tarjeta,
-FV-24185,03/11/2022,"DOMÍNGUEZ RODRÍGUEZ, NEREA",nerea.dominguez@hotmail.com,645-109-976,Aravaca,Bono 10 clases,"90,00",efectivo,S
+FV-24185,03/11/2022,"DOMÍNGUEZ RODRÍGUEZ, NEREA",nerea.dominguez@outlook.es,645-109-976,Aravaca,Bono 10 clases,"90,00",efectivo,S
 FV-24622,07/11/2022,Ángel Jiménez Molina,Angel.jimenez69@gmail.com,(+34) 657873956,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24308,20/11/2022,"DÍAZ MARÍN, ÓSCAR",oscar.diaz48@hotmail.com,(+34) 655039440,MAJADAHONDA,Bono 10 clases,"90,00",tarjeta,N
-FV-24345,21/11/2022,Noelia Medina Iglesias,noelia.medina31@gmail.com,0034689966680,Aravaca,Mensual Ilimitado,"69,00",tarjeta,
+FV-24345,21/11/2022,Noelia Medina Iglesias,noelia.medina31@hotmail.com,0034689966680,Aravaca,Mensual Ilimitado,"69,00",tarjeta,
 FV-24160,01/12/2022,Joaquín Martín Lozano,Joaquin.martin89@gmail.com,+34671822786,Las Rozas de Madrid,Trimestral Ilimitado,"189,00",tarjeta,N
-FV-24064,03/12/2022,Samuel Castro Moreno,samuel.castro23@outlook.es,+34650484006,Pozuelo de Alarcón (Madrid),Trimestral Ilimitado,"189,00",tarjeta,si
+FV-24064,03/12/2022,Samuel Castro Moreno,samuel.castro23@icloud.com,+34650484006,Pozuelo de Alarcón (Madrid),Trimestral Ilimitado,"189,00",tarjeta,si
 FV-24623,07/12/2022,Angel Jimenez Molina, angel.jimenez69@gmail.com,657873956,Boadilla,Mensual Ilimitado,"69,00",tarjeta,No
-FV-24032,12/12/2022,Natalia Núñez Álvarez,Natalia.nunez@icloud.com,667 190 905,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
-FV-24346,21/12/2022,Noelia Medina Iglesias,noelia.medina31@gmail.com,+34 689 96 66 80,aravaca,Mensual Ilimitado,"69,00",tarjeta,
-FV-24186,22/12/2022,Nerea Domínguez Rodríguez,nerea.dominguez@hotmail.com,645-109-976,Aravaca,Bono 10 clases,"90,00",domiciliación,S
+FV-24032,12/12/2022,Natalia Núñez Álvarez,Natalia.nunez@movistar.es,667 190 905,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
+FV-24346,21/12/2022,Noelia Medina Iglesias,noelia.medina31@hotmail.com,+34 689 96 66 80,aravaca,Mensual Ilimitado,"69,00",tarjeta,
+FV-24186,22/12/2022,Nerea Domínguez Rodríguez,nerea.dominguez@outlook.es,645-109-976,Aravaca,Bono 10 clases,"90,00",domiciliación,S
 FV-24309,26/12/2022,Óscar Díaz Marín,Oscar.diaz48@hotmail.com,(+34) 655039440,Majadahonda,Bono 10 clases,"90,00",tarjeta,N
 FV-24741,26/12/2022,"GARCÍA VÁZQUEZ, NATALIA",natalia.garcia84@hotmail.com,644182798,aravaca,Bono 10 clases,"90,00",domiciliación,
 FV-24649,27/12/2022,"DOMÍNGUEZ DÍAZ, IVÁN",Ivan.dominguez52@gmail.com,640 377 937,Las Rozas de Madrid,Mensual Ilimitado,"69,00",domiciliación,
-FV-24274,03/01/2023,"MOLINA SANZ, NOELIA",noelia.molina@outlook.es,+34 646 53 10 52,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,
+FV-24274,03/01/2023,"MOLINA SANZ, NOELIA",noelia.molina@yahoo.es,+34 646 53 10 52,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,
 FV-24624,06/01/2023,"JIMÉNEZ MOLINA, ÁNGEL",angel.jimenez69@gmail.com,(+34) 657873956,Boadilla,Mensual Ilimitado,"69,00",tarjeta,No
-FV-24033,11/01/2023,Natalia Núñez Álvarez,natalia.nunez@icloud.com,+34667190905,28223,Mensual Ilimitado,"69,00",tarjeta,
-FV-24347,00/05/2024,Noelia Medina Iglesias,noelia.medina31@gmail.com,34689966680,Aravaca (Madrid),Mensual Ilimitado,"69,00",tarjeta,
+FV-24033,11/01/2023,Natalia Núñez Álvarez,natalia.nunez@movistar.es,+34667190905,28223,Mensual Ilimitado,"69,00",tarjeta,
+FV-24347,00/05/2024,Noelia Medina Iglesias,noelia.medina31@hotmail.com,34689966680,Aravaca (Madrid),Mensual Ilimitado,"69,00",tarjeta,
 FV-24650,26/01/2023,"DOMÍNGUEZ DÍAZ, IVÁN",ivan.dominguez52@gmail.com,640-377-937,las rozas,Mensual Ilimitado,"69,00",efectivo,
 FV-24310,27/01/2023,"DÍAZ MARÍN, ÓSCAR",OSCAR.DIAZ48@HOTMAIL.COM,655-039-440,MAJADAHONDA,Bono 10 clases,"90,00",domiciliación,N
-FV-24371,27/01/2023,"BLANCO MUÑOZ, ROCÍO",rocio.blanco@gmail.com,0034665061057,28220,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24187,31/01/2023,"DOMÍNGUEZ RODRÍGUEZ, NEREA",nerea.dominguez@hotmail.com,645109976,aravaca,Bono 10 clases,"90,00",domiciliación,S
-FV-24275,02/02/2023,Noelia Molina Sanz,noelia.molina@outlook.es,0034646531052,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
+FV-24371,27/01/2023,"BLANCO MUÑOZ, ROCÍO",rocio.blanco@hotmail.com,0034665061057,28220,Mensual Ilimitado,"69,00",tarjeta,S
+FV-24187,31/01/2023,"DOMÍNGUEZ RODRÍGUEZ, NEREA",nerea.dominguez@outlook.es,645109976,aravaca,Bono 10 clases,"90,00",domiciliación,S
+FV-24275,02/02/2023,Noelia Molina Sanz,noelia.molina@yahoo.es,0034646531052,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
 FV-24625,05/02/2023,Ángel Jiménez Molina,angel.jimenez69@gmail.com,657-873-956,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24742,08/02/2023,Natalia García Vázquez,natalia.garcia84@hotmail.com,+34 644 18 27 98,Aravaca (Madrid),Bono 10 clases,"90,00",tarjeta,
-FV-24034,10/02/2023,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@icloud.com,+34667190905,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
+FV-24034,10/02/2023,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@movistar.es,+34667190905,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
 FV-24117,10/02/2023,Marcos Hernández Sanz,marcos.hernandez@gmail.com ,0034616161676,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,N
-FV-24196,21/02/2023,Héctor Serrano Ibáñez,hector.serrano82@hotmail.com,+34645154000,Madrid,Trimestral Ilimitado,"189,00",tarjeta,
-FV-24478,23/02/2023,Andrea Ruiz Sánchez,andrea.ruiz25@hotmail.com,697-753-619,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,N
+FV-24196,21/02/2023,Héctor Serrano Ibáñez,hector.serrano82@outlook.es,+34645154000,Madrid,Trimestral Ilimitado,"189,00",tarjeta,
+FV-24478,23/02/2023,Andrea Ruiz Sánchez,andrea.ruiz25@hotmail.es,697-753-619,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24635,23/02/2023,"SERRANO JIMÉNEZ, ROCÍO",rocio.serrano6@gmail.com,(+34) 636675659,majadahonda,Bono 10 clases,"90,00",bizum,N
 FV-24027,24/02/2023,Lucía Martínez Otero,lucia.martinez@gmail.com,(+34) 670535473,Majadahonda,Bono 10 clases,"90,00",efectivo,si
 FV-24651,25/02/2023,"DOMÍNGUEZ DÍAZ, IVÁN",ivan.dominguez52@gmail.com,34640377937,Las Rozas de Madrid,Mensual Ilimitado,"69,00",tarjeta,
-FV-24075,26/02/2023,"VÁZQUEZ JIMÉNEZ, MARCOS",marcos.vazquez@icloud.com,+34665942605,28223,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24372,26/02/2023,"BLANCO MUÑOZ, ROCÍO",rocio.blanco@gmail.com,+34 665 06 10 57,28220,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24075,26/02/2023,"VÁZQUEZ JIMÉNEZ, MARCOS",marcos.vazquez@movistar.es,+34665942605,28223,Mensual Ilimitado,"69,00",tarjeta,N
+FV-24372,26/02/2023,"BLANCO MUÑOZ, ROCÍO",rocio.blanco@hotmail.com,+34 665 06 10 57,28220,Mensual Ilimitado,"69,00",domiciliación,S
 FV-24001,02/03/2023,Natalia Sanz Álvarez,natalia.sanz67@gmail.com ,680-997-258,Pozuelo ,Trimestral Ilimitado,"189,00",tarjeta,
 FV-24161,02/03/2023,"MARTÍN LOZANO, JOAQUÍN",,+34671822786,Las Rozas de Madrid,Trimestral Ilimitado,"189,00",bizum,N
-FV-24065,04/03/2023,Samuel Castro Moreno,samuel.castro23@outlook.es,(+34) 650484006,28223,Trimestral Ilimitado,"189,00",tarjeta,si
-FV-24276,04/03/2023,Noelia Molina Sanz,NOELIA.MOLINA@OUTLOOK.ES,(+34) 646531052,pozuelo de alarcon,Mensual Ilimitado,"69,00",bizum,
+FV-24065,04/03/2023,Samuel Castro Moreno,samuel.castro23@icloud.com,(+34) 650484006,28223,Trimestral Ilimitado,"189,00",tarjeta,si
+FV-24276,04/03/2023,Noelia Molina Sanz,NOELIA.MOLINA@YAHOO.ES,(+34) 646531052,pozuelo de alarcon,Mensual Ilimitado,"69,00",bizum,
 FV-24727,06/03/2023,Mario Torres Otero,mario.torres86@gmail.com,626 909 057,Boadilla del Monte,Bono 10 clases,"90,00",bizum,si
 FV-24626,07/03/2023,Ángel Jiménez Molina,angel.jimenez69@gmail.com,657873956,Boadilla del Monte,Mensual Ilimitado,"69,00",domiciliación,No
-FV-24035,12/03/2023,Natalia Nunez Alvarez,natalia.nunez@icloud.com ,+34 667 19 09 05,Pozuelo,Mensual Ilimitado,"69,00",bizum,
-FV-24188,12/03/2023,Nerea Dominguez Rodriguez,nerea.dominguez@hotmail.com,+34645109976,aravaca,Bono 10 clases,"90,00",tarjeta,S
+FV-24035,12/03/2023,Natalia Nunez Alvarez,natalia.nunez@movistar.es ,+34 667 19 09 05,Pozuelo,Mensual Ilimitado,"69,00",bizum,
+FV-24188,12/03/2023,Nerea Dominguez Rodriguez,nerea.dominguez@outlook.es,+34645109976,aravaca,Bono 10 clases,"90,00",tarjeta,S
 FV-24118,25/03/2023,Marcos Hernández Sanz,marcos.hernandez@gmail.com,(+34) 616161676,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",bizum,N
 FV-24311,25/03/2023,Óscar Díaz Marín,oscar.diaz48@hotmail.com,655 039 440,MAJADAHONDA,Bono 10 clases,"90,00",bizum,N
-FV-24479,25/03/2023,Andrea Ruiz Sánchez,andrea.ruiz25@hotmail.com,697 753 619,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,N
+FV-24479,25/03/2023,Andrea Ruiz Sánchez,andrea.ruiz25@hotmail.es,697 753 619,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,N
 FV-24652,27/03/2023,"DOMÍNGUEZ DÍAZ, IVÁN",ivan.dominguez52@gmail.com,640 377 937,Las Rozas de Madrid,Mensual Ilimitado,"69,00",domiciliación,
-FV-24076,28/03/2023,Marcos Vazquez Jimenez,marcos.vazquez@icloud.com,+34665942605,28223,Mensual Ilimitado,"69,00",efectivo,N
-FV-24373,28/03/2023,Rocío Blanco Muñoz,ROCIO.BLANCO@GMAIL.COM,(+34) 665061057,majadahonda,Mensual Ilimitado,"69,00",bizum,S
-FV-24277,03/04/2023,"MOLINA SANZ, NOELIA",noelia.molina@outlook.es,646531052,28224,Mensual Ilimitado,"69,00",efectivo,
+FV-24076,28/03/2023,Marcos Vazquez Jimenez,marcos.vazquez@movistar.es,+34665942605,28223,Mensual Ilimitado,"69,00",efectivo,N
+FV-24373,28/03/2023,Rocío Blanco Muñoz,ROCIO.BLANCO@HOTMAIL.COM,(+34) 665061057,majadahonda,Mensual Ilimitado,"69,00",bizum,S
+FV-24277,03/04/2023,"MOLINA SANZ, NOELIA",noelia.molina@yahoo.es,646531052,28224,Mensual Ilimitado,"69,00",efectivo,
 FV-24028,05/04/2023,Lucía Martínez Otero,Lucia.martinez@gmail.com,670 535 473,Majadahonda,Bono 10 clases,"90,00",tarjeta,si
 FV-24728,06/04/2023,Mario Torres Otero,mario.torres86@gmail.com,+34626909057,Boadilla del Monte,Bono 10 clases,"90,00",bizum,si
-FV-24036,11/04/2023,Natalia Núñez Álvarez,natalia.nunez@icloud.com,0034667190905,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,
+FV-24036,11/04/2023,Natalia Núñez Álvarez,natalia.nunez@movistar.es,0034667190905,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,
 FV-24636,18/04/2023,Rocío Serrano Jiménez,rocio.serrano6@gmail.com ,636 675 659,MAJADAHONDA,Bono 10 clases,"90,00",bizum,N
 FV-24688,18/04/2023,Diego Arranz Hernández,diego.arranz48@gmail.com ,611 873 970,Pozuelo,Trimestral Ilimitado,"189,00",bizum,
-FV-24162,20/04/2023,"RUIZ CORTÉS, DANIEL",daniel.ruiz@icloud.com,0034619840880,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,No
-FV-24480,24/04/2023,Andrea Ruiz Sánchez,andrea.ruiz25@hotmail.com,697753619,pozuelo de alarcon,Mensual Ilimitado,"69,00",efectivo,N
+FV-24162,20/04/2023,"RUIZ CORTÉS, DANIEL",daniel.ruiz@telefonica.net,0034619840880,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,No
+FV-24480,24/04/2023,Andrea Ruiz Sánchez,andrea.ruiz25@hotmail.es,697753619,pozuelo de alarcon,Mensual Ilimitado,"69,00",efectivo,N
 FV-24653,26/04/2023,"DOMÍNGUEZ DÍAZ, IVÁN",ivan.dominguez52@gmail.com,640377937,las rozas,Mensual Ilimitado,"69,00",tarjeta,
-FV-24077,27/04/2023,Marcos Vazquez Jimenez,Marcos.vazquez@icloud.com,0034665942605,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,N
-FV-24374,27/04/2023,Rocio Blanco Munoz,rocio.blanco@gmail.com,665-061-057,28220,Mensual Ilimitado,"69,00",bizum,S
+FV-24077,27/04/2023,Marcos Vazquez Jimenez,Marcos.vazquez@movistar.es,0034665942605,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,N
+FV-24374,27/04/2023,Rocio Blanco Munoz,rocio.blanco@hotmail.com,665-061-057,28220,Mensual Ilimitado,"69,00",bizum,S
 FV-24119,28/04/2023,Marcos Hernandez Sanz,,+34 616 16 16 76,28224,Bono 10 clases,"90,00",domiciliación,N
-FV-24189,29/04/2023,Nerea Dominguez Rodriguez,nerea.dominguez@hotmail.com,+34645109976,Aravaca,Bono 10 clases,"90,00",tarjeta,S
-FV-24278,03/05/2023,"MOLINA SANZ, NOELIA",noelia.molina@outlook.es,646531052,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,
-FV-24037,00/05/2024,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@icloud.com,667-190-905,28223,Mensual Ilimitado,"69,00",efectivo,
-FV-24394,14/05/2023,"ORTIZ SANZ, ÓSCAR",oscar.ortiz@gmail.com,(+34) 621454667,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
-FV-24163,20/05/2023,"RUIZ CORTÉS, DANIEL",daniel.ruiz@icloud.com ,(+34) 619840880,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,No
-FV-24737,20/05/2023,Andrea Garrido Sánchez,andrea.garrido@icloud.com,34619139182,28220,Mensual Ilimitado,"69,00",efectivo,
-FV-24743,20/05/2023,Sergio Garrido López,sergio.garrido@outlook.es,687-600-246,Boadilla,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24189,29/04/2023,Nerea Dominguez Rodriguez,nerea.dominguez@outlook.es,+34645109976,Aravaca,Bono 10 clases,"90,00",tarjeta,S
+FV-24278,03/05/2023,"MOLINA SANZ, NOELIA",noelia.molina@yahoo.es,646531052,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,
+FV-24037,00/05/2024,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@movistar.es,667-190-905,28223,Mensual Ilimitado,"69,00",efectivo,
+FV-24394,14/05/2023,"ORTIZ SANZ, ÓSCAR",oscar.ortiz@hotmail.com,(+34) 621454667,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
+FV-24163,20/05/2023,"RUIZ CORTÉS, DANIEL",daniel.ruiz@telefonica.net ,(+34) 619840880,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,No
+FV-24737,20/05/2023,Andrea Garrido Sánchez,andrea.garrido@yahoo.com,34619139182,28220,Mensual Ilimitado,"69,00",efectivo,
+FV-24743,20/05/2023,Sergio Garrido López,sergio.garrido@yahoo.es,687-600-246,Boadilla,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24197,23/05/2023,"SERRANO IBÁÑEZ, HÉCTOR",,34645154000,Madrid,Trimestral Ilimitado,"189,00",tarjeta,
 FV-24654,26/05/2023,Ivan Dominguez Diaz,Ivan.dominguez52@gmail.com,34640377937,Las Rozas de Madrid,Mensual Ilimitado,"69,00",domiciliación,
-FV-24078,27/05/2023,"VÁZQUEZ JIMÉNEZ, MARCOS",marcos.vazquez@icloud.com,+34 665 94 26 05,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24375,27/05/2023,Rocío Blanco Muñoz,rocio.blanco@gmail.com ,(+34) 665061057,28220,Mensual Ilimitado,"69,00",bizum,S
-FV-24390,27/05/2023,"DÍAZ MARTÍN, SOFÍA",Sofia.diaz62@yahoo.es,0034609382593,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,N
+FV-24078,27/05/2023,"VÁZQUEZ JIMÉNEZ, MARCOS",marcos.vazquez@movistar.es,+34 665 94 26 05,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,N
+FV-24375,27/05/2023,Rocío Blanco Muñoz,rocio.blanco@hotmail.com ,(+34) 665061057,28220,Mensual Ilimitado,"69,00",bizum,S
+FV-24390,27/05/2023,"DÍAZ MARTÍN, SOFÍA",Sofia.diaz62@outlook.com,0034609382593,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,N
 FV-24729,28/05/2023,"TORRES OTERO, MARIO",mario.torres86@gmail.com,626909057,Boadilla,Bono 10 clases,"90,00",domiciliación,si
 FV-24002,01/06/2023,Natalia Sanz Álvarez,natalia.sanz67@gmail.com,680 997 258,28224,Trimestral Ilimitado,"189,00",efectivo,
 FV-24029,01/06/2023,Lucía Martínez Otero, lucia.martinez@gmail.com,+34 670 53 54 73,MAJADAHONDA,Bono 10 clases,"90,00",domiciliación,si
 FV-24637,01/06/2023,Rocío Serrano Jiménez,rocio.serrano6@gmail.com,+34 636 67 56 59,28220,Bono 10 clases,"90,00",tarjeta,N
-FV-24190,02/06/2023,Nerea Domínguez Rodríguez,nerea.dominguez@hotmail.com,34645109976,aravaca,Bono 10 clases,"90,00",tarjeta,S
-FV-24279,02/06/2023,Noelia Molina Sanz,noelia.molina@outlook.es,+34646531052,28223,Mensual Ilimitado,"69,00",domiciliación,
-FV-24066,03/06/2023,Samuel Castro Moreno,SAMUEL.CASTRO23@OUTLOOK.ES,650 484 006,Pozuelo ,Trimestral Ilimitado,"189,00",tarjeta,si
-FV-24038,10/06/2023,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@icloud.com,0034667190905,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,
-FV-24395,13/06/2023,"ORTIZ SANZ, ÓSCAR",OSCAR.ORTIZ@GMAIL.COM,0034621454667,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,
-FV-24164,19/06/2023,Daniel Ruiz Cortés,daniel.ruiz@icloud.com,0034619840880,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,No
-FV-24738,19/06/2023,"GARRIDO SÁNCHEZ, ANDREA",Andrea.garrido@icloud.com,619139182,28220,Mensual Ilimitado,"69,00",tarjeta,
-FV-24744,19/06/2023,"GARRIDO LÓPEZ, SERGIO",SERGIO.GARRIDO@OUTLOOK.ES ,687600246,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24190,02/06/2023,Nerea Domínguez Rodríguez,nerea.dominguez@outlook.es,34645109976,aravaca,Bono 10 clases,"90,00",tarjeta,S
+FV-24279,02/06/2023,Noelia Molina Sanz,noelia.molina@yahoo.es,+34646531052,28223,Mensual Ilimitado,"69,00",domiciliación,
+FV-24066,03/06/2023,Samuel Castro Moreno,SAMUEL.CASTRO23@ICLOUD.COM,650 484 006,Pozuelo ,Trimestral Ilimitado,"189,00",tarjeta,si
+FV-24038,10/06/2023,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@movistar.es,0034667190905,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,
+FV-24395,13/06/2023,"ORTIZ SANZ, ÓSCAR",OSCAR.ORTIZ@HOTMAIL.COM,0034621454667,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,
+FV-24164,19/06/2023,Daniel Ruiz Cortés,daniel.ruiz@telefonica.net,0034619840880,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,No
+FV-24738,19/06/2023,"GARRIDO SÁNCHEZ, ANDREA",Andrea.garrido@yahoo.com,619139182,28220,Mensual Ilimitado,"69,00",tarjeta,
+FV-24744,19/06/2023,"GARRIDO LÓPEZ, SERGIO",SERGIO.GARRIDO@YAHOO.ES ,687600246,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24655,25/06/2023,Ivan Dominguez Diaz,ivan.dominguez52@gmail.com,640-377-937,las rozas,Mensual Ilimitado,"69,00",efectivo,
-FV-24079,26/06/2023,"VÁZQUEZ JIMÉNEZ, MARCOS",marcos.vazquez@icloud.com,(+34) 665942605,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24376,26/06/2023,"BLANCO MUÑOZ, ROCÍO", rocio.blanco@gmail.com,0034665061057,MAJADAHONDA,Mensual Ilimitado,"69,00",bizum,S
-FV-24391,26/06/2023,"DÍAZ MARTÍN, SOFÍA",sofia.diaz62@yahoo.es,+34 609 38 25 93,28224,Mensual Ilimitado,"69,00",efectivo,N
+FV-24079,26/06/2023,"VÁZQUEZ JIMÉNEZ, MARCOS",marcos.vazquez@movistar.es,(+34) 665942605,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,N
+FV-24376,26/06/2023,"BLANCO MUÑOZ, ROCÍO", rocio.blanco@hotmail.com,0034665061057,MAJADAHONDA,Mensual Ilimitado,"69,00",bizum,S
+FV-24391,26/06/2023,"DÍAZ MARTÍN, SOFÍA",sofia.diaz62@outlook.com,+34 609 38 25 93,28224,Mensual Ilimitado,"69,00",efectivo,N
 FV-24730,01/07/2023,"TORRES OTERO, MARIO",mario.torres86@gmail.com,+34 626 90 90 57,Boadilla,Bono 10 clases,"90,00",efectivo,si
-FV-24280,02/07/2023,Noelia Molina Sanz,noelia.molina@outlook.es,646-531-052,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,
-FV-24039,10/07/2023,"NÚÑEZ ÁLVAREZ, NATALIA",NATALIA.NUNEZ@ICLOUD.COM,667 190 905,28223,Mensual Ilimitado,"69,00",bizum,
-FV-24191,11/07/2023,Nerea Domínguez Rodríguez,nerea.dominguez@hotmail.com,645109976,Aravaca (Madrid),Bono 10 clases,"90,00",tarjeta,S
-FV-24396,13/07/2023,Óscar Ortiz Sanz,oscar.ortiz@gmail.com,34621454667,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
+FV-24280,02/07/2023,Noelia Molina Sanz,noelia.molina@yahoo.es,646-531-052,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,
+FV-24039,10/07/2023,"NÚÑEZ ÁLVAREZ, NATALIA",NATALIA.NUNEZ@MOVISTAR.ES,667 190 905,28223,Mensual Ilimitado,"69,00",bizum,
+FV-24191,11/07/2023,Nerea Domínguez Rodríguez,nerea.dominguez@outlook.es,645109976,Aravaca (Madrid),Bono 10 clases,"90,00",tarjeta,S
+FV-24396,13/07/2023,Óscar Ortiz Sanz,oscar.ortiz@hotmail.com,34621454667,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
 FV-24689,18/07/2023,"ARRANZ HERNÁNDEZ, DIEGO",diego.arranz48@gmail.com,(+34) 611873970,28224,Trimestral Ilimitado,"189,00",domiciliación,
-FV-24165,19/07/2023,Daniel Ruiz Cortes,daniel.ruiz@icloud.com,+34 619 84 08 80,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,No
-FV-24739,19/07/2023,Andrea Garrido Sánchez,Andrea.garrido@icloud.com,+34 619 13 91 82,28220,Mensual Ilimitado,"69,00",domiciliación,
-FV-24745,19/07/2023,Sergio Garrido López,sergio.garrido@outlook.es,0034687600246,Boadilla,Mensual Ilimitado,"69,00",bizum,No
+FV-24165,19/07/2023,Daniel Ruiz Cortes,daniel.ruiz@telefonica.net,+34 619 84 08 80,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,No
+FV-24739,19/07/2023,Andrea Garrido Sánchez,Andrea.garrido@yahoo.com,+34 619 13 91 82,28220,Mensual Ilimitado,"69,00",domiciliación,
+FV-24745,19/07/2023,Sergio Garrido López,sergio.garrido@yahoo.es,0034687600246,Boadilla,Mensual Ilimitado,"69,00",bizum,No
 FV-24030,21/07/2023,Lucía Martínez Otero,lucia.martinez@gmail.com,+34670535473,MAJADAHONDA,Bono 10 clases,"90,00",domiciliación,si
 FV-24656,25/07/2023,Iván Domínguez Díaz,ivan.dominguez52@gmail.com,+34 640 37 79 37,las rozas,Mensual Ilimitado,"69,00",efectivo,
-FV-24080,26/07/2023,"VÁZQUEZ JIMÉNEZ, MARCOS",MARCOS.VAZQUEZ@ICLOUD.COM,(+34) 665942605,28223,Mensual Ilimitado,"69,00",domiciliación,N
-FV-24377,26/07/2023,Rocío Blanco Muñoz,rocio.blanco@gmail.com ,665-061-057,majadahonda,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24392,26/07/2023,Sofia Diaz Martin,sofia.diaz62@yahoo.es,+34 609 38 25 93,28224,Mensual Ilimitado,"69,00",domiciliación,N
-FV-24205,27/07/2023,"RUBIO LÓPEZ, CLAUDIA",claudia.rubio@yahoo.es,693433297,Aravaca (Madrid),Trimestral Ilimitado,"189,00",tarjeta,S
+FV-24080,26/07/2023,"VÁZQUEZ JIMÉNEZ, MARCOS",MARCOS.VAZQUEZ@MOVISTAR.ES,(+34) 665942605,28223,Mensual Ilimitado,"69,00",domiciliación,N
+FV-24377,26/07/2023,Rocío Blanco Muñoz,rocio.blanco@hotmail.com ,665-061-057,majadahonda,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24392,26/07/2023,Sofia Diaz Martin,sofia.diaz62@outlook.com,+34 609 38 25 93,28224,Mensual Ilimitado,"69,00",domiciliación,N
+FV-24205,27/07/2023,"RUBIO LÓPEZ, CLAUDIA",claudia.rubio@icloud.com,693433297,Aravaca (Madrid),Trimestral Ilimitado,"189,00",tarjeta,S
 FV-24638,30/07/2023,Rocío Serrano Jiménez,rocio.serrano6@gmail.com,(+34) 636675659,MAJADAHONDA,Bono 10 clases,"90,00",tarjeta,N
-FV-24281,01/08/2023,"MOLINA SANZ, NOELIA",noelia.molina@outlook.es,646 531 052,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,
-FV-24040,09/08/2023,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@icloud.com ,+34667190905,28223,Mensual Ilimitado,"69,00",bizum,
-FV-24397,12/08/2023,Óscar Ortiz Sanz,oscar.ortiz@gmail.com,621-454-667,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
-FV-24166,18/08/2023,Daniel Ruiz Cortés,daniel.ruiz@icloud.com,(+34) 619840880,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24281,01/08/2023,"MOLINA SANZ, NOELIA",noelia.molina@yahoo.es,646 531 052,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,
+FV-24040,09/08/2023,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@movistar.es ,+34667190905,28223,Mensual Ilimitado,"69,00",bizum,
+FV-24397,12/08/2023,Óscar Ortiz Sanz,oscar.ortiz@hotmail.com,621-454-667,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
+FV-24166,18/08/2023,Daniel Ruiz Cortés,daniel.ruiz@telefonica.net,(+34) 619840880,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24731,18/08/2023,"TORRES OTERO, MARIO",mario.torres86@gmail.com,+34626909057,Boadilla,Bono 10 clases,"90,00",domiciliación,si
-FV-24740,18/08/2023,Andrea Garrido Sánchez,andrea.garrido@icloud.com,619 139 182,MAJADAHONDA,Mensual Ilimitado,"69,00",bizum,
-FV-24153,21/08/2023,"MARTÍN LOZANO, BEATRIZ",beatriz.martin@outlook.es,34604699067,majadahonda,Trimestral Ilimitado,"189,00",efectivo,N
+FV-24740,18/08/2023,Andrea Garrido Sánchez,andrea.garrido@yahoo.com,619 139 182,MAJADAHONDA,Mensual Ilimitado,"69,00",bizum,
+FV-24153,21/08/2023,"MARTÍN LOZANO, BEATRIZ",beatriz.martin@yahoo.es,34604699067,majadahonda,Trimestral Ilimitado,"189,00",efectivo,N
 FV-24657,24/08/2023,Iván Domínguez Díaz,ivan.dominguez52@gmail.com,640-377-937,Las Rozas,Mensual Ilimitado,"69,00",efectivo,
-FV-24081,25/08/2023,Marcos Vázquez Jiménez,marcos.vazquez@icloud.com,665942605,28224,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24378,25/08/2023,Rocío Blanco Muñoz,rocio.blanco@gmail.com,+34 665 06 10 57,Majadahonda,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24393,25/08/2023,Sofía Díaz Martín,sofia.diaz62@yahoo.es,+34 609 38 25 93,Pozuelo,Mensual Ilimitado,"69,00",bizum,N
+FV-24081,25/08/2023,Marcos Vázquez Jiménez,marcos.vazquez@movistar.es,665942605,28224,Mensual Ilimitado,"69,00",tarjeta,N
+FV-24378,25/08/2023,Rocío Blanco Muñoz,rocio.blanco@hotmail.com,+34 665 06 10 57,Majadahonda,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24393,25/08/2023,Sofía Díaz Martín,sofia.diaz62@outlook.com,+34 609 38 25 93,Pozuelo,Mensual Ilimitado,"69,00",bizum,N
 FV-24003,31/08/2023,Natalia Sanz Alvarez,natalia.sanz67@gmail.com,+34 680 99 72 58,Pozuelo,Trimestral Ilimitado,"189,00",tarjeta,
-FV-24282,31/08/2023,Noelia Molina Sanz,Noelia.molina@outlook.es,646531052,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
-FV-24041,08/09/2023,Natalia Nunez Alvarez,natalia.nunez@icloud.com,+34667190905,Pozuelo,Mensual Ilimitado,"69,00",bizum,
-FV-24192,08/09/2023,Nerea Domínguez Rodríguez,nerea.dominguez@hotmail.com,645-109-976,Aravaca,Bono 10 clases,"90,00",tarjeta,S
-FV-24216,11/09/2023,Inés Díaz López,ines.diaz@outlook.es,622 761 976,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24398,11/09/2023,Oscar Ortiz Sanz,oscar.ortiz@gmail.com ,621-454-667,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
-FV-24167,17/09/2023,Daniel Ruiz Cortes,daniel.ruiz@icloud.com,34619840880,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24282,31/08/2023,Noelia Molina Sanz,Noelia.molina@yahoo.es,646531052,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
+FV-24041,08/09/2023,Natalia Nunez Alvarez,natalia.nunez@movistar.es,+34667190905,Pozuelo,Mensual Ilimitado,"69,00",bizum,
+FV-24192,08/09/2023,Nerea Domínguez Rodríguez,nerea.dominguez@outlook.es,645-109-976,Aravaca,Bono 10 clases,"90,00",tarjeta,S
+FV-24216,11/09/2023,Inés Díaz López,ines.diaz@icloud.com,622 761 976,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24398,11/09/2023,Oscar Ortiz Sanz,oscar.ortiz@hotmail.com ,621-454-667,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
+FV-24167,17/09/2023,Daniel Ruiz Cortes,daniel.ruiz@telefonica.net,34619840880,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24051,22/09/2023,Maria Ramos Otero,maria.ramos74@gmail.com,683-708-181,MAJADAHONDA,Mensual Ilimitado,"69,00",domiciliación,
 FV-24658,23/09/2023,"DOMÍNGUEZ DÍAZ, IVÁN",ivan.dominguez52@gmail.com,640-377-937,Las Rozas,Mensual Ilimitado,"69,00",bizum,
-FV-24082,24/09/2023,Marcos Vázquez Jiménez,marcos.vazquez@icloud.com,0034665942605,pozuelo de alarcon,Mensual Ilimitado,"69,00",bizum,N
-FV-24379,24/09/2023,"BLANCO MUÑOZ, ROCÍO",rocio.blanco@gmail.com,(+34) 665061057,majadahonda,Mensual Ilimitado,"69,00",efectivo,S
-FV-24283,30/09/2023,Noelia Molina Sanz,Noelia.molina@outlook.es,+34646531052,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
-FV-24193,07/10/2023,Nerea Domínguez Rodríguez,nerea.dominguez@hotmail.com ,645-109-976,Aravaca,Bono 10 clases,"90,00",efectivo,S
-FV-24042,08/10/2023,Natalia Núñez Álvarez,natalia.nunez@icloud.com,667190905,28223,Mensual Ilimitado,"69,00",tarjeta,
-FV-24217,11/10/2023,"DÍAZ LÓPEZ, INÉS",ines.diaz@outlook.es,(+34) 622761976,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24399,11/10/2023,Óscar Ortiz Sanz,oscar.ortiz@gmail.com,+34621454667,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,
+FV-24082,24/09/2023,Marcos Vázquez Jiménez,marcos.vazquez@movistar.es,0034665942605,pozuelo de alarcon,Mensual Ilimitado,"69,00",bizum,N
+FV-24379,24/09/2023,"BLANCO MUÑOZ, ROCÍO",rocio.blanco@hotmail.com,(+34) 665061057,majadahonda,Mensual Ilimitado,"69,00",efectivo,S
+FV-24283,30/09/2023,Noelia Molina Sanz,Noelia.molina@yahoo.es,+34646531052,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
+FV-24193,07/10/2023,Nerea Domínguez Rodríguez,nerea.dominguez@outlook.es ,645-109-976,Aravaca,Bono 10 clases,"90,00",efectivo,S
+FV-24042,08/10/2023,Natalia Núñez Álvarez,natalia.nunez@movistar.es,667190905,28223,Mensual Ilimitado,"69,00",tarjeta,
+FV-24217,11/10/2023,"DÍAZ LÓPEZ, INÉS",ines.diaz@icloud.com,(+34) 622761976,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,S
+FV-24399,11/10/2023,Óscar Ortiz Sanz,oscar.ortiz@hotmail.com,+34621454667,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,
 FV-24732,12/10/2023,Mario Torres Otero,mario.torres86@gmail.com,+34 626 90 90 57,Boadilla,Bono 10 clases,"90,00",bizum,si
-FV-24168,17/10/2023,"RUIZ CORTÉS, DANIEL",daniel.ruiz@icloud.com,619840880,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24168,17/10/2023,"RUIZ CORTÉS, DANIEL",daniel.ruiz@telefonica.net,619840880,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24690,17/10/2023,Diego Arranz Hernández,Diego.arranz48@gmail.com,(+34) 611873970,Pozuelo de Alarcón (Madrid),Trimestral Ilimitado,"189,00",tarjeta,
-FV-24528,20/10/2023,"SANZ MUÑOZ, SERGIO",Sergio.sanz@icloud.com,642 141 043,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,S
+FV-24528,20/10/2023,"SANZ MUÑOZ, SERGIO",Sergio.sanz@proton.me,642 141 043,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,S
 FV-24052,22/10/2023,"RAMOS OTERO, MARÍA",maria.ramos74@gmail.com,+34683708181,Majadahonda,Mensual Ilimitado,"69,00",domiciliación,
 FV-24659,23/10/2023,Ivan Dominguez Diaz,ivan.dominguez52@gmail.com,+34640377937,Las Rozas de Madrid,Mensual Ilimitado,"69,00",efectivo,
-FV-24083,24/10/2023,Marcos Vázquez Jiménez,marcos.vazquez@icloud.com,665942605,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,N
-FV-24206,26/10/2023,Claudia Rubio López,claudia.rubio@yahoo.es,0034693433297,Aravaca (Madrid),Trimestral Ilimitado,"189,00",domiciliación,S
-FV-24284,30/10/2023,"MOLINA SANZ, NOELIA",Noelia.molina@outlook.es,+34 646 53 10 52,28224,Mensual Ilimitado,"69,00",bizum,
+FV-24083,24/10/2023,Marcos Vázquez Jiménez,marcos.vazquez@movistar.es,665942605,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,N
+FV-24206,26/10/2023,Claudia Rubio López,claudia.rubio@icloud.com,0034693433297,Aravaca (Madrid),Trimestral Ilimitado,"189,00",domiciliación,S
+FV-24284,30/10/2023,"MOLINA SANZ, NOELIA",Noelia.molina@yahoo.es,+34 646 53 10 52,28224,Mensual Ilimitado,"69,00",bizum,
 FV-24232,02/11/2023,Héctor Cortés Iglesias,hector.cortes@gmail.com,+34693552522,Madrid,Mensual Ilimitado,"69,00",efectivo,No
-FV-24043,07/11/2023,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@icloud.com,(+34) 667190905,28224,Mensual Ilimitado,"69,00",efectivo,
-FV-24218,10/11/2023,Ines Diaz Lopez,ines.diaz@outlook.es,+34 622 76 19 76,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24400,10/11/2023,"ORTIZ SANZ, ÓSCAR",oscar.ortiz@gmail.com,(+34) 621454667,28223,Mensual Ilimitado,"69,00",bizum,
+FV-24043,07/11/2023,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@movistar.es,(+34) 667190905,28224,Mensual Ilimitado,"69,00",efectivo,
+FV-24218,10/11/2023,Ines Diaz Lopez,ines.diaz@icloud.com,+34 622 76 19 76,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,S
+FV-24400,10/11/2023,"ORTIZ SANZ, ÓSCAR",oscar.ortiz@hotmail.com,(+34) 621454667,28223,Mensual Ilimitado,"69,00",bizum,
 FV-24194,14/11/2023,"DOMÍNGUEZ RODRÍGUEZ, NEREA",,645-109-976,Aravaca,Bono 10 clases,"90,00",efectivo,S
-FV-24169,16/11/2023,"RUIZ CORTÉS, DANIEL",daniel.ruiz@icloud.com,619840880,Pozuelo,Mensual Ilimitado,"69,00",bizum,No
-FV-24529,19/11/2023,Sergio Sanz Munoz,sergio.sanz@icloud.com,642141043,28224,Mensual Ilimitado,"69,00",bizum,S
-FV-24154,20/11/2023,Beatriz Martín Lozano,beatriz.martin@outlook.es ,+34 604 69 90 67,MAJADAHONDA,Trimestral Ilimitado,"189,00",bizum,N
+FV-24169,16/11/2023,"RUIZ CORTÉS, DANIEL",daniel.ruiz@telefonica.net,619840880,Pozuelo,Mensual Ilimitado,"69,00",bizum,No
+FV-24529,19/11/2023,Sergio Sanz Munoz,sergio.sanz@proton.me,642141043,28224,Mensual Ilimitado,"69,00",bizum,S
+FV-24154,20/11/2023,Beatriz Martín Lozano,beatriz.martin@yahoo.es ,+34 604 69 90 67,MAJADAHONDA,Trimestral Ilimitado,"189,00",bizum,N
 FV-24053,21/11/2023,María Ramos Otero,maria.ramos74@gmail.com,(+34) 683708181,Majadahonda,Mensual Ilimitado,"69,00",tarjeta,
 FV-24111,22/11/2023,"NAVARRO SANZ, ADRIÁN",adrian.navarro34@gmail.com,0034640076649,las rozas,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24660,22/11/2023,"DOMÍNGUEZ DÍAZ, IVÁN",ivan.dominguez52@gmail.com,640 377 937,Las Rozas de Madrid,Mensual Ilimitado,"69,00",efectivo,
-FV-24084,23/11/2023,Marcos Vazquez Jimenez,marcos.vazquez@icloud.com,0034665942605,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,N
-FV-24285,29/11/2023,Noelia Molina Sanz,noelia.molina@outlook.es,646 531 052,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,
+FV-24084,23/11/2023,Marcos Vazquez Jimenez,marcos.vazquez@movistar.es,0034665942605,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,N
+FV-24285,29/11/2023,Noelia Molina Sanz,noelia.molina@yahoo.es,646 531 052,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,
 FV-24233,02/12/2023,Héctor Cortés Iglesias,hector.cortes@gmail.com,+34693552522,Madrid,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24733,03/12/2023,"TORRES OTERO, MARIO",mario.torres86@gmail.com,+34626909057,Boadilla,Bono 10 clases,"90,00",bizum,si
-FV-24044,07/12/2023,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@icloud.com,667-190-905,28223,Mensual Ilimitado,"69,00",bizum,
-FV-24219,10/12/2023,"DÍAZ LÓPEZ, INÉS",ines.diaz@outlook.es ,0034622761976,Pozuelo ,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24401,10/12/2023,Oscar Ortiz Sanz,Oscar.ortiz@gmail.com,(+34) 621454667,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,
+FV-24044,07/12/2023,"NÚÑEZ ÁLVAREZ, NATALIA",natalia.nunez@movistar.es,667-190-905,28223,Mensual Ilimitado,"69,00",bizum,
+FV-24219,10/12/2023,"DÍAZ LÓPEZ, INÉS",ines.diaz@icloud.com ,0034622761976,Pozuelo ,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24401,10/12/2023,Oscar Ortiz Sanz,Oscar.ortiz@hotmail.com,(+34) 621454667,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,
 FV-24639,12/12/2023,Rodrigo Moreno Jiménez,rodrigo.moreno@gmail.com,675-521-539,28223,Bono 10 clases,"90,00",tarjeta,si
-FV-24170,16/12/2023,"RUIZ CORTÉS, DANIEL",daniel.ruiz@icloud.com,619-840-880,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",domiciliación,No
-FV-24530,19/12/2023,Sergio Sanz Muñoz,Sergio.sanz@icloud.com,+34 642 14 10 43,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,S
+FV-24170,16/12/2023,"RUIZ CORTÉS, DANIEL",daniel.ruiz@telefonica.net,619-840-880,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",domiciliación,No
+FV-24530,19/12/2023,Sergio Sanz Muñoz,Sergio.sanz@proton.me,+34 642 14 10 43,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,S
 FV-24429,20/12/2023,Andrés Martín Pérez,ANDRES.MARTIN83@GMAIL.COM,643-434-649,28224,Bono 10 clases,"90,00",domiciliación,No
 FV-24054,21/12/2023,María Ramos Otero,maria.ramos74@gmail.com,683708181,28220,Mensual Ilimitado,"69,00",tarjeta,
 FV-24112,22/12/2023,Adrián Navarro Sanz,adrian.navarro34@gmail.com ,640-076-649,Las Rozas de Madrid,Mensual Ilimitado,"69,00",efectivo,S
 FV-24661,22/12/2023,Ivan Dominguez Diaz,ivan.dominguez52@gmail.com ,0034640377937,las rozas,Mensual Ilimitado,"69,00",tarjeta,
-FV-24085,23/12/2023,Marcos Vázquez Jiménez,marcos.vazquez@icloud.com,665-942-605,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,N
-FV-24532,30/12/2023,"JIMÉNEZ SERRANO, CRISTINA",cristina.jimenez@icloud.com,34639462676,aravaca,Mensual Ilimitado,"69,00",efectivo,si
+FV-24085,23/12/2023,Marcos Vázquez Jiménez,marcos.vazquez@movistar.es,665-942-605,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,N
+FV-24532,30/12/2023,"JIMÉNEZ SERRANO, CRISTINA",cristina.jimenez@telefonica.net,34639462676,aravaca,Mensual Ilimitado,"69,00",efectivo,si
 FV-24234,01/01/2024,Héctor Cortés Iglesias,hector.cortes@gmail.com,693 552 522,MADRID,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24174,05/01/2024,"MUÑOZ ÁLVAREZ, JULIA",JULIA.MUNOZ68@GMAIL.COM,650-424-741,las rozas,Trimestral Ilimitado,"189,00",bizum,N
-FV-24045,06/01/2024,Natalia Núñez Álvarez,Natalia.nunez@icloud.com,667-190-905,28223,Mensual Ilimitado,"69,00",domiciliación,
-FV-24402,09/01/2024,Óscar Ortiz Sanz,oscar.ortiz@gmail.com,(+34) 621454667,28223,Mensual Ilimitado,"69,00",tarjeta,
+FV-24045,06/01/2024,Natalia Núñez Álvarez,Natalia.nunez@movistar.es,667-190-905,28223,Mensual Ilimitado,"69,00",domiciliación,
+FV-24402,09/01/2024,Óscar Ortiz Sanz,oscar.ortiz@hotmail.com,(+34) 621454667,28223,Mensual Ilimitado,"69,00",tarjeta,
 FV-24131,11/01/2024,"MARÍN FERNÁNDEZ, ALBA",alba.marin51@hotmail.com,0034697450306,Pozuelo,Mensual Ilimitado,"69,00",bizum,
-FV-24171,15/01/2024,"RUIZ CORTÉS, DANIEL",daniel.ruiz@icloud.com ,0034619840880,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,No
-FV-24531,18/01/2024,"SANZ MUÑOZ, SERGIO",sergio.sanz@icloud.com,0034642141043,28223,Mensual Ilimitado,"69,00",tarjeta,S
+FV-24171,15/01/2024,"RUIZ CORTÉS, DANIEL",daniel.ruiz@telefonica.net ,0034619840880,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,No
+FV-24531,18/01/2024,"SANZ MUÑOZ, SERGIO",sergio.sanz@proton.me,0034642141043,28223,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24055,20/01/2024,"RAMOS OTERO, MARÍA",maria.ramos74@gmail.com,34683708181,Majadahonda,Mensual Ilimitado,"69,00",efectivo,
 FV-24723,20/01/2024,Javier Hernández Pérez,javier.hernandez@gmail.com,624-584-896,boadilla del monte,Mensual Ilimitado,"69,00",efectivo,No
-FV-24207,25/01/2024,Claudia Rubio López,Claudia.rubio@yahoo.es,+34693433297,aravaca,Trimestral Ilimitado,"189,00",tarjeta,S
-FV-24533,29/01/2024,"JIMÉNEZ SERRANO, CRISTINA",Cristina.jimenez@icloud.com ,639462676,aravaca,Mensual Ilimitado,"69,00",bizum,si
+FV-24207,25/01/2024,Claudia Rubio López,Claudia.rubio@icloud.com,+34693433297,aravaca,Trimestral Ilimitado,"189,00",tarjeta,S
+FV-24533,29/01/2024,"JIMÉNEZ SERRANO, CRISTINA",Cristina.jimenez@telefonica.net ,639462676,aravaca,Mensual Ilimitado,"69,00",bizum,si
 FV-24235,31/01/2024,"CORTÉS IGLESIAS, HÉCTOR",hector.cortes@gmail.com,0034693552522,madrid,Mensual Ilimitado,"69,00",bizum,No
-FV-24403,08/02/2024,"ORTIZ SANZ, ÓSCAR",oscar.ortiz@gmail.com ,621 454 667,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",efectivo,
+FV-24403,08/02/2024,"ORTIZ SANZ, ÓSCAR",oscar.ortiz@hotmail.com ,621 454 667,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",efectivo,
 FV-24430,09/02/2024,Andrés Martín Pérez,andres.martin83@gmail.com,+34643434649,Pozuelo,Bono 10 clases,"90,00",tarjeta,No
 FV-24132,10/02/2024,Alba Marín Fernández,alba.marin51@hotmail.com,+34 697 45 03 06,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,
-FV-24172,14/02/2024,"RUIZ CORTÉS, DANIEL",Daniel.ruiz@icloud.com,+34619840880,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24172,14/02/2024,"RUIZ CORTÉS, DANIEL",Daniel.ruiz@telefonica.net,+34619840880,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24056,19/02/2024,Maria Ramos Otero,maria.ramos74@gmail.com,683708181,Majadahonda,Mensual Ilimitado,"69,00",tarjeta,
-FV-24155,19/02/2024,"MARTÍN LOZANO, BEATRIZ",beatriz.martin@outlook.es,604 699 067,28220,Trimestral Ilimitado,"189,00",tarjeta,N
+FV-24155,19/02/2024,"MARTÍN LOZANO, BEATRIZ",beatriz.martin@yahoo.es,604 699 067,28220,Trimestral Ilimitado,"189,00",tarjeta,N
 FV-24724,19/02/2024,"HERNÁNDEZ PÉREZ, JAVIER",JAVIER.HERNANDEZ@GMAIL.COM,+34624584896,Boadilla del Monte,Mensual Ilimitado,"69,00",efectivo,No
-FV-24534,28/02/2024,Cristina Jiménez Serrano,cristina.jimenez@icloud.com,639-462-676,Aravaca,Mensual Ilimitado,"69,00",tarjeta,si
-FV-24617,28/02/2024,Álvaro González Núñez,alvaro.gonzalez@hotmail.com,(+34) 695507395,Boadilla del Monte,Bono 10 clases,"90,00",bizum,si
+FV-24534,28/02/2024,Cristina Jiménez Serrano,cristina.jimenez@telefonica.net,639-462-676,Aravaca,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24617,28/02/2024,Álvaro González Núñez,alvaro.gonzalez@hotmail.es,(+34) 695507395,Boadilla del Monte,Bono 10 clases,"90,00",bizum,si
 FV-24236,01/03/2024,Héctor Cortés Iglesias,Hector.cortes@gmail.com,(+34) 693552522,MADRID,Mensual Ilimitado,"69,00",domiciliación,No
-FV-24016,05/03/2024,"OTERO ALONSO, ANDRÉS",andres.otero82@outlook.es,688-116-533,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",efectivo,
-FV-24312,07/03/2024,Leire Otero Lozano,leire.otero23@hotmail.com,34646425774,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,
-FV-24404,09/03/2024,Óscar Ortiz Sanz,oscar.ortiz@gmail.com,34621454667,Pozuelo,Mensual Ilimitado,"69,00",bizum,
+FV-24016,05/03/2024,"OTERO ALONSO, ANDRÉS",andres.otero82@yahoo.es,688-116-533,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",efectivo,
+FV-24312,07/03/2024,Leire Otero Lozano,leire.otero23@outlook.es,34646425774,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,
+FV-24404,09/03/2024,Óscar Ortiz Sanz,oscar.ortiz@hotmail.com,34621454667,Pozuelo,Mensual Ilimitado,"69,00",bizum,
 FV-24252,10/03/2024,Jorge Otero Medina,jorge.otero@gmail.com,612169961,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",domiciliación,No
 FV-24133,11/03/2024,Alba Marin Fernandez,alba.marin51@hotmail.com,(+34) 697450306,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,
 FV-24173,15/03/2024,Daniel Ruiz Cortes,,619 840 880,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,No
 FV-24057,20/03/2024,"RAMOS OTERO, MARÍA",maria.ramos74@gmail.com ,0034683708181,majadahonda,Mensual Ilimitado,"69,00",bizum,
 FV-24725,20/03/2024,"HERNÁNDEZ PÉREZ, JAVIER",javier.hernandez@gmail.com,624-584-896,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24431,21/03/2024,Andrés Martín Pérez,andres.martin83@gmail.com,+34 643 43 46 49,Pozuelo,Bono 10 clases,"90,00",tarjeta,No
-FV-24535,29/03/2024,"JIMÉNEZ SERRANO, CRISTINA",cristina.jimenez@icloud.com,639 462 676,Aravaca,Mensual Ilimitado,"69,00",domiciliación,si
+FV-24535,29/03/2024,"JIMÉNEZ SERRANO, CRISTINA",cristina.jimenez@telefonica.net,639 462 676,Aravaca,Mensual Ilimitado,"69,00",domiciliación,si
 FV-24789,30/03/2024,Angel Arranz Nunez,,+34642488159,28223,Clase suelta,"15,00",domiciliación,
 FV-24237,31/03/2024,Héctor Cortés Iglesias,hector.cortes@gmail.com,0034693552522,Madrid,Mensual Ilimitado,"69,00",tarjeta,No
-FV-24017,04/04/2024,Andrés Otero Alonso,Andres.otero82@outlook.es,688 116 533,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
-FV-24326,04/04/2024,"DOMÍNGUEZ IGLESIAS, NATALIA",natalia.dominguez24@hotmail.com,686 841 169,pozuelo de alarcon,Mensual Ilimitado,"69,00",bizum,
+FV-24017,04/04/2024,Andrés Otero Alonso,Andres.otero82@yahoo.es,688 116 533,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
+FV-24326,04/04/2024,"DOMÍNGUEZ IGLESIAS, NATALIA",natalia.dominguez24@outlook.es,686 841 169,pozuelo de alarcon,Mensual Ilimitado,"69,00",bizum,
 FV-24175,05/04/2024,Julia Muñoz Álvarez, julia.munoz68@gmail.com,34650424741,Las Rozas de Madrid,Trimestral Ilimitado,"189,00",tarjeta,N
-FV-24313,06/04/2024,"OTERO LOZANO, LEIRE",Leire.otero23@hotmail.com,34646425774,Boadilla,Mensual Ilimitado,"69,00",tarjeta,
+FV-24313,06/04/2024,"OTERO LOZANO, LEIRE",Leire.otero23@outlook.es,34646425774,Boadilla,Mensual Ilimitado,"69,00",tarjeta,
 FV-24416,07/04/2024,Javier Molina López,Javier.molina5@gmail.com,656952515,Pozuelo,Mensual Ilimitado,"69,00",efectivo,N
-FV-24361,08/04/2024,Adrián Hernández Ortiz,adrian.hernandez@icloud.com,(+34) 674612491,Pozuelo,Mensual Ilimitado,"69,00",efectivo,
-FV-24405,08/04/2024,"ORTIZ SANZ, ÓSCAR",oscar.ortiz@gmail.com,(+34) 621454667,28223,Mensual Ilimitado,"69,00",efectivo,
+FV-24361,08/04/2024,Adrián Hernández Ortiz,adrian.hernandez@telefonica.net,(+34) 674612491,Pozuelo,Mensual Ilimitado,"69,00",efectivo,
+FV-24405,08/04/2024,"ORTIZ SANZ, ÓSCAR",oscar.ortiz@hotmail.com,(+34) 621454667,28223,Mensual Ilimitado,"69,00",efectivo,
 FV-24253,09/04/2024,Jorge Otero Medina,jorge.otero@gmail.com ,34612169961,Pozuelo ,Mensual Ilimitado,"69,00",efectivo,No
 FV-24134,10/04/2024,Alba Marín Fernández,alba.marin51@hotmail.com,697 450 306,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
 FV-24790,18/04/2024,Ángel Arranz Núñez,,642 488 159,28223,Clase suelta,"15,00",tarjeta,
 FV-24058,19/04/2024,"RAMOS OTERO, MARÍA",maria.ramos74@gmail.com,34683708181,MAJADAHONDA,Mensual Ilimitado,"69,00",tarjeta,
 FV-24726,19/04/2024,Javier Hernández Pérez,javier.hernandez@gmail.com,+34624584896,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,No
-FV-24208,25/04/2024,Claudia Rubio López,claudia.rubio@yahoo.es,693-433-297,Aravaca,Trimestral Ilimitado,"189,00",bizum,S
-FV-24536,28/04/2024,Cristina Jiménez Serrano,cristina.jimenez@icloud.com,639-462-676,aravaca,Mensual Ilimitado,"69,00",bizum,si
-FV-24618,28/04/2024,Alvaro Gonzalez Nunez,alvaro.gonzalez@hotmail.com,695 507 395,boadilla del monte,Bono 10 clases,"90,00",efectivo,si
+FV-24208,25/04/2024,Claudia Rubio López,claudia.rubio@icloud.com,693-433-297,Aravaca,Trimestral Ilimitado,"189,00",bizum,S
+FV-24536,28/04/2024,Cristina Jiménez Serrano,cristina.jimenez@telefonica.net,639-462-676,aravaca,Mensual Ilimitado,"69,00",bizum,si
+FV-24618,28/04/2024,Alvaro Gonzalez Nunez,alvaro.gonzalez@hotmail.es,695 507 395,boadilla del monte,Bono 10 clases,"90,00",efectivo,si
 FV-24238,30/04/2024,"CORTÉS IGLESIAS, HÉCTOR",hector.cortes@gmail.com,34693552522,MADRID,Mensual Ilimitado,"69,00",domiciliación,No
-FV-24018,04/05/2024,Andrés Otero Alonso,andres.otero82@outlook.es,688 116 533,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,
-FV-24327,04/05/2024,Natalia Domínguez Iglesias,natalia.dominguez24@hotmail.com,+34 686 84 11 69,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
-FV-24489,05/05/2024,Rocío Fernández Iglesias,rocio.fernandez2@hotmail.com,(+34) 631842455,Boadilla del Monte,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24314,06/05/2024,"OTERO LOZANO, LEIRE",Leire.otero23@hotmail.com,646425774,boadilla del monte,Mensual Ilimitado,"69,00",domiciliación,
+FV-24018,04/05/2024,Andrés Otero Alonso,andres.otero82@yahoo.es,688 116 533,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,
+FV-24327,04/05/2024,Natalia Domínguez Iglesias,natalia.dominguez24@outlook.es,+34 686 84 11 69,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
+FV-24489,05/05/2024,Rocío Fernández Iglesias,rocio.fernandez2@outlook.es,(+34) 631842455,Boadilla del Monte,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24314,06/05/2024,"OTERO LOZANO, LEIRE",Leire.otero23@outlook.es,646425774,boadilla del monte,Mensual Ilimitado,"69,00",domiciliación,
 FV-24417,07/05/2024,"MOLINA LÓPEZ, JAVIER",javier.molina5@gmail.com,0034656952515,28223,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24362,08/05/2024,Adrian Hernandez Ortiz,adrian.hernandez@icloud.com,674612491,28223,Mensual Ilimitado,"69,00",tarjeta,
-FV-24406,08/05/2024,"ORTIZ SANZ, ÓSCAR",oscar.ortiz@gmail.com ,34621454667,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
+FV-24362,08/05/2024,Adrian Hernandez Ortiz,adrian.hernandez@telefonica.net,674612491,28223,Mensual Ilimitado,"69,00",tarjeta,
+FV-24406,08/05/2024,"ORTIZ SANZ, ÓSCAR",oscar.ortiz@hotmail.com ,34621454667,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
 FV-24432,08/05/2024,Andrés Martín Pérez,andres.martin83@gmail.com ,643 434 649,Pozuelo ,Bono 10 clases,"90,00",efectivo,No
 FV-24254,09/05/2024,Jorge Otero Medina,jorge.otero@gmail.com,612-169-961,28224,Mensual Ilimitado,"69,00",bizum,No
 FV-24135,10/05/2024,Alba Marin Fernandez,alba.marin51@hotmail.com,+34 697 45 03 06,Pozuelo,Mensual Ilimitado,"69,00",efectivo,
 FV-24090,13/05/2024,Claudia Ruiz Alonso,claudia.ruiz13@gmail.com,0034666636963,pozuelo de alarcon,Mensual Ilimitado,"69,00",bizum,S
 FV-24059,19/05/2024,María Ramos Otero,maria.ramos74@gmail.com,(+34) 683708181,majadahonda,Mensual Ilimitado,"69,00",tarjeta,
-FV-24156,20/05/2024,"MARTÍN LOZANO, BEATRIZ",beatriz.martin@outlook.es,604-699-067,28220,Trimestral Ilimitado,"189,00",domiciliación,N
-FV-24537,28/05/2024,Cristina Jiménez Serrano,cristina.jimenez@icloud.com,0034639462676,aravaca,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24156,20/05/2024,"MARTÍN LOZANO, BEATRIZ",beatriz.martin@yahoo.es,604-699-067,28220,Trimestral Ilimitado,"189,00",domiciliación,N
+FV-24537,28/05/2024,Cristina Jiménez Serrano,cristina.jimenez@telefonica.net,0034639462676,aravaca,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24239,30/05/2024,Héctor Cortés Iglesias,Hector.cortes@gmail.com,34693552522,madrid,Mensual Ilimitado,"69,00",bizum,No
-FV-24019,03/06/2024,Andrés Otero Alonso,andres.otero82@outlook.es,0034688116533,Pozuelo ,Mensual Ilimitado,"69,00",domiciliación,
-FV-24328,03/06/2024,"DOMÍNGUEZ IGLESIAS, NATALIA",NATALIA.DOMINGUEZ24@HOTMAIL.COM,+34686841169,Pozuelo ,Mensual Ilimitado,"69,00",bizum,
-FV-24490,04/06/2024,"FERNÁNDEZ IGLESIAS, ROCÍO",rocio.fernandez2@hotmail.com,34631842455,Boadilla,Mensual Ilimitado,"69,00",tarjeta,S
+FV-24019,03/06/2024,Andrés Otero Alonso,andres.otero82@yahoo.es,0034688116533,Pozuelo ,Mensual Ilimitado,"69,00",domiciliación,
+FV-24328,03/06/2024,"DOMÍNGUEZ IGLESIAS, NATALIA",NATALIA.DOMINGUEZ24@OUTLOOK.ES,+34686841169,Pozuelo ,Mensual Ilimitado,"69,00",bizum,
+FV-24490,04/06/2024,"FERNÁNDEZ IGLESIAS, ROCÍO",rocio.fernandez2@outlook.es,34631842455,Boadilla,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24801,04/06/2024,"MOLINA NAVARRO, ÍÑIGO",,616178599,Pozuelo de Alarcón,Clase suelta,"15,00",domiciliación,
-FV-24315,05/06/2024,"OTERO LOZANO, LEIRE",leire.otero23@hotmail.com,+34646425774,boadilla del monte,Mensual Ilimitado,"69,00",bizum,
+FV-24315,05/06/2024,"OTERO LOZANO, LEIRE",leire.otero23@outlook.es,+34646425774,boadilla del monte,Mensual Ilimitado,"69,00",bizum,
 FV-24418,06/06/2024,"MOLINA LÓPEZ, JAVIER",javier.molina5@gmail.com,(+34) 656952515,28223,Mensual Ilimitado,"69,00",domiciliación,N
-FV-24363,07/06/2024,"HERNÁNDEZ ORTIZ, ADRIÁN",adrian.hernandez@icloud.com,0034674612491,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,
-FV-24407,07/06/2024,Óscar Ortiz Sanz,Oscar.ortiz@gmail.com,621-454-667,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
-FV-24619,07/06/2024,Alvaro Gonzalez Nunez,alvaro.gonzalez@hotmail.com,34695507395,boadilla del monte,Bono 10 clases,"90,00",tarjeta,si
+FV-24363,07/06/2024,"HERNÁNDEZ ORTIZ, ADRIÁN",adrian.hernandez@telefonica.net,0034674612491,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,
+FV-24407,07/06/2024,Óscar Ortiz Sanz,Oscar.ortiz@hotmail.com,621-454-667,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
+FV-24619,07/06/2024,Alvaro Gonzalez Nunez,alvaro.gonzalez@hotmail.es,34695507395,boadilla del monte,Bono 10 clases,"90,00",tarjeta,si
 FV-24136,09/06/2024,Alba Marín Fernández,alba.marin51@hotmail.com,0034697450306,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,
 FV-24589,09/06/2024,"NAVARRO OTERO, ÁLVARO",alvaro.navarro@hotmail.com,698896346,las rozas,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24091,12/06/2024,Claudia Ruiz Alonso,claudia.ruiz13@gmail.com,666 636 963,28223,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24306,12/06/2024,Leire González Vázquez,leire.gonzalez@icloud.com,34609464757,POZUELO DE ALARCÓN,Trimestral Ilimitado,"189,00",bizum,S
+FV-24306,12/06/2024,Leire González Vázquez,leire.gonzalez@movistar.es,34609464757,POZUELO DE ALARCÓN,Trimestral Ilimitado,"189,00",bizum,S
 FV-24802,12/06/2024,Íñigo Molina Navarro,,616 178 599,28223,Clase suelta,"15,00",efectivo,
 FV-24433,16/06/2024,Andrés Martín Pérez,andres.martin83@gmail.com,(+34) 643434649,Pozuelo,Bono 10 clases,"90,00",bizum,No
 FV-24060,18/06/2024,María Ramos Otero,maria.ramos74@gmail.com,(+34) 683708181,Majadahonda,Mensual Ilimitado,"69,00",bizum,
 FV-24804,21/06/2024,Raquel Sanchez Torres,,(+34) 644988025,boadilla del monte,Clase suelta,"15,00",domiciliación,
 FV-24803,22/06/2024,Íñigo Molina Navarro,,+34616178599,Pozuelo ,Clase suelta,"15,00",bizum,
-FV-24538,27/06/2024,Cristina Jiménez Serrano,cristina.jimenez@icloud.com,0034639462676,Aravaca,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24538,27/06/2024,Cristina Jiménez Serrano,cristina.jimenez@telefonica.net,0034639462676,Aravaca,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24240,29/06/2024,Héctor Cortés Iglesias,hector.cortes@gmail.com,693552522,madrid,Mensual Ilimitado,"69,00",domiciliación,No
-FV-24020,03/07/2024,Andrés Otero Alonso,andres.otero82@outlook.es,+34688116533,Pozuelo ,Mensual Ilimitado,"69,00",efectivo,
-FV-24329,03/07/2024,Natalia Domínguez Iglesias,Natalia.dominguez24@hotmail.com,+34 686 84 11 69,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,
-FV-24491,04/07/2024,"FERNÁNDEZ IGLESIAS, ROCÍO",rocio.fernandez2@hotmail.com,631-842-455,boadilla del monte,Mensual Ilimitado,"69,00",efectivo,S
+FV-24020,03/07/2024,Andrés Otero Alonso,andres.otero82@yahoo.es,+34688116533,Pozuelo ,Mensual Ilimitado,"69,00",efectivo,
+FV-24329,03/07/2024,Natalia Domínguez Iglesias,Natalia.dominguez24@outlook.es,+34 686 84 11 69,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,
+FV-24491,04/07/2024,"FERNÁNDEZ IGLESIAS, ROCÍO",rocio.fernandez2@outlook.es,631-842-455,boadilla del monte,Mensual Ilimitado,"69,00",efectivo,S
 FV-24176,05/07/2024,Julia Muñoz Álvarez,,0034650424741,Las Rozas,Trimestral Ilimitado,"189,00",domiciliación,N
-FV-24316,05/07/2024,Leire Otero Lozano,LEIRE.OTERO23@HOTMAIL.COM,(+34) 646425774,Boadilla del Monte,Mensual Ilimitado,"69,00",domiciliación,
+FV-24316,05/07/2024,Leire Otero Lozano,LEIRE.OTERO23@OUTLOOK.ES,(+34) 646425774,Boadilla del Monte,Mensual Ilimitado,"69,00",domiciliación,
 FV-24805,05/07/2024,Raquel Sánchez Torres,,+34 644 98 80 25,boadilla del monte,Clase suelta,"15,00",domiciliación,
 FV-24419,06/07/2024,Javier Molina López,javier.molina5@gmail.com,(+34) 656952515,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24364,07/07/2024,Adrian Hernandez Ortiz,adrian.hernandez@icloud.com,(+34) 674612491,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,
+FV-24364,07/07/2024,Adrian Hernandez Ortiz,adrian.hernandez@telefonica.net,(+34) 674612491,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,
 FV-24408,08/07/2024,"BLANCO CASTRO, IRENE",irene.blanco@hotmail.com,(+34) 603177084,Majadahonda,Mensual Ilimitado,"69,00",domiciliación,
 FV-24137,09/07/2024,Alba Marin Fernandez,alba.marin51@hotmail.com,+34 697 45 03 06,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,
 FV-24590,09/07/2024,Álvaro Navarro Otero,alvaro.navarro@hotmail.com,698-896-346,Las Rozas de Madrid,Mensual Ilimitado,"69,00",tarjeta,N
@@ -274,51 +274,51 @@ FV-24409,13/07/2024,"JIMÉNEZ ALONSO, ÁNGEL",Angel.jimenez@gmail.com,(+34) 6580
 FV-24807,15/07/2024,Raquel Sánchez Torres,,+34644988025,Boadilla,Clase suelta,"15,00",tarjeta,
 FV-24061,18/07/2024,María Ramos Otero,maria.ramos74@gmail.com,683-708-181,28220,Mensual Ilimitado,"69,00",efectivo,
 FV-24806,21/07/2024,Raquel Sánchez Torres,,0034644988025,Boadilla,Clase suelta,"15,00",efectivo,
-FV-24209,25/07/2024,Claudia Rubio Lopez,claudia.rubio@yahoo.es,0034693433297,Aravaca,Trimestral Ilimitado,"189,00",bizum,S
-FV-24539,27/07/2024,Cristina Jiménez Serrano,cristina.jimenez@icloud.com,639462676,aravaca,Mensual Ilimitado,"69,00",domiciliación,si
-FV-24148,28/07/2024,Alejandro Lopez Gil,Alejandro.lopez@gmail.com,34691716954,Boadilla del Monte,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24330,02/08/2024,"DOMÍNGUEZ IGLESIAS, NATALIA",natalia.dominguez24@hotmail.com,+34686841169,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
+FV-24209,25/07/2024,Claudia Rubio Lopez,claudia.rubio@icloud.com,0034693433297,Aravaca,Trimestral Ilimitado,"189,00",bizum,S
+FV-24539,27/07/2024,Cristina Jiménez Serrano,cristina.jimenez@telefonica.net,639462676,aravaca,Mensual Ilimitado,"69,00",domiciliación,si
+FV-24148,28/07/2024,Alejandro Lopez Gil,Alejandro.lopez@hotmail.com,34691716954,Boadilla del Monte,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24330,02/08/2024,"DOMÍNGUEZ IGLESIAS, NATALIA",natalia.dominguez24@outlook.es,+34686841169,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
 FV-24434,03/08/2024,Andrés Martín Pérez,andres.martin83@gmail.com,+34 643 43 46 49,Pozuelo,Bono 10 clases,"90,00",domiciliación,No
-FV-24492,03/08/2024,Rocio Fernandez Iglesias,rocio.fernandez2@hotmail.com,(+34) 631842455,boadilla del monte,Mensual Ilimitado,"69,00",bizum,S
-FV-24317,04/08/2024,Leire Otero Lozano,leire.otero23@hotmail.com,646 425 774,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,
+FV-24492,03/08/2024,Rocio Fernandez Iglesias,rocio.fernandez2@outlook.es,(+34) 631842455,boadilla del monte,Mensual Ilimitado,"69,00",bizum,S
+FV-24317,04/08/2024,Leire Otero Lozano,leire.otero23@outlook.es,646 425 774,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,
 FV-24420,05/08/2024,"MOLINA LÓPEZ, JAVIER",javier.molina5@gmail.com ,+34656952515,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,N
-FV-24365,06/08/2024,"HERNÁNDEZ ORTIZ, ADRIÁN",adrian.hernandez@icloud.com,+34 674 61 24 91,28224,Mensual Ilimitado,"69,00",bizum,
+FV-24365,06/08/2024,"HERNÁNDEZ ORTIZ, ADRIÁN",adrian.hernandez@telefonica.net,+34 674 61 24 91,28224,Mensual Ilimitado,"69,00",bizum,
 FV-24138,08/08/2024,Alba Marin Fernandez,Alba.marin51@hotmail.com,697450306,28224,Mensual Ilimitado,"69,00",tarjeta,
 FV-24591,08/08/2024,"NAVARRO OTERO, ÁLVARO",alvaro.navarro@hotmail.com,34698896346,Las Rozas,Mensual Ilimitado,"69,00",efectivo,N
 FV-24093,11/08/2024,Claudia Ruiz Alonso,Claudia.ruiz13@gmail.com,0034666636963,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,S
 FV-24410,12/08/2024,Ángel Jiménez Alonso,angel.jimenez@gmail.com,658 081 833,28223,Mensual Ilimitado,"69,00",efectivo,S
 FV-24062,17/08/2024,María Ramos Otero,maria.ramos74@gmail.com,+34 683 70 81 81,majadahonda,Mensual Ilimitado,"69,00",tarjeta,
 FV-24157,19/08/2024,Beatriz Martín Lozano,,(+34) 604699067,28220,Trimestral Ilimitado,"189,00",efectivo,N
-FV-24540,26/08/2024,"JIMÉNEZ SERRANO, CRISTINA",cristina.jimenez@icloud.com,639 462 676,aravaca,Mensual Ilimitado,"69,00",bizum,si
+FV-24540,26/08/2024,"JIMÉNEZ SERRANO, CRISTINA",cristina.jimenez@telefonica.net,639 462 676,aravaca,Mensual Ilimitado,"69,00",bizum,si
 FV-24004,27/08/2024,Sofía Sanz Blanco,Sofia.sanz86@gmail.com,692851964,Pozuelo,Bono 10 clases,"90,00",bizum,No
-FV-24149,00/05/2024,"LÓPEZ GIL, ALEJANDRO",alejandro.lopez@gmail.com,34691716954,Boadilla,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24331,01/09/2024,Natalia Domínguez Iglesias,natalia.dominguez24@hotmail.com,+34686841169,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
-FV-24493,02/09/2024,"FERNÁNDEZ IGLESIAS, ROCÍO",rocio.fernandez2@hotmail.com,+34631842455,Boadilla,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24318,03/09/2024,Leire Otero Lozano,leire.otero23@hotmail.com,646-425-774,Boadilla,Mensual Ilimitado,"69,00",domiciliación,
+FV-24149,00/05/2024,"LÓPEZ GIL, ALEJANDRO",alejandro.lopez@hotmail.com,34691716954,Boadilla,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24331,01/09/2024,Natalia Domínguez Iglesias,natalia.dominguez24@outlook.es,+34686841169,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
+FV-24493,02/09/2024,"FERNÁNDEZ IGLESIAS, ROCÍO",rocio.fernandez2@outlook.es,+34631842455,Boadilla,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24318,03/09/2024,Leire Otero Lozano,leire.otero23@outlook.es,646-425-774,Boadilla,Mensual Ilimitado,"69,00",domiciliación,
 FV-24421,04/09/2024,"MOLINA LÓPEZ, JAVIER",javier.molina5@gmail.com ,34656952515,pozuelo de alarcon,Mensual Ilimitado,"69,00",domiciliación,N
-FV-24366,05/09/2024,Adrián Hernández Ortiz,adrian.hernandez@icloud.com,+34674612491,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
+FV-24366,05/09/2024,Adrián Hernández Ortiz,adrian.hernandez@telefonica.net,+34674612491,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
 FV-24139,07/09/2024,Alba Marín Fernández,alba.marin51@hotmail.com,+34 697 45 03 06,28224,Mensual Ilimitado,"69,00",tarjeta,
 FV-24592,07/09/2024,Álvaro Navarro Otero,alvaro.navarro@hotmail.com,+34698896346,Las Rozas,Mensual Ilimitado,"69,00",bizum,N
 FV-24094,10/09/2024,Claudia Ruiz Alonso,claudia.ruiz13@gmail.com,34666636963,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,S
-FV-24307,11/09/2024,Leire González Vázquez,leire.gonzalez@icloud.com,34609464757,POZUELO DE ALARCÓN,Trimestral Ilimitado,"189,00",bizum,S
+FV-24307,11/09/2024,Leire González Vázquez,leire.gonzalez@movistar.es,34609464757,POZUELO DE ALARCÓN,Trimestral Ilimitado,"189,00",bizum,S
 FV-24411,11/09/2024,"JIMÉNEZ ALONSO, ÁNGEL",angel.jimenez@gmail.com,+34 658 08 18 33,28224,Mensual Ilimitado,"69,00",bizum,S
 FV-24644,11/09/2024,Javier Gil Martín,javier.gil@gmail.com,640 501 151,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,si
-FV-24705,15/09/2024,"VÁZQUEZ ORTIZ, ÁLVARO",alvaro.vazquez@gmail.com,635192853,pozuelo de alarcon,Bono 10 clases,"90,00",efectivo,
+FV-24705,15/09/2024,"VÁZQUEZ ORTIZ, ÁLVARO",alvaro.vazquez@hotmail.com,635192853,pozuelo de alarcon,Bono 10 clases,"90,00",efectivo,
 FV-24464,16/09/2024,Héctor Pérez Gutiérrez,hector.perez@gmail.com ,+34668882548,Pozuelo de Alarcón,Bono 10 clases,"90,00",efectivo,si
 FV-24791,18/09/2024,Lucía Medina González,,34665815808,MADRID,Clase suelta,"15,00",domiciliación,
 FV-24435,19/09/2024,Andrés Martín Pérez,andres.martin83@gmail.com,0034643434649,Pozuelo,Bono 10 clases,"90,00",bizum,No
 FV-24198,21/09/2024,Alejandro Rubio Iglesias,Alejandro.rubio@gmail.com,0034657117836,Boadilla,Mensual Ilimitado,"69,00",efectivo,si
-FV-24545,24/09/2024,Marta Rodríguez Iglesias,marta.rodriguez@hotmail.com,679-311-350,28224,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24541,25/09/2024,Cristina Jiménez Serrano,cristina.jimenez@icloud.com,+34 639 46 26 76,aravaca,Mensual Ilimitado,"69,00",domiciliación,si
+FV-24545,24/09/2024,Marta Rodríguez Iglesias,marta.rodriguez@hotmail.es,679-311-350,28224,Mensual Ilimitado,"69,00",tarjeta,N
+FV-24541,25/09/2024,Cristina Jiménez Serrano,cristina.jimenez@telefonica.net,+34 639 46 26 76,aravaca,Mensual Ilimitado,"69,00",domiciliación,si
 FV-24809,25/09/2024,"DÍAZ DOMÍNGUEZ, ROCÍO",,34696763933,28223,Clase suelta,"15,00",domiciliación,
-FV-24150,26/09/2024,Alejandro Lopez Gil,Alejandro.lopez@gmail.com,691716954,boadilla del monte,Mensual Ilimitado,"69,00",bizum,S
+FV-24150,26/09/2024,Alejandro Lopez Gil,Alejandro.lopez@hotmail.com,691716954,boadilla del monte,Mensual Ilimitado,"69,00",bizum,S
 FV-24210,28/09/2024,Samuel Núñez Castro,samuel.nunez@gmail.com,691 333 037,MADRID,Bono 10 clases,"90,00",tarjeta,N
-FV-24332,01/10/2024,"DOMÍNGUEZ IGLESIAS, NATALIA",natalia.dominguez24@hotmail.com,+34686841169,Pozuelo ,Mensual Ilimitado,"69,00",domiciliación,
-FV-24494,02/10/2024,"FERNÁNDEZ IGLESIAS, ROCÍO",rocio.fernandez2@hotmail.com,+34 631 84 24 55,Boadilla,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24319,03/10/2024,Leire Otero Lozano,Leire.otero23@hotmail.com,(+34) 646425774,Boadilla del Monte,Mensual Ilimitado,"69,00",domiciliación,
+FV-24332,01/10/2024,"DOMÍNGUEZ IGLESIAS, NATALIA",natalia.dominguez24@outlook.es,+34686841169,Pozuelo ,Mensual Ilimitado,"69,00",domiciliación,
+FV-24494,02/10/2024,"FERNÁNDEZ IGLESIAS, ROCÍO",rocio.fernandez2@outlook.es,+34 631 84 24 55,Boadilla,Mensual Ilimitado,"69,00",tarjeta,S
+FV-24319,03/10/2024,Leire Otero Lozano,Leire.otero23@outlook.es,(+34) 646425774,Boadilla del Monte,Mensual Ilimitado,"69,00",domiciliación,
 FV-24334,03/10/2024,Jorge Ruiz Jimenez,jorge.ruiz@gmail.com,0034648488845,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24422,04/10/2024,Javier Molina López,javier.molina5@gmail.com,656952515,28223,Mensual Ilimitado,"69,00",domiciliación,N
-FV-24367,05/10/2024,Adrián Hernández Ortiz,adrian.hernandez@icloud.com,674612491,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
+FV-24367,05/10/2024,Adrián Hernández Ortiz,adrian.hernandez@telefonica.net,674612491,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
 FV-24140,07/10/2024,Alba Marín Fernández,@gmail.com,697 450 306,pozuelo de alarcon,Mensual Ilimitado,"69,00",efectivo,
 FV-24593,07/10/2024,"NAVARRO OTERO, ÁLVARO",alvaro.navarro@hotmail.com ,+34 698 89 63 46,Las Rozas,Mensual Ilimitado,"69,00",efectivo,N
 FV-24691,10/10/2024,Javier Rubio Martínez,Javier.rubio@hotmail.com,(+34) 649908036,Pozuelo de Alarcón (Madrid),Trimestral Ilimitado,"189,00",tarjeta,S
@@ -327,40 +327,40 @@ FV-24412,11/10/2024,"JIMÉNEZ ALONSO, ÁNGEL",angel.jimenez@gmail.com,(+34) 6580
 FV-24296,19/10/2024,"IGLESIAS RUBIO, IVÁN",Ivan.iglesias@gmail.com,(+34) 621397776,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",domiciliación,No
 FV-24199,21/10/2024,Alejandro Rubio Iglesias,alejandro.rubio@gmail.com,+34657117836,Boadilla,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24436,22/10/2024,Andrés Martín Pérez,andres.martin83@gmail.com,(+34) 643434649,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",domiciliación,No
-FV-24546,24/10/2024,"RODRÍGUEZ IGLESIAS, MARTA",marta.rodriguez@hotmail.com,+34679311350,28224,Mensual Ilimitado,"69,00",tarjeta,N
+FV-24546,24/10/2024,"RODRÍGUEZ IGLESIAS, MARTA",marta.rodriguez@hotmail.es,+34679311350,28224,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24005,25/10/2024,Sofía Sanz Blanco,Sofia.sanz86@gmail.com,+34692851964,pozuelo de alarcon,Bono 10 clases,"90,00",bizum,No
-FV-24542,25/10/2024,Cristina Jiménez Serrano,cristina.jimenez@icloud.com,+34 639 46 26 76,Aravaca,Mensual Ilimitado,"69,00",domiciliación,si
+FV-24542,25/10/2024,Cristina Jiménez Serrano,cristina.jimenez@telefonica.net,+34 639 46 26 76,Aravaca,Mensual Ilimitado,"69,00",domiciliación,si
 FV-24812,25/10/2024,"DÍAZ DOMÍNGUEZ, ROCÍO",,696 763 933,POZUELO DE ALARCÓN,Clase suelta,"15,00",efectivo,
-FV-24151,26/10/2024,"LÓPEZ GIL, ALEJANDRO",ALEJANDRO.LOPEZ@GMAIL.COM,(+34) 691716954,boadilla del monte,Mensual Ilimitado,"69,00",bizum,S
-FV-24706,27/10/2024,"VÁZQUEZ ORTIZ, ÁLVARO",alvaro.vazquez@gmail.com,0034635192853,Pozuelo de Alarcón,Bono 10 clases,"90,00",efectivo,
+FV-24151,26/10/2024,"LÓPEZ GIL, ALEJANDRO",ALEJANDRO.LOPEZ@HOTMAIL.COM,(+34) 691716954,boadilla del monte,Mensual Ilimitado,"69,00",bizum,S
+FV-24706,27/10/2024,"VÁZQUEZ ORTIZ, ÁLVARO",alvaro.vazquez@hotmail.com,0034635192853,Pozuelo de Alarcón,Bono 10 clases,"90,00",efectivo,
 FV-24811,27/10/2024,Rocío Díaz Domínguez,,696 763 933,Pozuelo ,Clase suelta,"15,00",domiciliación,
-FV-24333,31/10/2024,Natalia Domínguez Iglesias,Natalia.dominguez24@hotmail.com ,686 841 169,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
+FV-24333,31/10/2024,Natalia Domínguez Iglesias,Natalia.dominguez24@outlook.es ,686 841 169,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
 FV-24465,31/10/2024,Hector Perez Gutierrez,hector.perez@gmail.com,34668882548,Pozuelo,Bono 10 clases,"90,00",domiciliación,si
-FV-24495,01/11/2024,Rocío Fernández Iglesias,rocio.fernandez2@hotmail.com,631 842 455,Boadilla,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24320,02/11/2024,Leire Otero Lozano,leire.otero23@hotmail.com,+34646425774,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,
+FV-24495,01/11/2024,Rocío Fernández Iglesias,rocio.fernandez2@outlook.es,631 842 455,Boadilla,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24320,02/11/2024,Leire Otero Lozano,leire.otero23@outlook.es,+34646425774,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,
 FV-24335,02/11/2024,Jorge Ruiz Jiménez,Jorge.ruiz@gmail.com,+34648488845,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,S
-FV-24664,02/11/2024,Óscar Ibáñez Gil,oscar.ibanez@gmail.com,605555901,28223,Mensual Ilimitado,"69,00",domiciliación,
+FV-24664,02/11/2024,Óscar Ibáñez Gil,oscar.ibanez@hotmail.com,605555901,28223,Mensual Ilimitado,"69,00",domiciliación,
 FV-24423,03/11/2024,Javier Molina Lopez,javier.molina5@gmail.com,34656952515,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,N
-FV-24368,04/11/2024,Adrian Hernandez Ortiz,adrian.hernandez@icloud.com,+34674612491,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
+FV-24368,04/11/2024,Adrian Hernandez Ortiz,adrian.hernandez@telefonica.net,+34674612491,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
 FV-24141,06/11/2024,Alba Marin Fernandez,Alba.marin51@hotmail.com,+34697450306,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,
 FV-24594,06/11/2024,"NAVARRO OTERO, ÁLVARO",alvaro.navarro@hotmail.com,34698896346,Las Rozas,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24413,10/11/2024,"JIMÉNEZ ALONSO, ÁNGEL",Angel.jimenez@gmail.com,658-081-833,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,S
 FV-24297,18/11/2024,Iván Iglesias Rubio,Ivan.iglesias@gmail.com,34621397776,28224,Mensual Ilimitado,"69,00",bizum,No
 FV-24211,19/11/2024,Samuel Núñez Castro,samuel.nunez@gmail.com,+34691333037,MADRID,Bono 10 clases,"90,00",tarjeta,N
 FV-24200,20/11/2024,Alejandro Rubio Iglesias,alejandro.rubio@gmail.com,657117836,Boadilla,Mensual Ilimitado,"69,00",domiciliación,si
-FV-24241,21/11/2024,Raquel Blanco Ruiz,raquel.blanco37@gmail.com ,608 436 204,majadahonda,Bono 10 clases,"90,00",efectivo,si
-FV-24547,23/11/2024,"RODRÍGUEZ IGLESIAS, MARTA", marta.rodriguez@hotmail.com,679-311-350,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,N
+FV-24241,21/11/2024,Raquel Blanco Ruiz,raquel.blanco37@hotmail.com ,608 436 204,majadahonda,Bono 10 clases,"90,00",efectivo,si
+FV-24547,23/11/2024,"RODRÍGUEZ IGLESIAS, MARTA", marta.rodriguez@hotmail.es,679-311-350,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,N
 FV-24152,25/11/2024,Alejandro López Gil,,+34 691 71 69 54,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24496,01/12/2024,"FERNÁNDEZ IGLESIAS, ROCÍO",rocio.fernandez2@hotmail.com,631 842 455,boadilla del monte,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24321,02/12/2024,Leire Otero Lozano,leire.otero23@hotmail.com,34646425774,Boadilla,Mensual Ilimitado,"69,00",domiciliación,
+FV-24496,01/12/2024,"FERNÁNDEZ IGLESIAS, ROCÍO",rocio.fernandez2@outlook.es,631 842 455,boadilla del monte,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24321,02/12/2024,Leire Otero Lozano,leire.otero23@outlook.es,34646425774,Boadilla,Mensual Ilimitado,"69,00",domiciliación,
 FV-24336,02/12/2024,Jorge Ruiz Jiménez,jorge.ruiz@gmail.com,648488845,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24665,02/12/2024,Óscar Ibáñez Gil,oscar.ibanez@gmail.com,0034605555901,Pozuelo ,Mensual Ilimitado,"69,00",efectivo,
+FV-24665,02/12/2024,Óscar Ibáñez Gil,oscar.ibanez@hotmail.com,0034605555901,Pozuelo ,Mensual Ilimitado,"69,00",efectivo,
 FV-24424,03/12/2024,Javier Molina López,javier.molina5@gmail.com,+34 656 95 25 15,28223,Mensual Ilimitado,"69,00",bizum,N
 FV-24784,03/12/2024,"NAVARRO ARRANZ, VÍCTOR",,697-857-028,Pozuelo,Clase suelta,"15,00",efectivo,
-FV-24369,04/12/2024,Adrian Hernandez Ortiz,adrian.hernandez@icloud.com,(+34) 674612491,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",domiciliación,
+FV-24369,04/12/2024,Adrian Hernandez Ortiz,adrian.hernandez@telefonica.net,(+34) 674612491,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",domiciliación,
 FV-24142,06/12/2024,"MARÍN FERNÁNDEZ, ALBA",alba.marin51@hotmail.com,+34697450306,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
 FV-24595,06/12/2024,"NAVARRO OTERO, ÁLVARO",alvaro.navarro@hotmail.com,(+34) 698896346,Las Rozas,Mensual Ilimitado,"69,00",efectivo,N
-FV-24707,08/12/2024,Álvaro Vázquez Ortiz,alvaro.vazquez@gmail.com,(+34) 635192853,pozuelo de alarcon,Bono 10 clases,"90,00",bizum,
+FV-24707,08/12/2024,Álvaro Vázquez Ortiz,alvaro.vazquez@hotmail.com,(+34) 635192853,pozuelo de alarcon,Bono 10 clases,"90,00",bizum,
 FV-24414,10/12/2024,"JIMÉNEZ ALONSO, ÁNGEL",angel.jimenez@gmail.com,+34 658 08 18 33,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,S
 FV-24453,11/12/2024,Rodrigo Fernández Arranz,rodrigo.fernandez41@gmail.com,0034686749306,28224,Bono 10 clases,"90,00",tarjeta,N
 FV-24437,15/12/2024,"MARTÍN PÉREZ, ANDRÉS",andres.martin83@gmail.com,0034643434649,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,No
@@ -368,72 +368,72 @@ FV-24298,18/12/2024,"IGLESIAS RUBIO, IVÁN",ivan.iglesias@gmail.com,+34621397776
 FV-24201,20/12/2024,Alejandro Rubio Iglesias,alejandro.rubio@gmail.com,0034657117836,Boadilla,Mensual Ilimitado,"69,00",domiciliación,si
 FV-24466,23/12/2024,"PÉREZ GUTIÉRREZ, HÉCTOR",hector.perez@gmail.com,668-882-548,pozuelo de alarcon,Bono 10 clases,"90,00",tarjeta,si
 FV-24006,24/12/2024,Sofia Sanz Blanco,sofia.sanz86@gmail.com,692-851-964,28223,Bono 10 clases,"90,00",tarjeta,No
-FV-24242,31/12/2024,Raquel Blanco Ruiz,raquel.blanco37@gmail.com,+34 608 43 62 04,Majadahonda,Bono 10 clases,"90,00",bizum,si
+FV-24242,31/12/2024,Raquel Blanco Ruiz,raquel.blanco37@hotmail.com,+34 608 43 62 04,Majadahonda,Bono 10 clases,"90,00",bizum,si
 FV-24212,01/01/2025,Samuel Núñez Castro,Samuel.nunez@gmail.com,+34 691 33 30 37,Madrid,Bono 10 clases,"90,00",bizum,N
-FV-24322,01/01/2025,Leire Otero Lozano,leire.otero23@hotmail.com,+34646425774,Boadilla del Monte,Mensual Ilimitado,"69,00",efectivo,
+FV-24322,01/01/2025,Leire Otero Lozano,leire.otero23@outlook.es,+34646425774,Boadilla del Monte,Mensual Ilimitado,"69,00",efectivo,
 FV-24337,01/01/2025,Jorge Ruiz Jiménez,Jorge.ruiz@gmail.com,(+34) 648488845,pozuelo de alarcon,Mensual Ilimitado,"69,00",efectivo,S
-FV-24666,01/01/2025,"IBÁÑEZ GIL, ÓSCAR",oscar.ibanez@gmail.com,34605555901,Pozuelo,Mensual Ilimitado,"69,00",efectivo,
+FV-24666,01/01/2025,"IBÁÑEZ GIL, ÓSCAR",oscar.ibanez@hotmail.com,34605555901,Pozuelo,Mensual Ilimitado,"69,00",efectivo,
 FV-24425,02/01/2025,"MOLINA LÓPEZ, JAVIER",javier.molina5@gmail.com,656-952-515,28224,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24143,05/01/2025,"MARÍN FERNÁNDEZ, ALBA",alba.marin51@hotmail.com ,+34 697 45 03 06,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,
 FV-24596,05/01/2025,Álvaro Navarro Otero,alvaro.navarro@hotmail.com,698 896 346,las rozas,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24708,05/01/2025,"VÁZQUEZ ORTIZ, ÁLVARO",alvaro.vazquez@gmail.com,635 192 853,Pozuelo,Bono 10 clases,"90,00",domiciliación,
+FV-24708,05/01/2025,"VÁZQUEZ ORTIZ, ÁLVARO",alvaro.vazquez@hotmail.com,635 192 853,Pozuelo,Bono 10 clases,"90,00",domiciliación,
 FV-24692,09/01/2025,Javier Rubio Martínez,javier.rubio@hotmail.com,+34 649 90 80 36,pozuelo de alarcon,Trimestral Ilimitado,"189,00",tarjeta,S
 FV-24299,17/01/2025,Iván Iglesias Rubio,ivan.iglesias@gmail.com,(+34) 621397776,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,No
 FV-24202,19/01/2025,"RUBIO IGLESIAS, ALEJANDRO",alejandro.rubio@gmail.com,(+34) 657117836,Boadilla,Mensual Ilimitado,"69,00",domiciliación,si
 FV-24438,23/01/2025,Andrés Martín Pérez,andres.martin83@gmail.com ,34643434649,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",bizum,No
-FV-24439,30/01/2025,Marta Fernández Núñez,marta.fernandez@icloud.com,(+34) 638182146,Pozuelo ,Bono 10 clases,"90,00",tarjeta,si
-FV-24323,31/01/2025,Leire Otero Lozano,leire.otero23@hotmail.com,646-425-774,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,
+FV-24439,30/01/2025,Marta Fernández Núñez,marta.fernandez@movistar.es,(+34) 638182146,Pozuelo ,Bono 10 clases,"90,00",tarjeta,si
+FV-24323,31/01/2025,Leire Otero Lozano,leire.otero23@outlook.es,646-425-774,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,
 FV-24338,31/01/2025,"RUIZ JIMÉNEZ, JORGE",Jorge.ruiz@gmail.com,+34648488845,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24667,31/01/2025,"IBÁÑEZ GIL, ÓSCAR",Oscar.ibanez@gmail.com,605 555 901,28223,Mensual Ilimitado,"69,00",bizum,
+FV-24667,31/01/2025,"IBÁÑEZ GIL, ÓSCAR",Oscar.ibanez@hotmail.com,605 555 901,28223,Mensual Ilimitado,"69,00",bizum,
 FV-24426,01/02/2025,Javier Molina López,javier.molina5@gmail.com ,34656952515,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,N
 FV-24454,01/02/2025,Rodrigo Fernández Arranz,rodrigo.fernandez41@gmail.com,34686749306,28223,Bono 10 clases,"90,00",domiciliación,N
 FV-24144,04/02/2025,"MARÍN FERNÁNDEZ, ALBA",,697-450-306,28224,Mensual Ilimitado,"69,00",efectivo,
 FV-24597,04/02/2025,"NAVARRO OTERO, ÁLVARO",alvaro.navarro@hotmail.com ,(+34) 698896346,Las Rozas,Mensual Ilimitado,"69,00",efectivo,N
-FV-24243,05/02/2025,Raquel Blanco Ruiz,Raquel.blanco37@gmail.com,+34 608 43 62 04,MAJADAHONDA,Bono 10 clases,"90,00",tarjeta,si
+FV-24243,05/02/2025,Raquel Blanco Ruiz,Raquel.blanco37@hotmail.com,+34 608 43 62 04,MAJADAHONDA,Bono 10 clases,"90,00",tarjeta,si
 FV-24467,10/02/2025,"PÉREZ GUTIÉRREZ, HÉCTOR",hector.perez@gmail.com,(+34) 668882548,Pozuelo de Alarcón,Bono 10 clases,"90,00",tarjeta,si
 FV-24007,11/02/2025,"SANZ BLANCO, SOFÍA",sofia.sanz86@gmail.com,+34692851964,pozuelo de alarcon,Bono 10 clases,"90,00",efectivo,No
 FV-24213,16/02/2025,Samuel Nunez Castro,samuel.nunez@gmail.com,691333037,MADRID,Bono 10 clases,"90,00",tarjeta,N
 FV-24300,16/02/2025,Iván Iglesias Rubio,ivan.iglesias@gmail.com,+34621397776,28224,Mensual Ilimitado,"69,00",domiciliación,No
 FV-24203,18/02/2025,"RUBIO IGLESIAS, ALEJANDRO",alejandro.rubio@gmail.com,0034657117836,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,si
-FV-24440,01/03/2025,Marta Fernández Núñez,marta.fernandez@icloud.com,+34 638 18 21 46,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,si
-FV-24324,02/03/2025,"OTERO LOZANO, LEIRE",leire.otero23@hotmail.com,646425774,Boadilla,Mensual Ilimitado,"69,00",tarjeta,
+FV-24440,01/03/2025,Marta Fernández Núñez,marta.fernandez@movistar.es,+34 638 18 21 46,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,si
+FV-24324,02/03/2025,"OTERO LOZANO, LEIRE",leire.otero23@outlook.es,646425774,Boadilla,Mensual Ilimitado,"69,00",tarjeta,
 FV-24339,02/03/2025,Jorge Ruiz Jiménez,jorge.ruiz@gmail.com,648 488 845,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24668,02/03/2025,Oscar Ibanez Gil,oscar.ibanez@gmail.com,(+34) 605555901,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,
+FV-24668,02/03/2025,Oscar Ibanez Gil,oscar.ibanez@hotmail.com,(+34) 605555901,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,
 FV-24427,03/03/2025,Javier Molina Lopez,Javier.molina5@gmail.com,656-952-515,Pozuelo,Mensual Ilimitado,"69,00",efectivo,N
-FV-24709,05/03/2025,Álvaro Vázquez Ortiz,Alvaro.vazquez@gmail.com,635 192 853,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,
+FV-24709,05/03/2025,Álvaro Vázquez Ortiz,Alvaro.vazquez@hotmail.com,635 192 853,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,
 FV-24598,06/03/2025,Álvaro Navarro Otero,alvaro.navarro@hotmail.com,34698896346,Las Rozas de Madrid,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24244,11/03/2025,Raquel Blanco Ruiz,raquel.blanco37@gmail.com,608436204,28220,Bono 10 clases,"90,00",domiciliación,si
+FV-24244,11/03/2025,Raquel Blanco Ruiz,raquel.blanco37@hotmail.com,608436204,28220,Bono 10 clases,"90,00",domiciliación,si
 FV-24567,16/03/2025,Jorge Perez Dominguez,jorge.perez@gmail.com,34650951867,Pozuelo de Alarcón,Bono 10 clases,"90,00",tarjeta,S
 FV-24301,18/03/2025,Ivan Iglesias Rubio,ivan.iglesias@gmail.com,621397776,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24455,19/03/2025,Rodrigo Fernández Arranz,rodrigo.fernandez41@gmail.com,686-749-306,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",efectivo,N
 FV-24204,20/03/2025,Alejandro Rubio Iglesias,Alejandro.rubio@gmail.com,657117836,Boadilla del Monte,Mensual Ilimitado,"69,00",bizum,si
-FV-24557,20/03/2025,Tomás Molina Martínez,tomas.molina@icloud.com,0034605952807,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,
+FV-24557,20/03/2025,Tomás Molina Martínez,tomas.molina@telefonica.net,0034605952807,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,
 FV-24214,21/03/2025,Samuel Núñez Castro,samuel.nunez@gmail.com,691-333-037,MADRID,Bono 10 clases,"90,00",tarjeta,N
 FV-24415,25/03/2025,Jorge Pérez Domínguez,jorge.perez46@gmail.com,633120453,boadilla del monte,Trimestral Ilimitado,"189,00",efectivo,
 FV-24674,26/03/2025,Hugo Blanco Jimenez,Hugo.blanco44@gmail.com,604 029 085,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,si
 FV-24008,28/03/2025,Sofía Sanz Blanco,sofia.sanz86@gmail.com,(+34) 692851964,28224,Bono 10 clases,"90,00",tarjeta,No
 FV-24468,28/03/2025,Héctor Pérez Gutiérrez,hector.perez@gmail.com,+34 668 88 25 48,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,si
-FV-24325,01/04/2025,Leire Otero Lozano,leire.otero23@hotmail.com,646425774,Boadilla,Mensual Ilimitado,"69,00",efectivo,
+FV-24325,01/04/2025,Leire Otero Lozano,leire.otero23@outlook.es,646425774,Boadilla,Mensual Ilimitado,"69,00",efectivo,
 FV-24340,01/04/2025,Jorge Ruiz Jiménez,JORGE.RUIZ@GMAIL.COM,34648488845,pozuelo de alarcon,Mensual Ilimitado,"69,00",bizum,S
-FV-24669,01/04/2025,"IBÁÑEZ GIL, ÓSCAR",oscar.ibanez@gmail.com,34605555901,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
+FV-24669,01/04/2025,"IBÁÑEZ GIL, ÓSCAR",oscar.ibanez@hotmail.com,34605555901,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
 FV-24428,02/04/2025,"MOLINA LÓPEZ, JAVIER",javier.molina5@gmail.com,+34 656 95 25 15,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,N
-FV-24568,05/04/2025,Lucía Moreno Hernández,lucia.moreno80@outlook.es,34650334586,28223,Mensual Ilimitado,"69,00",tarjeta,
+FV-24568,05/04/2025,Lucía Moreno Hernández,lucia.moreno80@icloud.com,34650334586,28223,Mensual Ilimitado,"69,00",tarjeta,
 FV-24599,05/04/2025,Álvaro Navarro Otero,alvaro.navarro@hotmail.com,0034698896346,Las Rozas de Madrid,Mensual Ilimitado,"69,00",domiciliación,N
 FV-24693,10/04/2025,Javier Rubio Martinez,javier.rubio@hotmail.com,0034649908036,Pozuelo de Alarcón (Madrid),Trimestral Ilimitado,"189,00",bizum,S
 FV-24302,17/04/2025,Iván Iglesias Rubio,ivan.iglesias@gmail.com,621-397-776,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,No
-FV-24441,19/04/2025,"FERNÁNDEZ NÚÑEZ, MARTA",marta.fernandez@icloud.com,(+34) 638182146,Pozuelo,Bono 10 clases,"90,00",tarjeta,si
-FV-24558,19/04/2025,"MOLINA MARTÍNEZ, TOMÁS",tomas.molina@icloud.com,605952807,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,
+FV-24441,19/04/2025,"FERNÁNDEZ NÚÑEZ, MARTA",marta.fernandez@movistar.es,(+34) 638182146,Pozuelo,Bono 10 clases,"90,00",tarjeta,si
+FV-24558,19/04/2025,"MOLINA MARTÍNEZ, TOMÁS",tomas.molina@telefonica.net,605952807,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,
 FV-24461,21/04/2025,Julia Martínez Otero,julia.martinez@gmail.com,+34670607989,28224,Bono 10 clases,"90,00",domiciliación,N
-FV-24710,24/04/2025,Álvaro Vázquez Ortiz,Alvaro.vazquez@gmail.com,(+34) 635192853,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,
+FV-24710,24/04/2025,Álvaro Vázquez Ortiz,Alvaro.vazquez@hotmail.com,(+34) 635192853,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,
 FV-24675,25/04/2025,"BLANCO JIMÉNEZ, HUGO",hugo.blanco44@gmail.com,604 029 085,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24774,28/04/2025,Héctor Vázquez Cortés,,654 502 892,Pozuelo ,Clase suelta,"15,00",tarjeta,
-FV-24245,01/05/2025,"BLANCO RUIZ, RAQUEL",raquel.blanco37@gmail.com,34608436204,majadahonda,Bono 10 clases,"90,00",tarjeta,si
+FV-24245,01/05/2025,"BLANCO RUIZ, RAQUEL",raquel.blanco37@hotmail.com,34608436204,majadahonda,Bono 10 clases,"90,00",tarjeta,si
 FV-24341,01/05/2025,"RUIZ JIMÉNEZ, JORGE",Jorge.ruiz@gmail.com,0034648488845,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,S
-FV-24670,01/05/2025,"IBÁÑEZ GIL, ÓSCAR",Oscar.ibanez@gmail.com,605-555-901,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
-FV-24348,04/05/2025,Andrés Pérez Medina,Andres.perez80@hotmail.com,+34 684 39 80 36,boadilla del monte,Mensual Ilimitado,"69,00",efectivo,
-FV-24569,05/05/2025,Lucía Moreno Hernández,lucia.moreno80@outlook.es,0034650334586,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,
+FV-24670,01/05/2025,"IBÁÑEZ GIL, ÓSCAR",Oscar.ibanez@hotmail.com,605-555-901,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
+FV-24348,04/05/2025,Andrés Pérez Medina,Andres.perez80@outlook.es,+34 684 39 80 36,boadilla del monte,Mensual Ilimitado,"69,00",efectivo,
+FV-24569,05/05/2025,Lucía Moreno Hernández,lucia.moreno80@icloud.com,0034650334586,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,
 FV-24600,05/05/2025,Álvaro Navarro Otero,alvaro.navarro@hotmail.com,698896346,Las Rozas,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24823,07/05/2025,Mario Blanco Lozano,mario.blanco8@gmail.com,686-734-755,28224,Mensual Kids,"45,00",tarjeta,No
+FV-24823,07/05/2025,Mario Blanco Lozano,mario.blanco8@hotmail.com,686-734-755,28224,Mensual Kids,"45,00",tarjeta,No
 FV-24775,08/05/2025,Héctor Vázquez Cortés,,+34654502892,Pozuelo ,Clase suelta,"15,00",efectivo,
 FV-24776,10/05/2025,Héctor Vázquez Cortés,,654502892,Pozuelo ,Clase suelta,"15,00",tarjeta,
 FV-24469,11/05/2025,Héctor Pérez Gutiérrez,hector.perez@gmail.com,(+34) 668882548,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,si
@@ -441,65 +441,65 @@ FV-24009,12/05/2025,Sofía Sanz Blanco,sofia.sanz86@gmail.com,(+34) 692851964,28
 FV-24215,14/05/2025,Samuel Nunez Castro,Samuel.nunez@gmail.com,0034691333037,Madrid,Bono 10 clases,"90,00",efectivo,N
 FV-24456,16/05/2025,Rodrigo Fernández Arranz,rodrigo.fernandez41@gmail.com,686-749-306,Pozuelo de Alarcón,Bono 10 clases,"90,00",domiciliación,N
 FV-24303,17/05/2025,"IGLESIAS RUBIO, IVÁN",ivan.iglesias@gmail.com,621 397 776,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",domiciliación,No
-FV-24220,18/05/2025,"ÁLVAREZ IBÁÑEZ, HUGO",hugo.alvarez@gmail.com,+34 635 10 30 59,Majadahonda,Bono 10 clases,"90,00",bizum,N
-FV-24559,19/05/2025,Tomás Molina Martínez,tomas.molina@icloud.com,+34 605 95 28 07,Pozuelo ,Mensual Ilimitado,"69,00",efectivo,
+FV-24220,18/05/2025,"ÁLVAREZ IBÁÑEZ, HUGO",hugo.alvarez@hotmail.com,+34 635 10 30 59,Majadahonda,Bono 10 clases,"90,00",bizum,N
+FV-24559,19/05/2025,Tomás Molina Martínez,tomas.molina@telefonica.net,+34 605 95 28 07,Pozuelo ,Mensual Ilimitado,"69,00",efectivo,
 FV-24676,25/05/2025,"BLANCO JIMÉNEZ, HUGO",hugo.blanco44@gmail.com,604 029 085,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,si
 FV-24342,31/05/2025,"RUIZ JIMÉNEZ, JORGE",Jorge.ruiz@gmail.com,(+34) 648488845,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24671,31/05/2025,"IBÁÑEZ GIL, ÓSCAR",oscar.ibanez@gmail.com ,605 555 901,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
-FV-24349,03/06/2025,Andrés Pérez Medina,andres.perez80@hotmail.com,(+34) 684398036,boadilla del monte,Mensual Ilimitado,"69,00",bizum,
-FV-24442,03/06/2025,"FERNÁNDEZ NÚÑEZ, MARTA",marta.fernandez@icloud.com,34638182146,Pozuelo ,Bono 10 clases,"90,00",tarjeta,si
-FV-24570,04/06/2025,"MORENO HERNÁNDEZ, LUCÍA",lucia.moreno80@outlook.es,(+34) 650334586,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
+FV-24671,31/05/2025,"IBÁÑEZ GIL, ÓSCAR",oscar.ibanez@hotmail.com ,605 555 901,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
+FV-24349,03/06/2025,Andrés Pérez Medina,andres.perez80@outlook.es,(+34) 684398036,boadilla del monte,Mensual Ilimitado,"69,00",bizum,
+FV-24442,03/06/2025,"FERNÁNDEZ NÚÑEZ, MARTA",marta.fernandez@movistar.es,34638182146,Pozuelo ,Bono 10 clases,"90,00",tarjeta,si
+FV-24570,04/06/2025,"MORENO HERNÁNDEZ, LUCÍA",lucia.moreno80@icloud.com,(+34) 650334586,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
 FV-24601,04/06/2025,"NAVARRO OTERO, ÁLVARO",alvaro.navarro@hotmail.com ,+34 698 89 63 46,Las Rozas de Madrid,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24824,06/06/2025,"BLANCO LOZANO, MARIO",mario.blanco8@gmail.com,686-734-755,Pozuelo de Alarcón (Madrid),Mensual Kids,"45,00",bizum,No
-FV-24711,08/06/2025,Álvaro Vázquez Ortiz,alvaro.vazquez@gmail.com,(+34) 635192853,28224,Bono 10 clases,"90,00",tarjeta,
+FV-24824,06/06/2025,"BLANCO LOZANO, MARIO",mario.blanco8@hotmail.com,686-734-755,Pozuelo de Alarcón (Madrid),Mensual Kids,"45,00",bizum,No
+FV-24711,08/06/2025,Álvaro Vázquez Ortiz,alvaro.vazquez@hotmail.com,(+34) 635192853,28224,Bono 10 clases,"90,00",tarjeta,
 FV-24462,11/06/2025,Julia Martinez Otero,julia.martinez@gmail.com,+34 670 60 79 89,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",domiciliación,N
 FV-24470,13/06/2025,Héctor Pérez Gutiérrez,hector.perez@gmail.com,668-882-548,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,si
 FV-24304,16/06/2025,"IGLESIAS RUBIO, IVÁN",IVAN.IGLESIAS@GMAIL.COM ,+34621397776,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,No
 FV-24457,16/06/2025,"FERNÁNDEZ ARRANZ, RODRIGO",rodrigo.fernandez41@gmail.com,+34 686 74 93 06,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",efectivo,N
-FV-24246,18/06/2025,Raquel Blanco Ruiz,raquel.blanco37@gmail.com ,608-436-204,Majadahonda,Bono 10 clases,"90,00",efectivo,si
+FV-24246,18/06/2025,Raquel Blanco Ruiz,raquel.blanco37@hotmail.com ,608-436-204,Majadahonda,Bono 10 clases,"90,00",efectivo,si
 FV-24266,19/06/2025,Noelia Medina Domínguez,sin email,0034610086757,28224,Bono 10 clases,"90,00",bizum,No
 FV-24603,22/06/2025,Andrés Ruiz Iglesias,andres.ruiz31@gmail.com,34643601971,28223,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24677,24/06/2025,Hugo Blanco Jiménez, hugo.blanco44@gmail.com,(+34) 604029085,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",efectivo,si
-FV-24672,30/06/2025,"IBÁÑEZ GIL, ÓSCAR",Oscar.ibanez@gmail.com,605555901,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
-FV-24350,03/07/2025,"PÉREZ MEDINA, ANDRÉS",andres.perez80@hotmail.com,34684398036,boadilla del monte,Mensual Ilimitado,"69,00",bizum,
-FV-24571,04/07/2025,"MORENO HERNÁNDEZ, LUCÍA",Lucia.moreno80@outlook.es,+34650334586,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,
+FV-24672,30/06/2025,"IBÁÑEZ GIL, ÓSCAR",Oscar.ibanez@hotmail.com,605555901,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
+FV-24350,03/07/2025,"PÉREZ MEDINA, ANDRÉS",andres.perez80@outlook.es,34684398036,boadilla del monte,Mensual Ilimitado,"69,00",bizum,
+FV-24571,04/07/2025,"MORENO HERNÁNDEZ, LUCÍA",Lucia.moreno80@icloud.com,+34650334586,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,
 FV-24602,04/07/2025,"NAVARRO OTERO, ÁLVARO",alvaro.navarro@hotmail.com,(+34) 698896346,Las Rozas,Mensual Ilimitado,"69,00",domiciliación,N
-FV-24825,06/07/2025,"BLANCO LOZANO, MARIO",mario.blanco8@gmail.com,0034686734755,Pozuelo de Alarcón (Madrid),Mensual Kids,"45,00",bizum,No
+FV-24825,06/07/2025,"BLANCO LOZANO, MARIO",mario.blanco8@hotmail.com,0034686734755,Pozuelo de Alarcón (Madrid),Mensual Kids,"45,00",bizum,No
 FV-24010,07/07/2025,Sofia Sanz Blanco,SOFIA.SANZ86@GMAIL.COM,+34 692 85 19 64,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",bizum,No
-FV-24819,11/07/2025,Raquel Blanco Ruiz,raquel.blanco37@gmail.com,34608436204,majadahonda,Mensual Kids,"45,00",domiciliación,si
-FV-24221,14/07/2025,"ÁLVAREZ IBÁÑEZ, HUGO",hugo.alvarez@gmail.com,+34635103059,MAJADAHONDA,Bono 10 clases,"90,00",efectivo,N
+FV-24819,11/07/2025,Raquel Blanco Ruiz,raquel.blanco37@hotmail.com,34608436204,majadahonda,Mensual Kids,"45,00",domiciliación,si
+FV-24221,14/07/2025,"ÁLVAREZ IBÁÑEZ, HUGO",hugo.alvarez@hotmail.com,+34635103059,MAJADAHONDA,Bono 10 clases,"90,00",efectivo,N
 FV-24305,16/07/2025,"IGLESIAS RUBIO, IVÁN",ivan.iglesias@gmail.com,621-397-776,pozuelo de alarcon,Mensual Ilimitado,"69,00",domiciliación,No
-FV-24102,17/07/2025,María Navarro Jiménez,maria.navarro81@outlook.es,0034648035072,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,S
+FV-24102,17/07/2025,María Navarro Jiménez,maria.navarro81@icloud.com,0034648035072,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24640,17/07/2025,"MARÍN GARRIDO, FERNANDO",fernando.marin49@gmail.com,601180192,Pozuelo ,Trimestral Ilimitado,"189,00",domiciliación,si
-FV-24443,19/07/2025,Marta Fernández Núñez,marta.fernandez@icloud.com,0034638182146,Pozuelo,Bono 10 clases,"90,00",efectivo,si
+FV-24443,19/07/2025,Marta Fernández Núñez,marta.fernandez@movistar.es,0034638182146,Pozuelo,Bono 10 clases,"90,00",efectivo,si
 FV-24471,19/07/2025,Héctor Pérez Gutiérrez,hector.perez@gmail.com ,34668882548,28224,Bono 10 clases,"90,00",tarjeta,si
 FV-24604,22/07/2025,Andrés Ruiz Iglesias,andres.ruiz31@gmail.com,643601971,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,N
 FV-24678,24/07/2025,Hugo Blanco Jiménez,Hugo.blanco44@gmail.com,604 029 085,28223,Mensual Ilimitado,"69,00",tarjeta,si
-FV-24673,30/07/2025,Óscar Ibáñez Gil,oscar.ibanez@gmail.com,(+34) 605555901,Pozuelo ,Mensual Ilimitado,"69,00",domiciliación,
-FV-24712,30/07/2025,Álvaro Vázquez Ortiz,alvaro.vazquez@gmail.com,+34635192853,pozuelo de alarcon,Bono 10 clases,"90,00",tarjeta,
-FV-24351,02/08/2025,"PÉREZ MEDINA, ANDRÉS",andres.perez80@hotmail.com,34684398036,boadilla del monte,Mensual Ilimitado,"69,00",domiciliación,
-FV-24572,03/08/2025,"MORENO HERNÁNDEZ, LUCÍA",lucia.moreno80@outlook.es,34650334586,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
+FV-24673,30/07/2025,Óscar Ibáñez Gil,oscar.ibanez@hotmail.com,(+34) 605555901,Pozuelo ,Mensual Ilimitado,"69,00",domiciliación,
+FV-24712,30/07/2025,Álvaro Vázquez Ortiz,alvaro.vazquez@hotmail.com,+34635192853,pozuelo de alarcon,Bono 10 clases,"90,00",tarjeta,
+FV-24351,02/08/2025,"PÉREZ MEDINA, ANDRÉS",andres.perez80@outlook.es,34684398036,boadilla del monte,Mensual Ilimitado,"69,00",domiciliación,
+FV-24572,03/08/2025,"MORENO HERNÁNDEZ, LUCÍA",lucia.moreno80@icloud.com,34650334586,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
 FV-24458,05/08/2025,Rodrigo Fernandez Arranz,Rodrigo.fernandez41@gmail.com,(+34) 686749306,28223,Bono 10 clases,"90,00",tarjeta,N
-FV-24247,07/08/2025,Raquel Blanco Ruiz,raquel.blanco37@gmail.com,608 436 204,Majadahonda,Bono 10 clases,"90,00",tarjeta,si
+FV-24247,07/08/2025,Raquel Blanco Ruiz,raquel.blanco37@hotmail.com,608 436 204,Majadahonda,Bono 10 clases,"90,00",tarjeta,si
 FV-24463,09/08/2025,Julia Martínez Otero,julia.martinez@gmail.com,+34 670 60 79 89,28223,Bono 10 clases,"90,00",domiciliación,N
 FV-24267,10/08/2025,Noelia Medina Dominguez,Noelia.medina@gmail.com,34610086757,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,No
-FV-24820,10/08/2025,Raquel Blanco Ruiz,raquel.blanco37@gmail.com,608-436-204,majadahonda,Mensual Kids,"45,00",bizum,si
-FV-24103,16/08/2025,María Navarro Jiménez,maria.navarro81@outlook.es,648 035 072,Boadilla,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24820,10/08/2025,Raquel Blanco Ruiz,raquel.blanco37@hotmail.com,608-436-204,majadahonda,Mensual Kids,"45,00",bizum,si
+FV-24103,16/08/2025,María Navarro Jiménez,maria.navarro81@icloud.com,648 035 072,Boadilla,Mensual Ilimitado,"69,00",domiciliación,S
 FV-24605,21/08/2025,Andrés Ruiz Iglesias,Andres.ruiz31@gmail.com,(+34) 643601971,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24679,23/08/2025,"BLANCO JIMÉNEZ, HUGO",hugo.blanco44@gmail.com,34604029085,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,si
 FV-24826,23/08/2025,Jorge Otero Medina,jorge.otero@gmail.com,0034612169961,Pozuelo de Alarcón,Mensual Kids,"45,00",efectivo,No
-FV-24444,24/08/2025,"FERNÁNDEZ NÚÑEZ, MARTA",marta.fernandez@icloud.com,0034638182146,Pozuelo,Bono 10 clases,"90,00",efectivo,si
+FV-24444,24/08/2025,"FERNÁNDEZ NÚÑEZ, MARTA",marta.fernandez@movistar.es,0034638182146,Pozuelo,Bono 10 clases,"90,00",efectivo,si
 FV-24560,27/08/2025,Laura Ramos Otero,laura.ramos87@gmail.com,622-878-303,Pozuelo de Alarcón,Bono 10 clases,"90,00",tarjeta,si
 FV-24472,29/08/2025,Héctor Pérez Gutiérrez,hector.perez@gmail.com ,668-882-548,pozuelo de alarcon,Bono 10 clases,"90,00",domiciliación,si
-FV-24718,30/08/2025,Cristina Hernández Ruiz,cristina.hernandez@icloud.com,+34 693 68 05 30,28223,Mensual Ilimitado,"69,00",bizum,
-FV-24352,01/09/2025,Andres Perez Medina,andres.perez80@hotmail.com,684 398 036,Boadilla del Monte,Mensual Ilimitado,"69,00",bizum,
-FV-24573,02/09/2025,Lucía Moreno Hernández,LUCIA.MORENO80@OUTLOOK.ES,+34 650 33 45 86,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,
+FV-24718,30/08/2025,Cristina Hernández Ruiz,cristina.hernandez@yahoo.com,+34 693 68 05 30,28223,Mensual Ilimitado,"69,00",bizum,
+FV-24352,01/09/2025,Andres Perez Medina,andres.perez80@outlook.es,684 398 036,Boadilla del Monte,Mensual Ilimitado,"69,00",bizum,
+FV-24573,02/09/2025,Lucía Moreno Hernández,LUCIA.MORENO80@ICLOUD.COM,+34 650 33 45 86,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,
 FV-24011,04/09/2025,Sofía Sanz Blanco,Sofia.sanz86@gmail.com,0034692851964,28223,Bono 10 clases,"90,00",bizum,No
-FV-24518,05/09/2025,Borja Sanz Martínez,borja.sanz89@outlook.es,0034612719993,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,si
-FV-24222,10/09/2025,Hugo Alvarez Ibanez,hugo.alvarez@gmail.com,34635103059,28220,Bono 10 clases,"90,00",tarjeta,N
-FV-24543,12/09/2025,Víctor Molina Sanz,victor.molina@icloud.com,+34654026001,Madrid,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24713,14/09/2025,Álvaro Vázquez Ortiz,alvaro.vazquez@gmail.com,635 192 853,Pozuelo de Alarcón,Bono 10 clases,"90,00",tarjeta,
-FV-24104,15/09/2025,"NAVARRO JIMÉNEZ, MARÍA",Maria.navarro81@outlook.es,648-035-072,boadilla del monte,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24518,05/09/2025,Borja Sanz Martínez,borja.sanz89@icloud.com,0034612719993,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24222,10/09/2025,Hugo Alvarez Ibanez,hugo.alvarez@hotmail.com,34635103059,28220,Bono 10 clases,"90,00",tarjeta,N
+FV-24543,12/09/2025,Víctor Molina Sanz,victor.molina@msn.com,+34654026001,Madrid,Mensual Ilimitado,"69,00",tarjeta,S
+FV-24713,14/09/2025,Álvaro Vázquez Ortiz,alvaro.vazquez@hotmail.com,635 192 853,Pozuelo de Alarcón,Bono 10 clases,"90,00",tarjeta,
+FV-24104,15/09/2025,"NAVARRO JIMÉNEZ, MARÍA",Maria.navarro81@icloud.com,648-035-072,boadilla del monte,Mensual Ilimitado,"69,00",domiciliación,S
 FV-24459,16/09/2025,"FERNÁNDEZ ARRANZ, RODRIGO",rodrigo.fernandez41@gmail.com,34686749306,28224,Bono 10 clases,"90,00",domiciliación,N
 FV-24098,17/09/2025,"NAVARRO SANZ, BORJA",borja.navarro@gmail.com,+34 641 11 33 80,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24606,20/09/2025,"RUIZ IGLESIAS, ANDRÉS",andres.ruiz31@gmail.com,+34 643 60 19 71,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,N
@@ -507,144 +507,144 @@ FV-24680,22/09/2025,Hugo Blanco Jiménez,hugo.blanco44@gmail.com ,0034604029085,
 FV-24827,22/09/2025,Jorge Otero Medina,jorge.otero@gmail.com,+34612169961,28224,Mensual Kids,"45,00",tarjeta,No
 FV-24792,23/09/2025,Paula Medina Blanco,,677240609,aravaca,Clase suelta,"15,00",tarjeta,
 FV-24473,27/09/2025,Hector Perez Gutierrez,hector.perez@gmail.com,668882548,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",domiciliación,si
-FV-24719,29/09/2025,"HERNÁNDEZ RUIZ, CRISTINA",cristina.hernandez@icloud.com,34693680530,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,
+FV-24719,29/09/2025,"HERNÁNDEZ RUIZ, CRISTINA",cristina.hernandez@yahoo.com,34693680530,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,
 FV-24793,29/09/2025,"MEDINA BLANCO, PAULA",,+34677240609,Aravaca,Clase suelta,"15,00",tarjeta,
 FV-24268,01/10/2025,Noelia Medina Dominguez,Noelia.medina@gmail.com,+34610086757,pozuelo de alarcon,Bono 10 clases,"90,00",tarjeta,No
-FV-24353,01/10/2025,"PÉREZ MEDINA, ANDRÉS",andres.perez80@hotmail.com,+34 684 39 80 36,Boadilla,Mensual Ilimitado,"69,00",tarjeta,
-FV-24574,02/10/2025,"MORENO HERNÁNDEZ, LUCÍA",lucia.moreno80@outlook.es,0034650334586,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,
-FV-24519,05/10/2025,"SANZ MARTÍNEZ, BORJA",borja.sanz89@outlook.es,(+34) 612719993,Pozuelo ,Mensual Ilimitado,"69,00",bizum,si
-FV-24290,07/10/2025,Alba Serrano Castro,alba.serrano@gmail.com,606420927,Las Rozas de Madrid,Bono 10 clases,"90,00",tarjeta,si
-FV-24544,12/10/2025,"MOLINA SANZ, VÍCTOR",victor.molina@icloud.com,654 026 001,madrid,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24445,13/10/2025,Marta Fernández Núñez,marta.fernandez@icloud.com,+34638182146,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,si
-FV-24447,13/10/2025,Marta Castro Blanco,Marta.castro@icloud.com,+34626682685,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",domiciliación,N
-FV-24105,15/10/2025,María Navarro Jiménez,maria.navarro81@outlook.es ,648 035 072,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,S
+FV-24353,01/10/2025,"PÉREZ MEDINA, ANDRÉS",andres.perez80@outlook.es,+34 684 39 80 36,Boadilla,Mensual Ilimitado,"69,00",tarjeta,
+FV-24574,02/10/2025,"MORENO HERNÁNDEZ, LUCÍA",lucia.moreno80@icloud.com,0034650334586,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,
+FV-24519,05/10/2025,"SANZ MARTÍNEZ, BORJA",borja.sanz89@icloud.com,(+34) 612719993,Pozuelo ,Mensual Ilimitado,"69,00",bizum,si
+FV-24290,07/10/2025,Alba Serrano Castro,alba.serrano@hotmail.com,606420927,Las Rozas de Madrid,Bono 10 clases,"90,00",tarjeta,si
+FV-24544,12/10/2025,"MOLINA SANZ, VÍCTOR",victor.molina@msn.com,654 026 001,madrid,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24445,13/10/2025,Marta Fernández Núñez,marta.fernandez@movistar.es,+34638182146,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,si
+FV-24447,13/10/2025,Marta Castro Blanco,Marta.castro@live.com,+34626682685,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",domiciliación,N
+FV-24105,15/10/2025,María Navarro Jiménez,maria.navarro81@icloud.com ,648 035 072,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24641,16/10/2025,"MARÍN GARRIDO, FERNANDO",fernando.marin49@gmail.com,+34601180192,Pozuelo de Alarcón (Madrid),Trimestral Ilimitado,"189,00",bizum,si
-FV-24031,17/10/2025,Sergio Moreno Jimenez,sergio.moreno@icloud.com,681-800-304,Pozuelo,Trimestral Ilimitado,"189,00",domiciliación,S
+FV-24031,17/10/2025,Sergio Moreno Jimenez,sergio.moreno@live.com,681-800-304,Pozuelo,Trimestral Ilimitado,"189,00",domiciliación,S
 FV-24099,17/10/2025,"NAVARRO SANZ, BORJA",borja.navarro@gmail.com ,+34 641 11 33 80,28224,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24795,17/10/2025,Paula Medina Blanco,,677-240-609,Aravaca (Madrid),Clase suelta,"15,00",domiciliación,
 FV-24794,31/02/2025,Paula Medina Blanco,,+34 677 24 06 09,Aravaca,Clase suelta,"15,00",bizum,
-FV-24223,20/10/2025,Hugo Alvarez Ibanez,hugo.alvarez@gmail.com,+34 635 10 30 59,MAJADAHONDA,Bono 10 clases,"90,00",bizum,N
+FV-24223,20/10/2025,Hugo Alvarez Ibanez,hugo.alvarez@hotmail.com,+34 635 10 30 59,MAJADAHONDA,Bono 10 clases,"90,00",bizum,N
 FV-24607,20/10/2025,Andres Ruiz Iglesias,andres.ruiz31@gmail.com,+34 643 60 19 71,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",domiciliación,N
 FV-24681,22/10/2025,Hugo Blanco Jiménez,Hugo.blanco44@gmail.com,604 029 085,28224,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24808,22/10/2025,Tomás Otero Ruiz,,+34 687 02 97 17,Pozuelo de Alarcón,Clase suelta,"15,00",tarjeta,
 FV-24828,22/10/2025,Jorge Otero Medina,jorge.otero@gmail.com,(+34) 612169961,Pozuelo,Mensual Kids,"45,00",tarjeta,No
 FV-24561,26/10/2025,Laura Ramos Otero,laura.ramos87@gmail.com,34622878303,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,si
-FV-24720,29/10/2025,Cristina Hernández Ruiz,Cristina.hernandez@icloud.com ,693 680 530,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,
+FV-24720,29/10/2025,Cristina Hernández Ruiz,Cristina.hernandez@yahoo.com ,693 680 530,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,
 FV-24255,30/10/2025,Marta Iglesias Navarro, marta.iglesias@gmail.com,0034637407656,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
 FV-24012,31/10/2025,Sofía Sanz Blanco,sofia.sanz86@gmail.com,692-851-964,Pozuelo de Alarcón,Bono 10 clases,"90,00",efectivo,No
-FV-24354,31/10/2025,Andrés Pérez Medina,Andres.perez80@hotmail.com,0034684398036,Boadilla del Monte,Mensual Ilimitado,"69,00",domiciliación,
-FV-24575,01/11/2025,Lucía Moreno Hernández,lucia.moreno80@outlook.es,+34650334586,28224,Mensual Ilimitado,"69,00",bizum,
+FV-24354,31/10/2025,Andrés Pérez Medina,Andres.perez80@outlook.es,0034684398036,Boadilla del Monte,Mensual Ilimitado,"69,00",domiciliación,
+FV-24575,01/11/2025,Lucía Moreno Hernández,lucia.moreno80@icloud.com,+34650334586,28224,Mensual Ilimitado,"69,00",bizum,
 FV-24474,03/11/2025,"PÉREZ GUTIÉRREZ, HÉCTOR",hector.perez@gmail.com ,0034668882548,Pozuelo,Bono 10 clases,"90,00",tarjeta,si
-FV-24520,04/11/2025,"SANZ MARTÍNEZ, BORJA",borja.sanz89@outlook.es,+34 612 71 99 93,Pozuelo ,Mensual Ilimitado,"69,00",efectivo,si
+FV-24520,04/11/2025,"SANZ MARTÍNEZ, BORJA",borja.sanz89@icloud.com,+34 612 71 99 93,Pozuelo ,Mensual Ilimitado,"69,00",efectivo,si
 FV-24460,08/11/2025,"FERNÁNDEZ ARRANZ, RODRIGO",rodrigo.fernandez41@gmail.com ,+34 686 74 93 06,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,N
-FV-24645,08/11/2025,"ARRANZ FERNÁNDEZ, PABLO",pablo.arranz27@icloud.com,629-737-278,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,N
-FV-24714,12/11/2025,Álvaro Vázquez Ortiz,ALVARO.VAZQUEZ@GMAIL.COM,34635192853,28224,Bono 10 clases,"90,00",tarjeta,
-FV-24106,14/11/2025,Maria Navarro Jimenez,maria.navarro81@outlook.es,+34648035072,Boadilla,Mensual Ilimitado,"69,00",tarjeta,S
+FV-24645,08/11/2025,"ARRANZ FERNÁNDEZ, PABLO",pablo.arranz27@live.com,629-737-278,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,N
+FV-24714,12/11/2025,Álvaro Vázquez Ortiz,ALVARO.VAZQUEZ@HOTMAIL.COM,34635192853,28224,Bono 10 clases,"90,00",tarjeta,
+FV-24106,14/11/2025,Maria Navarro Jimenez,maria.navarro81@icloud.com,+34648035072,Boadilla,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24100,16/11/2025,"NAVARRO SANZ, BORJA",borja.navarro@gmail.com,641-113-380,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24446,16/11/2025,"FERNÁNDEZ NÚÑEZ, MARTA",marta.fernandez@icloud.com,(+34) 638182146,Pozuelo ,Bono 10 clases,"90,00",domiciliación,si
+FV-24446,16/11/2025,"FERNÁNDEZ NÚÑEZ, MARTA",marta.fernandez@movistar.es,(+34) 638182146,Pozuelo ,Bono 10 clases,"90,00",domiciliación,si
 FV-24800,17/11/2025,Marcos Ibáñez Gutiérrez,,34658776531,28223,Clase suelta,"15,00",tarjeta,
 FV-24608,19/11/2025,Andrés Ruiz Iglesias,Andres.ruiz31@gmail.com,0034643601971,28224,Mensual Ilimitado,"69,00",bizum,N
-FV-24291,20/11/2025,Alba Serrano Castro,Alba.serrano@gmail.com,606420927,Las Rozas,Bono 10 clases,"90,00",domiciliación,si
+FV-24291,20/11/2025,Alba Serrano Castro,Alba.serrano@hotmail.com,606420927,Las Rozas,Bono 10 clases,"90,00",domiciliación,si
 FV-24682,21/11/2025,"BLANCO JIMÉNEZ, HUGO",hugo.blanco44@gmail.com,34604029085,28223,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24829,21/11/2025,Jorge Otero Medina,jorge.otero@gmail.com,+34 612 16 99 61,pozuelo de alarcon,Mensual Kids,"45,00",bizum,No
 FV-24269,24/11/2025,Noelia Medina Domínguez,noelia.medina@gmail.com,610 086 757,28224,Bono 10 clases,"90,00",efectivo,No
 FV-24562,24/11/2025,Laura Ramos Otero,Laura.ramos87@gmail.com,622878303,pozuelo de alarcon,Bono 10 clases,"90,00",tarjeta,si
-FV-24448,27/11/2025,Marta Castro Blanco,marta.castro@icloud.com,0034626682685,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,N
-FV-24721,28/11/2025,Cristina Hernández Ruiz,Cristina.hernandez@icloud.com,693-680-530,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,
+FV-24448,27/11/2025,Marta Castro Blanco,marta.castro@live.com,0034626682685,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,N
+FV-24721,28/11/2025,Cristina Hernández Ruiz,Cristina.hernandez@yahoo.com,693-680-530,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",bizum,
 FV-24256,29/11/2025,"IGLESIAS NAVARRO, MARTA",marta.iglesias@gmail.com,34637407656,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,
-FV-24355,30/11/2025,"PÉREZ MEDINA, ANDRÉS",andres.perez80@hotmail.com ,0034684398036,Boadilla del Monte,Mensual Ilimitado,"69,00",bizum,
+FV-24355,30/11/2025,"PÉREZ MEDINA, ANDRÉS",andres.perez80@outlook.es ,0034684398036,Boadilla del Monte,Mensual Ilimitado,"69,00",bizum,
 FV-24475,01/12/2025,Héctor Pérez Gutiérrez,hector.perez@gmail.com,668882548,Pozuelo,Bono 10 clases,"90,00",bizum,si
-FV-24576,01/12/2025,"MORENO HERNÁNDEZ, LUCÍA",lucia.moreno80@outlook.es,0034650334586,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",domiciliación,
-FV-24821,02/12/2025,Jorge Torres Moreno,jorge.torres36@hotmail.com,+34 642 62 77 16,majadahonda,Mensual Kids,"45,00",tarjeta,si
-FV-24521,04/12/2025,Borja Sanz Martínez,borja.sanz89@outlook.es,612719993,pozuelo de alarcon,Mensual Ilimitado,"69,00",domiciliación,si
-FV-24380,10/12/2025,Beatriz Navarro Ibáñez,Beatriz.navarro86@icloud.com,627-365-993,Pozuelo de Alarcón,Bono 10 clases,"90,00",efectivo,No
-FV-24107,2025-31-01,"NAVARRO JIMÉNEZ, MARÍA",maria.navarro81@outlook.es,648035072,Boadilla del Monte,Mensual Ilimitado,"69,00",bizum,S
-FV-24715,15/12/2025,"VÁZQUEZ ORTIZ, ÁLVARO",alvaro.vazquez@gmail.com,0034635192853,Pozuelo de Alarcón,Bono 10 clases,"90,00",bizum,
+FV-24576,01/12/2025,"MORENO HERNÁNDEZ, LUCÍA",lucia.moreno80@icloud.com,0034650334586,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",domiciliación,
+FV-24821,02/12/2025,Jorge Torres Moreno,jorge.torres36@outlook.es,+34 642 62 77 16,majadahonda,Mensual Kids,"45,00",tarjeta,si
+FV-24521,04/12/2025,Borja Sanz Martínez,borja.sanz89@icloud.com,612719993,pozuelo de alarcon,Mensual Ilimitado,"69,00",domiciliación,si
+FV-24380,10/12/2025,Beatriz Navarro Ibáñez,Beatriz.navarro86@live.com,627-365-993,Pozuelo de Alarcón,Bono 10 clases,"90,00",efectivo,No
+FV-24107,2025-31-01,"NAVARRO JIMÉNEZ, MARÍA",maria.navarro81@icloud.com,648035072,Boadilla del Monte,Mensual Ilimitado,"69,00",bizum,S
+FV-24715,15/12/2025,"VÁZQUEZ ORTIZ, ÁLVARO",alvaro.vazquez@hotmail.com,0034635192853,Pozuelo de Alarcón,Bono 10 clases,"90,00",bizum,
 FV-24101,16/12/2025,Borja Navarro Sanz,borja.navarro@gmail.com,641 113 380,28224,Mensual Ilimitado,"69,00",domiciliación,S
 FV-24609,19/12/2025,Andrés Ruiz Iglesias,andres.ruiz31@gmail.com ,643601971,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24683,21/12/2025,Hugo Blanco Jiménez, hugo.blanco44@gmail.com,0034604029085,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,si
 FV-24013,23/12/2025,Sofía Sanz Blanco,sofia.sanz86@gmail.com,692851964,Pozuelo ,Bono 10 clases,"90,00",efectivo,No
-FV-24177,24/12/2025,Nicolás Ortiz Gil,nicolas.ortiz60@gmail.com,684-159-036,Pozuelo ,Trimestral Ilimitado,"189,00",bizum,S
-FV-24646,25/12/2025,"ARRANZ FERNÁNDEZ, PABLO",pablo.arranz27@icloud.com,+34629737278,28223,Bono 10 clases,"90,00",tarjeta,N
-FV-24722,28/12/2025,Cristina Hernández Ruiz,cristina.hernandez@icloud.com,+34 693 68 05 30,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,
+FV-24177,24/12/2025,Nicolás Ortiz Gil,nicolas.ortiz60@hotmail.com,684-159-036,Pozuelo ,Trimestral Ilimitado,"189,00",bizum,S
+FV-24646,25/12/2025,"ARRANZ FERNÁNDEZ, PABLO",pablo.arranz27@live.com,+34629737278,28223,Bono 10 clases,"90,00",tarjeta,N
+FV-24722,28/12/2025,Cristina Hernández Ruiz,cristina.hernandez@yahoo.com,+34 693 68 05 30,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,
 FV-24257,29/12/2025,Marta Iglesias Navarro, Marta.iglesias@gmail.com,+34 637 40 76 56,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",efectivo,
 FV-24270,29/12/2025,"MEDINA DOMÍNGUEZ, NOELIA",noelia.medina@gmail.com,34610086757,28223,Bono 10 clases,"90,00",efectivo,No
-FV-24356,30/12/2025,"PÉREZ MEDINA, ANDRÉS",andres.perez80@hotmail.com,+34684398036,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,
+FV-24356,30/12/2025,"PÉREZ MEDINA, ANDRÉS",andres.perez80@outlook.es,+34684398036,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,
 FV-24497,31/12/2025,"ÁLVAREZ DOMÍNGUEZ, RUBÉN",ruben.alvarez@gmail.com,629 967 250,Aravaca,Mensual Ilimitado,"69,00",efectivo,N
-FV-24577,31/12/2025,"MORENO HERNÁNDEZ, LUCÍA",Lucia.moreno80@outlook.es,+34650334586,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
+FV-24577,31/12/2025,"MORENO HERNÁNDEZ, LUCÍA",Lucia.moreno80@icloud.com,+34650334586,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",domiciliación,
 FV-24780,31/12/2025,Víctor Fernández Jiménez,,34642048284,Aravaca,Clase suelta,"15,00",tarjeta,
-FV-24822,01/01/2026,"TORRES MORENO, JORGE",jorge.torres36@hotmail.com,0034642627716,Majadahonda,Mensual Kids,"45,00",efectivo,si
+FV-24822,01/01/2026,"TORRES MORENO, JORGE",jorge.torres36@outlook.es,0034642627716,Majadahonda,Mensual Kids,"45,00",efectivo,si
 FV-24120,03/01/2026,Cristina Iglesias Gutiérrez,CRISTINA.IGLESIAS55@GMAIL.COM,(+34) 638189188,28223,Mensual Ilimitado,"69,00",efectivo,S
-FV-24522,03/01/2026,"SANZ MARTÍNEZ, BORJA",borja.sanz89@outlook.es ,0034612719993,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,si
-FV-24292,06/01/2026,"SERRANO CASTRO, ALBA",alba.serrano@gmail.com,+34 606 42 09 27,Las Rozas,Bono 10 clases,"90,00",efectivo,si
+FV-24522,03/01/2026,"SANZ MARTÍNEZ, BORJA",borja.sanz89@icloud.com ,0034612719993,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,si
+FV-24292,06/01/2026,"SERRANO CASTRO, ALBA",alba.serrano@hotmail.com,+34 606 42 09 27,Las Rozas,Bono 10 clases,"90,00",efectivo,si
 FV-24563,08/01/2026,"RAMOS OTERO, LAURA",laura.ramos87@gmail.com,+34 622 87 83 03,pozuelo de alarcon,Bono 10 clases,"90,00",domiciliación,si
-FV-24481,09/01/2026,Alba Pérez Díaz,alba.perez@yahoo.es,630-182-491,Majadahonda,Mensual Ilimitado,"69,00",tarjeta,No
-FV-24108,13/01/2026,María Navarro Jiménez,Maria.navarro81@outlook.es,0034648035072,Boadilla del Monte,Mensual Ilimitado,"69,00",efectivo,S
-FV-24449,15/01/2026,"CASTRO BLANCO, MARTA",Marta.castro@icloud.com,626-682-685,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",domiciliación,N
+FV-24481,09/01/2026,Alba Pérez Díaz,alba.perez@outlook.com,630-182-491,Majadahonda,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24108,13/01/2026,María Navarro Jiménez,Maria.navarro81@icloud.com,0034648035072,Boadilla del Monte,Mensual Ilimitado,"69,00",efectivo,S
+FV-24449,15/01/2026,"CASTRO BLANCO, MARTA",Marta.castro@live.com,626-682-685,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",domiciliación,N
 FV-24509,15/01/2026,Iván Rubio Peñalver,ivan.rubio@gmail.com,639 596 415,Las Rozas de Madrid,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24642,15/01/2026,Fernando Marín Garrido,fernando.marin49@gmail.com,(+34) 601180192,Pozuelo,Trimestral Ilimitado,"189,00",tarjeta,si
-FV-24716,17/01/2026,Álvaro Vázquez Ortiz,alvaro.vazquez@gmail.com,+34 635 19 28 53,Pozuelo,Bono 10 clases,"90,00",efectivo,
+FV-24716,17/01/2026,Álvaro Vázquez Ortiz,alvaro.vazquez@hotmail.com,+34 635 19 28 53,Pozuelo,Bono 10 clases,"90,00",efectivo,
 FV-24610,18/01/2026,"RUIZ IGLESIAS, ANDRÉS",andres.ruiz31@gmail.com,643-601-971,Pozuelo,Mensual Ilimitado,"69,00",bizum,N
-FV-24381,19/01/2026,Beatriz Navarro Ibanez,beatriz.navarro86@icloud.com,(+34) 627365993,Pozuelo,Bono 10 clases,"90,00",bizum,No
+FV-24381,19/01/2026,Beatriz Navarro Ibanez,beatriz.navarro86@live.com,(+34) 627365993,Pozuelo,Bono 10 clases,"90,00",bizum,No
 FV-24684,20/01/2026,Hugo Blanco Jimenez,hugo.blanco44@gmail.com,604 029 085,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,si
 FV-24113,22/01/2026,Samuel Medina Peñalver,samuel.medina27@gmail.com,+34 643 45 51 48,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",efectivo,
 FV-24258,28/01/2026,"IGLESIAS NAVARRO, MARTA",marta.iglesias@gmail.com,637 407 656,28224,Mensual Ilimitado,"69,00",domiciliación,
-FV-24357,29/01/2026,"PÉREZ MEDINA, ANDRÉS",Andres.perez80@hotmail.com ,+34 684 39 80 36,Boadilla,Mensual Ilimitado,"69,00",tarjeta,
+FV-24357,29/01/2026,"PÉREZ MEDINA, ANDRÉS",Andres.perez80@outlook.es ,+34 684 39 80 36,Boadilla,Mensual Ilimitado,"69,00",tarjeta,
 FV-24476,30/01/2026,Hector Perez Gutierrez,Hector.perez@gmail.com,668 882 548,28223,Bono 10 clases,"90,00",bizum,si
 FV-24498,30/01/2026,Rubén Álvarez Domínguez,ruben.alvarez@gmail.com,+34 629 96 72 50,Aravaca,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24578,30/01/2026,Lucía Moreno Hernández,lucia.moreno80@outlook.es,34650334586,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,
+FV-24578,30/01/2026,Lucía Moreno Hernández,lucia.moreno80@icloud.com,34650334586,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,
 FV-24121,02/02/2026,Cristina Iglesias Gutiérrez,cristina.iglesias55@gmail.com,0034638189188,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24523,02/02/2026,Borja Sanz Martínez,Borja.sanz89@outlook.es,0034612719993,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,si
+FV-24523,02/02/2026,Borja Sanz Martínez,Borja.sanz89@icloud.com,0034612719993,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,si
 FV-24014,07/02/2026,"SANZ BLANCO, SOFÍA",sofia.sanz86@gmail.com,(+34) 692851964,28224,Bono 10 clases,"90,00",efectivo,No
-FV-24482,08/02/2026,"PÉREZ DÍAZ, ALBA",Alba.perez@yahoo.es,(+34) 630182491,MAJADAHONDA,Mensual Ilimitado,"69,00",tarjeta,No
-FV-24109,12/02/2026,María Navarro Jiménez,maria.navarro81@outlook.es,+34648035072,Boadilla,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24482,08/02/2026,"PÉREZ DÍAZ, ALBA",Alba.perez@outlook.com,(+34) 630182491,MAJADAHONDA,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24109,12/02/2026,María Navarro Jiménez,maria.navarro81@icloud.com,+34648035072,Boadilla,Mensual Ilimitado,"69,00",domiciliación,S
 FV-24510,14/02/2026,Ivan Rubio Penalver,ivan.rubio@gmail.com,(+34) 639596415,Las Rozas de Madrid,Mensual Ilimitado,"69,00",efectivo,si
 FV-24799,15/02/2026,Gonzalo Gil Otero,,+34 679 18 98 78,MAJADAHONDA,Clase suelta,"15,00",bizum,
 FV-24271,16/02/2026,"MEDINA DOMÍNGUEZ, NOELIA",noelia.medina@gmail.com,0034610086757,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",efectivo,No
 FV-24611,17/02/2026,Andrés Ruiz Iglesias,andres.ruiz31@gmail.com,+34643601971,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24647,19/02/2026,"ARRANZ FERNÁNDEZ, PABLO",Pablo.arranz27@icloud.com,629 737 278,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",efectivo,N
+FV-24647,19/02/2026,"ARRANZ FERNÁNDEZ, PABLO",Pablo.arranz27@live.com,629 737 278,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",efectivo,N
 FV-24685,19/02/2026,Hugo Blanco Jimenez,hugo.blanco44@gmail.com,604-029-085,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24777,20/02/2026,María Vázquez Medina,,+34600844282,boadilla del monte,Clase suelta,"15,00",efectivo,
-FV-24250,22/02/2026,Mario Blanco Lozano,mario.blanco8@gmail.com,+34 686 73 47 55,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24250,22/02/2026,Mario Blanco Lozano,mario.blanco8@hotmail.com,+34 686 73 47 55,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24564,24/02/2026,Laura Ramos Otero,laura.ramos87@gmail.com,0034622878303,pozuelo de alarcon,Bono 10 clases,"90,00",efectivo,si
-FV-24382,26/02/2026,"NAVARRO IBÁÑEZ, BEATRIZ",beatriz.navarro86@icloud.com,34627365993,Pozuelo,Bono 10 clases,"90,00",tarjeta,No
+FV-24382,26/02/2026,"NAVARRO IBÁÑEZ, BEATRIZ",beatriz.navarro86@live.com,34627365993,Pozuelo,Bono 10 clases,"90,00",tarjeta,No
 FV-24259,27/02/2026,Marta Iglesias Navarro,marta.iglesias@gmail.com,34637407656,pozuelo de alarcon,Mensual Ilimitado,"69,00",domiciliación,
-FV-24358,28/02/2026,Andres Perez Medina,Andres.perez80@hotmail.com,684-398-036,Boadilla del Monte,Mensual Ilimitado,"69,00",bizum,
+FV-24358,28/02/2026,Andres Perez Medina,Andres.perez80@outlook.es,684-398-036,Boadilla del Monte,Mensual Ilimitado,"69,00",bizum,
 FV-24499,01/03/2026,"ÁLVAREZ DOMÍNGUEZ, RUBÉN",ruben.alvarez@gmail.com,629967250,Aravaca,Mensual Ilimitado,"69,00",efectivo,N
 FV-24122,04/03/2026,Cristina Iglesias Gutierrez,cristina.iglesias55@gmail.com,638 189 188,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24524,04/03/2026,Borja Sanz Martinez,Borja.sanz89@outlook.es,612-719-993,28224,Mensual Ilimitado,"69,00",efectivo,si
-FV-24717,04/03/2026,"VÁZQUEZ ORTIZ, ÁLVARO",alvaro.vazquez@gmail.com ,34635192853,Pozuelo ,Bono 10 clases,"90,00",tarjeta,
-FV-24293,06/03/2026,Alba Serrano Castro,alba.serrano@gmail.com,(+34) 606420927,Las Rozas,Bono 10 clases,"90,00",domiciliación,si
+FV-24524,04/03/2026,Borja Sanz Martinez,Borja.sanz89@icloud.com,612-719-993,28224,Mensual Ilimitado,"69,00",efectivo,si
+FV-24717,04/03/2026,"VÁZQUEZ ORTIZ, ÁLVARO",alvaro.vazquez@hotmail.com ,34635192853,Pozuelo ,Bono 10 clases,"90,00",tarjeta,
+FV-24293,06/03/2026,Alba Serrano Castro,alba.serrano@hotmail.com,(+34) 606420927,Las Rozas,Bono 10 clases,"90,00",domiciliación,si
 FV-24702,09/03/2026,"TORRES MORENO, JOAQUÍN",joaquin.torres@gmail.com,+34671052978,las rozas,Mensual Ilimitado,"69,00",tarjeta,No
-FV-24483,10/03/2026,Alba Pérez Díaz,alba.perez@yahoo.es ,34630182491,Majadahonda,Mensual Ilimitado,"69,00",domiciliación,No
+FV-24483,10/03/2026,Alba Pérez Díaz,alba.perez@outlook.com ,34630182491,Majadahonda,Mensual Ilimitado,"69,00",domiciliación,No
 FV-24816,10/03/2026,Héctor Cortés Iglesias,hector.cortes@gmail.com,+34 693 55 25 22,MADRID,Mensual Kids,"45,00",tarjeta,No
 FV-24114,13/03/2026,Samuel Medina Peñalver,samuel.medina27@gmail.com,+34 643 45 51 48,pozuelo de alarcon,Bono 10 clases,"90,00",domiciliación,
-FV-24110,14/03/2026,María Navarro Jiménez,maria.navarro81@outlook.es,(+34) 648035072,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24583,14/03/2026,Hugo Vázquez González,hugo.vazquez59@outlook.es ,+34694751467,aravaca,Mensual Ilimitado,"69,00",tarjeta,si
-FV-24450,15/03/2026,"CASTRO BLANCO, MARTA",marta.castro@icloud.com,626682685,28224,Bono 10 clases,"90,00",tarjeta,N
+FV-24110,14/03/2026,María Navarro Jiménez,maria.navarro81@icloud.com,(+34) 648035072,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,S
+FV-24583,14/03/2026,Hugo Vázquez González,hugo.vazquez59@yahoo.es ,+34694751467,aravaca,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24450,15/03/2026,"CASTRO BLANCO, MARTA",marta.castro@live.com,626682685,28224,Bono 10 clases,"90,00",tarjeta,N
 FV-24511,16/03/2026,Iván Rubio Peñalver,ivan.rubio@gmail.com,(+34) 639596415,Las Rozas de Madrid,Mensual Ilimitado,"69,00",domiciliación,si
 FV-24694,18/03/2026,Tomás Muñoz García,Tomas.munoz@gmail.com,0034651828307,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24612,19/03/2026,Andrés Ruiz Iglesias,andres.ruiz31@gmail.com,0034643601971,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24272,20/03/2026,Noelia Medina Dominguez,noelia.medina@gmail.com,610-086-757,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",efectivo,No
 FV-24477,21/03/2026,"PÉREZ GUTIÉRREZ, HÉCTOR",hector.perez@gmail.com,668 882 548,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",bizum,si
 FV-24686,21/03/2026,Hugo Blanco Jiménez,hugo.blanco44@gmail.com,34604029085,28224,Mensual Ilimitado,"69,00",bizum,si
-FV-24734,21/03/2026,Borja Muñoz Moreno,borja.munoz@gmail.com,0034635434739,Pozuelo,Trimestral Ilimitado,"189,00",tarjeta,No
-FV-24251,24/03/2026,Mario Blanco Lozano,MARIO.BLANCO8@GMAIL.COM,(+34) 686734755,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,No
-FV-24548,24/03/2026,Inés Gil Medina,ines.gil55@hotmail.com ,630 647 072,Madrid,Mensual Ilimitado,"69,00",tarjeta,si
-FV-24178,25/03/2026,Nicolás Ortiz Gil,nicolas.ortiz60@gmail.com,684-159-036,28224,Trimestral Ilimitado,"189,00",efectivo,S
+FV-24734,21/03/2026,Borja Muñoz Moreno,borja.munoz@hotmail.com,0034635434739,Pozuelo,Trimestral Ilimitado,"189,00",tarjeta,No
+FV-24251,24/03/2026,Mario Blanco Lozano,MARIO.BLANCO8@HOTMAIL.COM,(+34) 686734755,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,No
+FV-24548,24/03/2026,Inés Gil Medina,ines.gil55@hotmail.es ,630 647 072,Madrid,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24178,25/03/2026,Nicolás Ortiz Gil,nicolas.ortiz60@hotmail.com,684-159-036,28224,Trimestral Ilimitado,"189,00",efectivo,S
 FV-24260,29/03/2026,"IGLESIAS NAVARRO, MARTA",marta.iglesias@gmail.com,637-407-656,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
-FV-24359,30/03/2026,Andrés Pérez Medina,ANDRES.PEREZ80@HOTMAIL.COM,0034684398036,boadilla del monte,Mensual Ilimitado,"69,00",bizum,
+FV-24359,30/03/2026,Andrés Pérez Medina,ANDRES.PEREZ80@OUTLOOK.ES,0034684398036,boadilla del monte,Mensual Ilimitado,"69,00",bizum,
 FV-24500,31/03/2026,Rubén Álvarez Domínguez,ruben.alvarez@gmail.com,+34 629 96 72 50,aravaca,Mensual Ilimitado,"69,00",bizum,N
 FV-24785,31/03/2026,Samuel Navarro Marín,,690 537 533,boadilla del monte,Clase suelta,"15,00",bizum,
 FV-24123,03/04/2026,Cristina Iglesias Gutiérrez,cristina.iglesias55@gmail.com,0034638189188,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24525,03/04/2026,Borja Sanz Martínez,borja.sanz89@outlook.es,34612719993,28224,Mensual Ilimitado,"69,00",bizum,si
+FV-24525,03/04/2026,Borja Sanz Martínez,borja.sanz89@icloud.com,34612719993,28224,Mensual Ilimitado,"69,00",bizum,si
 FV-24015,04/04/2026,Sofía Sanz Blanco,sofia.sanz86@gmail.com,+34 692 85 19 64,28224,Bono 10 clases,"90,00",bizum,No
 FV-24703,08/04/2026,Joaquín Torres Moreno,joaquin.torres@gmail.com,671052978,Las Rozas,Mensual Ilimitado,"69,00",domiciliación,No
-FV-24484,09/04/2026,Alba Perez Diaz,alba.perez@yahoo.es,+34630182491,MAJADAHONDA,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24484,09/04/2026,Alba Perez Diaz,alba.perez@outlook.com,+34630182491,MAJADAHONDA,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24817,09/04/2026,Héctor Cortés Iglesias,hector.cortes@gmail.com,0034693552522,Madrid,Mensual Kids,"45,00",domiciliación,No
-FV-24383,10/04/2026,"NAVARRO IBÁÑEZ, BEATRIZ",beatriz.navarro86@icloud.com,+34 627 36 59 93,Pozuelo ,Bono 10 clases,"90,00",tarjeta,No
+FV-24383,10/04/2026,"NAVARRO IBÁÑEZ, BEATRIZ",beatriz.navarro86@live.com,+34 627 36 59 93,Pozuelo ,Bono 10 clases,"90,00",tarjeta,No
 FV-24565,11/04/2026,"RAMOS OTERO, LAURA",laura.ramos87@gmail.com,+34 622 87 83 03,28223,Bono 10 clases,"90,00",tarjeta,si
-FV-24584,13/04/2026,Hugo Vázquez González, hugo.vazquez59@outlook.es,+34 694 75 14 67,Aravaca (Madrid),Mensual Ilimitado,"69,00",tarjeta,si
+FV-24584,13/04/2026,Hugo Vázquez González, hugo.vazquez59@yahoo.es,+34 694 75 14 67,Aravaca (Madrid),Mensual Ilimitado,"69,00",tarjeta,si
 FV-24512,15/04/2026,Ivan Rubio Penalver,IVAN.RUBIO@GMAIL.COM,0034639596415,Las Rozas de Madrid,Mensual Ilimitado,"69,00",bizum,si
 FV-24786,15/04/2026,"NAVARRO MARÍN, SAMUEL",,690 537 533,Boadilla del Monte,Clase suelta,"15,00",domiciliación,
 FV-24643,16/04/2026,"MARÍN GARRIDO, FERNANDO",Fernando.marin49@gmail.com,601180192,pozuelo de alarcon,Trimestral Ilimitado,"189,00",tarjeta,si
@@ -653,43 +653,43 @@ FV-24695,17/04/2026,Tomás Muñoz García,tomas.munoz@gmail.com,34651828307,Pozu
 FV-24273,18/04/2026,"MEDINA DOMÍNGUEZ, NOELIA",noelia.medina@gmail.com,34610086757,Pozuelo de Alarcón,Bono 10 clases,"90,00",efectivo,No
 FV-24613,18/04/2026,"RUIZ IGLESIAS, ANDRÉS",Andres.ruiz31@gmail.com ,643601971,Pozuelo,Mensual Ilimitado,"69,00",efectivo,N
 FV-24788,18/04/2026,Samuel Navarro Marín,,+34690537533,Boadilla,Clase suelta,"15,00",bizum,
-FV-24648,20/04/2026,Pablo Arranz Fernández,pablo.arranz27@icloud.com,629-737-278,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",bizum,N
+FV-24648,20/04/2026,Pablo Arranz Fernández,pablo.arranz27@live.com,629-737-278,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",bizum,N
 FV-24687,20/04/2026,Hugo Blanco Jiménez,javi@,0034604029085,pozuelo de alarcon,Mensual Ilimitado,"69,00",efectivo,si
-FV-24549,23/04/2026,Inés Gil Medina,ines.gil55@hotmail.com,630 647 072,MADRID,Mensual Ilimitado,"69,00",tarjeta,si
-FV-24224,28/04/2026,"VÁZQUEZ JIMÉNEZ, JORGE",Jorge.vazquez@hotmail.com,+34 664 62 74 31,pozuelo de alarcon,Mensual Ilimitado,"69,00",efectivo,S
+FV-24549,23/04/2026,Inés Gil Medina,ines.gil55@hotmail.es,630 647 072,MADRID,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24224,28/04/2026,"VÁZQUEZ JIMÉNEZ, JORGE",Jorge.vazquez@hotmail.es,+34 664 62 74 31,pozuelo de alarcon,Mensual Ilimitado,"69,00",efectivo,S
 FV-24261,28/04/2026,Marta Iglesias Navarro,Marta.iglesias@gmail.com,637 407 656,28224,Mensual Ilimitado,"69,00",efectivo,
-FV-24360,29/04/2026,"PÉREZ MEDINA, ANDRÉS",Andres.perez80@hotmail.com,+34 684 39 80 36,boadilla del monte,Mensual Ilimitado,"69,00",bizum,
+FV-24360,29/04/2026,"PÉREZ MEDINA, ANDRÉS",Andres.perez80@outlook.es,+34 684 39 80 36,boadilla del monte,Mensual Ilimitado,"69,00",bizum,
 FV-24501,30/04/2026,Rubén Álvarez Domínguez,ruben.alvarez@gmail.com,629 967 250,Aravaca (Madrid),Mensual Ilimitado,"69,00",bizum,N
 FV-24124,03/05/2026,Cristina Iglesias Gutiérrez,cristina.iglesias55@gmail.com,638-189-188,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24294,03/05/2026,Alba Serrano Castro,no tiene,606 420 927,las rozas,Bono 10 clases,"90,00",bizum,si
-FV-24526,03/05/2026,"SANZ MARTÍNEZ, BORJA",borja.sanz89@outlook.es,+34612719993,28224,Mensual Ilimitado,"69,00",efectivo,si
-FV-24248,04/05/2026,"TORRES MORENO, JORGE",JORGE.TORRES36@HOTMAIL.COM,34642627716,Majadahonda,Bono 10 clases,"90,00",bizum,si
-FV-24451,04/05/2026,Marta Castro Blanco,marta.castro@icloud.com,626682685,28224,Bono 10 clases,"90,00",tarjeta,N
+FV-24526,03/05/2026,"SANZ MARTÍNEZ, BORJA",borja.sanz89@icloud.com,+34612719993,28224,Mensual Ilimitado,"69,00",efectivo,si
+FV-24248,04/05/2026,"TORRES MORENO, JORGE",JORGE.TORRES36@OUTLOOK.ES,34642627716,Majadahonda,Bono 10 clases,"90,00",bizum,si
+FV-24451,04/05/2026,Marta Castro Blanco,marta.castro@live.com,626682685,28224,Bono 10 clases,"90,00",tarjeta,N
 FV-24115,08/05/2026,Samuel Medina Peñalver,SAMUEL.MEDINA27@GMAIL.COM,643 455 148,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",efectivo,
-FV-24384,08/05/2026,Beatriz Navarro Ibáñez,BEATRIZ.NAVARRO86@ICLOUD.COM,627-365-993,28223,Bono 10 clases,"90,00",tarjeta,No
+FV-24384,08/05/2026,Beatriz Navarro Ibáñez,BEATRIZ.NAVARRO86@LIVE.COM,627-365-993,28223,Bono 10 clases,"90,00",tarjeta,No
 FV-24704,08/05/2026,Joaquín Torres Moreno,joaquin.torres@gmail.com,(+34) 671052978,las rozas,Mensual Ilimitado,"69,00",tarjeta,No
-FV-24181,09/05/2026,Natalia Sánchez Rodríguez,natalia.sanchez57@yahoo.es,34645348801,MADRID,Trimestral Ilimitado,"189,00",bizum,S
-FV-24485,09/05/2026,Alba Pérez Díaz,alba.perez@yahoo.es,(+34) 630182491,majadahonda,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24181,09/05/2026,Natalia Sánchez Rodríguez,natalia.sanchez57@outlook.com,34645348801,MADRID,Trimestral Ilimitado,"189,00",bizum,S
+FV-24485,09/05/2026,Alba Pérez Díaz,alba.perez@outlook.com,(+34) 630182491,majadahonda,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24818,09/05/2026,"CORTÉS IGLESIAS, HÉCTOR",hector.cortes@gmail.com,(+34) 693552522,madrid,Mensual Kids,"45,00",bizum,No
 FV-24796,10/05/2026,Inés Vázquez Hernández,,34648960501,Pozuelo,Clase suelta,"15,00",tarjeta,
 FV-24067,12/05/2026,Irene Iglesias García,Irene.iglesias@gmail.com,34670824734,MAJADAHONDA,Mensual Ilimitado,"69,00",tarjeta,
-FV-24585,13/05/2026,Hugo Vázquez González,hugo.vazquez59@outlook.es ,(+34) 694751467,aravaca,Mensual Ilimitado,"69,00",efectivo,si
+FV-24585,13/05/2026,Hugo Vázquez González,hugo.vazquez59@yahoo.es ,(+34) 694751467,aravaca,Mensual Ilimitado,"69,00",efectivo,si
 FV-24513,15/05/2026,Iván Rubio Peñalver,ivan.rubio@gmail.com,0034639596415,Las Rozas,Mensual Ilimitado,"69,00",bizum,si
 FV-24627,16/05/2026,"JIMÉNEZ RUBIO, NOELIA",noelia.jimenez72@gmail.com,34612902923,Pozuelo ,Mensual Ilimitado,"69,00",bizum,S
 FV-24797,16/05/2026,Ines Vazquez Hernandez,,648-960-501,28223,Clase suelta,"15,00",bizum,
 FV-24696,17/05/2026,"MUÑOZ GARCÍA, TOMÁS",tomas.munoz@gmail.com,0034651828307,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24614,18/05/2026,"RUIZ IGLESIAS, ANDRÉS",andres.ruiz31@gmail.com,643601971,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24550,23/05/2026,"GIL MEDINA, INÉS",INES.GIL55@HOTMAIL.COM,0034630647072,Madrid,Mensual Ilimitado,"69,00",efectivo,si
-FV-24225,28/05/2026,Jorge Vázquez Jiménez,Jorge.vazquez@hotmail.com,664-627-431,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,S
+FV-24550,23/05/2026,"GIL MEDINA, INÉS",INES.GIL55@HOTMAIL.ES,0034630647072,Madrid,Mensual Ilimitado,"69,00",efectivo,si
+FV-24225,28/05/2026,Jorge Vázquez Jiménez,Jorge.vazquez@hotmail.es,664-627-431,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",efectivo,S
 FV-24262,28/05/2026,Marta Iglesias Navarro,marta.iglesias@gmail.com,+34637407656,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",efectivo,
-FV-24579,29/05/2026,"NAVARRO GONZÁLEZ, PABLO",pablo.navarro@yahoo.es,678112059,Boadilla,Mensual Ilimitado,"69,00",efectivo,si
+FV-24579,29/05/2026,"NAVARRO GONZÁLEZ, PABLO",pablo.navarro@outlook.com,678112059,Boadilla,Mensual Ilimitado,"69,00",efectivo,si
 FV-24502,30/05/2026,Rubén Álvarez Domínguez,ruben.alvarez@gmail.com ,(+34) 629967250,Aravaca,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24798,01/06/2026,Inés Vázquez Hernández,,648960501,pozuelo de alarcon,Clase suelta,"15,00",bizum,
 FV-24125,02/06/2026,"IGLESIAS GUTIÉRREZ, CRISTINA",cristina.iglesias55@gmail.com,34638189188,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24527,02/06/2026,Borja Sanz Martínez,borja.sanz89@outlook.es ,0034612719993,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,si
-FV-24452,04/06/2026,Marta Castro Blanco,marta.castro@icloud.com,626 682 685,28224,Bono 10 clases,"90,00",domiciliación,N
+FV-24527,02/06/2026,Borja Sanz Martínez,borja.sanz89@icloud.com ,0034612719993,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",bizum,si
+FV-24452,04/06/2026,Marta Castro Blanco,marta.castro@live.com,626 682 685,28224,Bono 10 clases,"90,00",domiciliación,N
 FV-24566,04/06/2026,Laura Ramos Otero,laura.ramos87@gmail.com,34622878303,Pozuelo ,Bono 10 clases,"90,00",tarjeta,si
-FV-24486,08/06/2026,Alba Pérez Díaz,alba.perez@yahoo.es,34630182491,Majadahonda,Mensual Ilimitado,"69,00",efectivo,No
+FV-24486,08/06/2026,Alba Pérez Díaz,alba.perez@outlook.com,34630182491,Majadahonda,Mensual Ilimitado,"69,00",efectivo,No
 FV-24370,09/06/2026,Ainhoa Diaz Penalver,ainhoa.diaz11@gmail.com,635543569,MAJADAHONDA,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24116,10/06/2026,Samuel Medina Penalver,samuel.medina27@gmail.com,(+34) 643455148,pozuelo de alarcon,Bono 10 clases,"90,00",domiciliación,
 FV-24068,11/06/2026,"IGLESIAS GARCÍA, IRENE",irene.iglesias@gmail.com,+34670824734,majadahonda,Mensual Ilimitado,"69,00",efectivo,
@@ -699,53 +699,53 @@ FV-24514,14/06/2026,Iván Rubio Peñalver,ivan.rubio@gmail.com,(+34) 639596415,L
 FV-24628,15/06/2026,"JIMÉNEZ RUBIO, NOELIA",noelia.jimenez72@gmail.com,34612902923,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24697,16/06/2026,"MUÑOZ GARCÍA, TOMÁS",tomas.munoz@gmail.com,651-828-307,28223,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24615,17/06/2026,Andrés Ruiz Iglesias,ANDRES.RUIZ31@GMAIL.COM,643601971,28223,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24295,20/06/2026,"SERRANO CASTRO, ALBA",alba.serrano@gmail.com,(+34) 606420927,Las Rozas,Bono 10 clases,"90,00",bizum,si
-FV-24735,20/06/2026,Borja Munoz Moreno,borja.munoz@gmail.com,+34 635 43 47 39,pozuelo de alarcon,Trimestral Ilimitado,"189,00",tarjeta,No
-FV-24385,21/06/2026,Beatriz Navarro Ibáñez,beatriz.navarro86@icloud.com,627-365-993,28224,Bono 10 clases,"90,00",efectivo,No
-FV-24551,22/06/2026,"GIL MEDINA, INÉS",ines.gil55@hotmail.com,+34630647072,Madrid,Mensual Ilimitado,"69,00",efectivo,si
-FV-24179,24/06/2026,Nicolás Ortiz Gil,nicolas.ortiz60@gmail.com,(+34) 684159036,Pozuelo ,Trimestral Ilimitado,"189,00",tarjeta,S
-FV-24226,27/06/2026,Jorge Vázquez Jiménez,jorge.vazquez@hotmail.com,+34 664 62 74 31,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24295,20/06/2026,"SERRANO CASTRO, ALBA",alba.serrano@hotmail.com,(+34) 606420927,Las Rozas,Bono 10 clases,"90,00",bizum,si
+FV-24735,20/06/2026,Borja Munoz Moreno,borja.munoz@hotmail.com,+34 635 43 47 39,pozuelo de alarcon,Trimestral Ilimitado,"189,00",tarjeta,No
+FV-24385,21/06/2026,Beatriz Navarro Ibáñez,beatriz.navarro86@live.com,627-365-993,28224,Bono 10 clases,"90,00",efectivo,No
+FV-24551,22/06/2026,"GIL MEDINA, INÉS",ines.gil55@hotmail.es,+34630647072,Madrid,Mensual Ilimitado,"69,00",efectivo,si
+FV-24179,24/06/2026,Nicolás Ortiz Gil,nicolas.ortiz60@hotmail.com,(+34) 684159036,Pozuelo ,Trimestral Ilimitado,"189,00",tarjeta,S
+FV-24226,27/06/2026,Jorge Vázquez Jiménez,jorge.vazquez@hotmail.es,+34 664 62 74 31,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",domiciliación,S
 FV-24263,27/06/2026,"IGLESIAS NAVARRO, MARTA",Marta.iglesias@gmail.com,637-407-656,pozuelo de alarcon,Mensual Ilimitado,"69,00",domiciliación,
-FV-24580,28/06/2026,Pablo Navarro González,pablo.navarro@yahoo.es,678 112 059,Boadilla,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24580,28/06/2026,Pablo Navarro González,pablo.navarro@outlook.com,678 112 059,Boadilla,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24503,29/06/2026,"ÁLVAREZ DOMÍNGUEZ, RUBÉN",ruben.alvarez@gmail.com,629967250,Aravaca,Mensual Ilimitado,"69,00",bizum,N
-FV-24249,01/07/2026,Jorge Torres Moreno,jorge.torres36@hotmail.com,+34 642 62 77 16,majadahonda,Bono 10 clases,"90,00",domiciliación,si
+FV-24249,01/07/2026,Jorge Torres Moreno,jorge.torres36@outlook.es,+34 642 62 77 16,majadahonda,Bono 10 clases,"90,00",domiciliación,si
 FV-24126,02/07/2026,Cristina Iglesias Gutiérrez,cristina.iglesias55@gmail.com,638189188,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,S
-FV-24021,07/07/2026,Victor Diaz Perez,victor.diaz26@outlook.es,(+34) 696873797,28223,Mensual Ilimitado,"69,00",tarjeta,N
+FV-24021,07/07/2026,Victor Diaz Perez,victor.diaz26@yahoo.es,(+34) 696873797,28223,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24069,11/07/2026,Irene Iglesias Garcia,irene.iglesias@gmail.com,(+34) 670824734,Majadahonda,Mensual Ilimitado,"69,00",bizum,
-FV-24587,12/07/2026,Hugo Vázquez González,HUGO.VAZQUEZ59@OUTLOOK.ES,34694751467,Aravaca,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24587,12/07/2026,Hugo Vázquez González,HUGO.VAZQUEZ59@YAHOO.ES,34694751467,Aravaca,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24515,14/07/2026,"RUBIO PEÑALVER, IVÁN",ivan.rubio@gmail.com,34639596415,Las Rozas,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24629,15/07/2026,Noelia Jimenez Rubio,noelia.jimenez72@gmail.com,612902923,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24698,16/07/2026,"MUÑOZ GARCÍA, TOMÁS",tomas.munoz@gmail.com,651-828-307,28224,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24616,17/07/2026,Andrés Ruiz Iglesias,andres.ruiz31@gmail.com,643 601 971,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24386,19/07/2026,"NAVARRO IBÁÑEZ, BEATRIZ",Beatriz.navarro86@icloud.com,627365993,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,No
-FV-24552,22/07/2026,Inés Gil Medina,ines.gil55@hotmail.com ,0034630647072,MADRID,Mensual Ilimitado,"69,00",efectivo,si
-FV-24227,27/07/2026,Jorge Vázquez Jiménez,Jorge.vazquez@hotmail.com,664 627 431,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",efectivo,S
+FV-24386,19/07/2026,"NAVARRO IBÁÑEZ, BEATRIZ",Beatriz.navarro86@live.com,627365993,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,No
+FV-24552,22/07/2026,Inés Gil Medina,ines.gil55@hotmail.es ,0034630647072,MADRID,Mensual Ilimitado,"69,00",efectivo,si
+FV-24227,27/07/2026,Jorge Vázquez Jiménez,Jorge.vazquez@hotmail.es,664 627 431,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",efectivo,S
 FV-24264,27/07/2026,Marta Iglesias Navarro,marta.iglesias@gmail.com,637407656,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,
-FV-24581,28/07/2026,Pablo Navarro González,pablo.navarro@yahoo.es,0034678112059,Boadilla,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24581,28/07/2026,Pablo Navarro González,pablo.navarro@outlook.com,0034678112059,Boadilla,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24504,29/07/2026,"ÁLVAREZ DOMÍNGUEZ, RUBÉN",ruben.alvarez@gmail.com,34629967250,aravaca,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24086,30/07/2026,Borja Rodriguez Ortiz,Borja.rodriguez24@gmail.com,678-694-788,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",efectivo,
 FV-24127,01/08/2026,"IGLESIAS GUTIÉRREZ, CRISTINA",cristina.iglesias55@gmail.com ,638189188,pozuelo de alarcon,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24022,06/08/2026,Victor Diaz Perez,victor.diaz26@outlook.es ,(+34) 696873797,Pozuelo,Mensual Ilimitado,"69,00",efectivo,N
-FV-24182,08/08/2026,Natalia Sánchez Rodríguez,natalia.sanchez57@yahoo.es,645-348-801,madrid,Trimestral Ilimitado,"189,00",efectivo,S
+FV-24022,06/08/2026,Victor Diaz Perez,victor.diaz26@yahoo.es ,(+34) 696873797,Pozuelo,Mensual Ilimitado,"69,00",efectivo,N
+FV-24182,08/08/2026,Natalia Sánchez Rodríguez,natalia.sanchez57@outlook.com,645-348-801,madrid,Trimestral Ilimitado,"189,00",efectivo,S
 FV-24287,09/08/2026,Iván González Rodríguez,ivan.gonzalez@gmail.com,(+34) 687165185,pozuelo de alarcon,Bono 10 clases,"90,00",domiciliación,No
 FV-24070,10/08/2026,"IGLESIAS GARCÍA, IRENE",irene.iglesias@gmail.com,670 824 734,majadahonda,Mensual Ilimitado,"69,00",tarjeta,
-FV-24588,11/08/2026,"VÁZQUEZ GONZÁLEZ, HUGO",Hugo.vazquez59@outlook.es,694 751 467,Aravaca,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24588,11/08/2026,"VÁZQUEZ GONZÁLEZ, HUGO",Hugo.vazquez59@yahoo.es,694 751 467,Aravaca,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24516,13/08/2026,Iván Rubio Peñalver,Ivan.rubio@gmail.com ,0034639596415,las rozas,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24630,14/08/2026,"JIMÉNEZ RUBIO, NOELIA",noelia.jimenez72@gmail.com,+34 612 90 29 23,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24699,15/08/2026,"MUÑOZ GARCÍA, TOMÁS",javi@,+34651828307,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24145,17/08/2026,Óscar Jiménez Sánchez,oscar.jimenez@yahoo.es,696-166-246,Pozuelo de Alarcón,Bono 10 clases,"90,00",bizum,
-FV-24553,21/08/2026,Inés Gil Medina,ines.gil55@hotmail.com,630-647-072,madrid,Mensual Ilimitado,"69,00",bizum,si
-FV-24387,23/08/2026,Beatriz Navarro Ibanez,beatriz.navarro86@icloud.com,+34627365993,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",efectivo,No
+FV-24145,17/08/2026,Óscar Jiménez Sánchez,oscar.jimenez@icloud.com,696-166-246,Pozuelo de Alarcón,Bono 10 clases,"90,00",bizum,
+FV-24553,21/08/2026,Inés Gil Medina,ines.gil55@hotmail.es,630-647-072,madrid,Mensual Ilimitado,"69,00",bizum,si
+FV-24387,23/08/2026,Beatriz Navarro Ibanez,beatriz.navarro86@live.com,+34627365993,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",efectivo,No
 FV-24778,25/08/2026,Raúl Ibáñez Navarro,,34667377851,POZUELO DE ALARCÓN,Clase suelta,"15,00",tarjeta,
-FV-24228,26/08/2026,Jorge Vázquez Jiménez,Jorge.vazquez@hotmail.com,664 627 431,28223,Mensual Ilimitado,"69,00",bizum,S
+FV-24228,26/08/2026,Jorge Vázquez Jiménez,Jorge.vazquez@hotmail.es,664 627 431,28223,Mensual Ilimitado,"69,00",bizum,S
 FV-24265,26/08/2026,Marta Iglesias Navarro,marta.iglesias@gmail.com,0034637407656,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
-FV-24582,27/08/2026,"NAVARRO GONZÁLEZ, PABLO",pablo.navarro@yahoo.es,+34678112059,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24582,27/08/2026,"NAVARRO GONZÁLEZ, PABLO",pablo.navarro@outlook.com,+34678112059,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24781,27/08/2026,Adrián Gutiérrez Domínguez,,(+34) 676689520,aravaca,Clase suelta,"15,00",domiciliación,
 FV-24505,28/08/2026,Rubén Álvarez Domínguez,ruben.alvarez@gmail.com,0034629967250,Aravaca (Madrid),Mensual Ilimitado,"69,00",tarjeta,N
 FV-24128,31/08/2026,Cristina Iglesias Gutierrez,cristina.iglesias55@gmail.com,638-189-188,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,S
 FV-24779,02/09/2026,Raúl Ibáñez Navarro,,+34667377851,Pozuelo ,Clase suelta,"15,00",tarjeta,
-FV-24023,05/09/2026,Víctor Díaz Pérez,victor.diaz26@outlook.es,696-873-797,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",domiciliación,N
-FV-24813,06/09/2026,"VÁZQUEZ JIMÉNEZ, JORGE",jorge.vazquez@hotmail.com,664 627 431,Pozuelo de Alarcón (Madrid),Mensual Kids,"45,00",tarjeta,S
+FV-24023,05/09/2026,Víctor Díaz Pérez,victor.diaz26@yahoo.es,696-873-797,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",domiciliación,N
+FV-24813,06/09/2026,"VÁZQUEZ JIMÉNEZ, JORGE",jorge.vazquez@hotmail.es,664 627 431,Pozuelo de Alarcón (Madrid),Mensual Kids,"45,00",tarjeta,S
 FV-24087,07/09/2026,Borja Rodriguez Ortiz,borja.rodriguez24@gmail.com ,678-694-788,Pozuelo de Alarcón,Bono 10 clases,"90,00",tarjeta,
 FV-24071,09/09/2026,"IGLESIAS GARCÍA, IRENE",irene.iglesias@gmail.com,(+34) 670824734,majadahonda,Mensual Ilimitado,"69,00",tarjeta,
 FV-24773,11/09/2026,"DÍAZ VÁZQUEZ, SOFÍA",,34694688563,MAJADAHONDA,Clase suelta,"15,00",bizum,
@@ -755,71 +755,71 @@ FV-24631,13/09/2026,Noelia Jiménez Rubio,NOELIA.JIMENEZ72@GMAIL.COM,+3461290292
 FV-24782,13/09/2026,"GUTIÉRREZ DOMÍNGUEZ, ADRIÁN",,+34 676 68 95 20,Aravaca,Clase suelta,"15,00",efectivo,
 FV-24700,14/09/2026,"MUÑOZ GARCÍA, TOMÁS",Tomas.munoz@gmail.com,651828307,28224,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24288,16/09/2026,Iván González Rodríguez,ivan.gonzalez@gmail.com,0034687165185,Pozuelo,Bono 10 clases,"90,00",efectivo,No
-FV-24095,17/09/2026,Ruben Alonso Sanz,Ruben.alonso82@hotmail.com,+34 621 17 03 22,Pozuelo,Bono 10 clases,"90,00",tarjeta,N
-FV-24736,19/09/2026,"MUÑOZ MORENO, BORJA",borja.munoz@gmail.com,+34635434739,28223,Trimestral Ilimitado,"189,00",domiciliación,No
+FV-24095,17/09/2026,Ruben Alonso Sanz,Ruben.alonso82@hotmail.es,+34 621 17 03 22,Pozuelo,Bono 10 clases,"90,00",tarjeta,N
+FV-24736,19/09/2026,"MUÑOZ MORENO, BORJA",borja.munoz@hotmail.com,+34635434739,28223,Trimestral Ilimitado,"189,00",domiciliación,No
 FV-24746,19/09/2026,"DÍAZ NAVARRO, JOAQUÍN",joaquin.diaz39@gmail.com,0034651587856,Boadilla del Monte,Trimestral Ilimitado,"189,00",tarjeta,si
-FV-24554,20/09/2026,Inés Gil Medina,ines.gil55@hotmail.com,+34 630 64 70 72,madrid,Mensual Ilimitado,"69,00",tarjeta,si
-FV-24753,21/09/2026,Andrea Fernández Muñoz,andrea.fernandez5@gmail.com,(+34) 631161121,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,
-FV-24388,22/09/2026,Beatriz Navarro Ibáñez,beatriz.navarro86@icloud.com ,627 365 993,28224,Bono 10 clases,"90,00",tarjeta,No
+FV-24554,20/09/2026,Inés Gil Medina,ines.gil55@hotmail.es,+34 630 64 70 72,madrid,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24753,21/09/2026,Andrea Fernández Muñoz,andrea.fernandez5@hotmail.com,(+34) 631161121,Boadilla del Monte,Mensual Ilimitado,"69,00",tarjeta,
+FV-24388,22/09/2026,Beatriz Navarro Ibáñez,beatriz.navarro86@live.com ,627 365 993,28224,Bono 10 clases,"90,00",tarjeta,No
 FV-24180,23/09/2026,"ORTIZ GIL, NICOLÁS",,684159036,28224,Trimestral Ilimitado,"189,00",domiciliación,S
-FV-24757,24/09/2026,Hugo Rubio Fernández,hugo.rubio11@icloud.com,614 180 645,28223,Mensual Ilimitado,"69,00",bizum,No
-FV-24229,25/09/2026,Jorge Vázquez Jiménez,jorge.vazquez@hotmail.com,664627431,Pozuelo,Mensual Ilimitado,"69,00",efectivo,S
+FV-24757,24/09/2026,Hugo Rubio Fernández,hugo.rubio11@proton.me,614 180 645,28223,Mensual Ilimitado,"69,00",bizum,No
+FV-24229,25/09/2026,Jorge Vázquez Jiménez,jorge.vazquez@hotmail.es,664627431,Pozuelo,Mensual Ilimitado,"69,00",efectivo,S
 FV-24759,25/09/2026,"ALONSO JIMÉNEZ, TOMÁS",tomas.alonso62@gmail.com,34668900698,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,si
-FV-24772,26/09/2026,"ÁLVAREZ GÓMEZ, PAULA",paula.alvarez@hotmail.com,34609636600,pozuelo de alarcon,Bono 10 clases,"90,00",tarjeta,S
+FV-24772,26/09/2026,"ÁLVAREZ GÓMEZ, PAULA",paula.alvarez@hotmail.es,34609636600,pozuelo de alarcon,Bono 10 clases,"90,00",tarjeta,S
 FV-24506,27/09/2026,Rubén Álvarez Domínguez,ruben.alvarez@gmail.com,629 967 250,aravaca,Mensual Ilimitado,"69,00",tarjeta,N
 FV-24749,28/09/2026,"GUTIÉRREZ OTERO, PATRICIA",patricia.gutierrez@gmail.com,622560985,Majadahonda,Mensual Ilimitado,"69,00",tarjeta,si
-FV-24049,30/09/2026,"IGLESIAS GÓMEZ, SAMUEL",samuel.iglesias84@icloud.com,+34638908396,MADRID,Bono 10 clases,"90,00",efectivo,
+FV-24049,30/09/2026,"IGLESIAS GÓMEZ, SAMUEL",samuel.iglesias84@movistar.es,+34638908396,MADRID,Bono 10 clases,"90,00",efectivo,
 FV-24129,30/09/2026,Cristina Iglesias Gutiérrez,Cristina.iglesias55@gmail.com,0034638189188,28224,Mensual Ilimitado,"69,00",domiciliación,S
 FV-24747,01/10/2026,"LOZANO ÁLVAREZ, RAÚL",raul.lozano@gmail.com,+34655267156,28223,Mensual Ilimitado,"69,00",tarjeta,si
-FV-24024,05/10/2026,"DÍAZ PÉREZ, VÍCTOR",victor.diaz26@outlook.es,34696873797,28223,Mensual Ilimitado,"69,00",bizum,N
+FV-24024,05/10/2026,"DÍAZ PÉREZ, VÍCTOR",victor.diaz26@yahoo.es,34696873797,28223,Mensual Ilimitado,"69,00",bizum,N
 FV-24088,05/10/2026,"RODRÍGUEZ ORTIZ, BORJA",Borja.rodriguez24@gmail.com,+34678694788,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",efectivo,
 FV-24046,06/10/2026,Irene Vázquez Sanz,irene.vazquez@hotmail.com,+34625748325,Pozuelo,Mensual Ilimitado,"69,00",domiciliación,
 FV-24765,06/10/2026,Ines Fernandez Ramos,ines.fernandez@gmail.com,+34 667 03 67 46,Las Rozas de Madrid,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24814,06/10/2026,Jorge Vázquez Jiménez,jorge.vazquez@hotmail.com,34664627431,Pozuelo ,Mensual Kids,"45,00",domiciliación,S
-FV-24146,08/10/2026,Óscar Jiménez Sánchez,oscar.jimenez@yahoo.es ,0034696166246,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,
+FV-24814,06/10/2026,Jorge Vázquez Jiménez,jorge.vazquez@hotmail.es,34664627431,Pozuelo ,Mensual Kids,"45,00",domiciliación,S
+FV-24146,08/10/2026,Óscar Jiménez Sánchez,oscar.jimenez@icloud.com ,0034696166246,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,
 FV-24072,09/10/2026,Irene Iglesias García,irene.iglesias@gmail.com,670-824-734,MAJADAHONDA,Mensual Ilimitado,"69,00",bizum,
 FV-24748,09/10/2026,"CORTÉS DÍAZ, ALEJANDRO",alejandro.cortes@gmail.com,625-834-744,28220,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24632,13/10/2026,Noelia Jiménez Rubio,noelia.jimenez72@gmail.com,0034612902923,28224,Mensual Ilimitado,"69,00",domiciliación,S
 FV-24701,14/10/2026,Tomás Muñoz García,Tomas.munoz@gmail.com,651828307,pozuelo de alarcon,Mensual Ilimitado,"69,00",tarjeta,S
-FV-24755,18/10/2026,"MARÍN OTERO, IVÁN",ivan.marin@hotmail.com,+34 625 79 40 50,boadilla del monte,Mensual Ilimitado,"69,00",bizum,N
+FV-24755,18/10/2026,"MARÍN OTERO, IVÁN",ivan.marin@outlook.es,+34 625 79 40 50,boadilla del monte,Mensual Ilimitado,"69,00",bizum,N
 FV-24762,18/10/2026,Sara García Ibáñez,sara.garcia59@gmail.com,646546864,boadilla del monte,Bono 10 clases,"90,00",efectivo,No
 FV-24763,18/10/2026,Samuel Sánchez López,samuel.sanchez12@gmail.com,0034695712009,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,S
-FV-24555,20/10/2026,Inés Gil Medina,Ines.gil55@hotmail.com,(+34) 630647072,Madrid,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24555,20/10/2026,Inés Gil Medina,Ines.gil55@hotmail.es,(+34) 630647072,Madrid,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24662,21/10/2026,"GARCÍA RUBIO, ÍÑIGO",inigo.garcia@hotmail.com,34665219458,Pozuelo ,Mensual Ilimitado,"69,00",efectivo,
-FV-24754,21/10/2026,Andrea Fernández Muñoz,andrea.fernandez5@gmail.com,0034631161121,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,
-FV-24770,23/10/2026,"RAMOS PÉREZ, ÍÑIGO", inigo.ramos18@hotmail.com,34646855413,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
-FV-24758,24/10/2026,Hugo Rubio Fernández,hugo.rubio11@icloud.com,614180645,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,No
+FV-24754,21/10/2026,Andrea Fernández Muñoz,andrea.fernandez5@hotmail.com,0034631161121,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,
+FV-24770,23/10/2026,"RAMOS PÉREZ, ÍÑIGO", inigo.ramos18@outlook.es,34646855413,Pozuelo de Alarcón (Madrid),Mensual Ilimitado,"69,00",tarjeta,
+FV-24758,24/10/2026,Hugo Rubio Fernández,hugo.rubio11@proton.me,614180645,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,No
 FV-24769,24/10/2026,Nerea Blanco Vazquez,nerea.blanco@gmail.com,628 020 712,las rozas,Mensual Ilimitado,"69,00",tarjeta,si
-FV-24230,25/10/2026,Jorge Vazquez Jimenez,jorge.vazquez@hotmail.com,664627431,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24230,25/10/2026,Jorge Vazquez Jimenez,jorge.vazquez@hotmail.es,664627431,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",domiciliación,S
 FV-24507,27/10/2026,Rubén Álvarez Domínguez,ruben.alvarez@gmail.com,34629967250,Aravaca (Madrid),Mensual Ilimitado,"69,00",domiciliación,N
-FV-24750,27/10/2026,"CASTRO TORRES, NICOLÁS",nicolas.castro38@icloud.com,623 008 227,madrid,Mensual Ilimitado,"69,00",bizum,
+FV-24750,27/10/2026,"CASTRO TORRES, NICOLÁS",nicolas.castro38@live.com,623 008 227,madrid,Mensual Ilimitado,"69,00",bizum,
 FV-24130,30/10/2026,"IGLESIAS GUTIÉRREZ, CRISTINA",,+34638189188,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",domiciliación,S
-FV-24096,31/10/2026,"ALONSO SANZ, RUBÉN",Ruben.alonso82@hotmail.com ,621 170 322,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,N
-FV-24752,02/11/2026,"GUTIÉRREZ CORTÉS, SARA",sara.gutierrez@hotmail.com ,+34 628 06 33 86,pozuelo de alarcon,Mensual Ilimitado,"69,00",bizum,No
+FV-24096,31/10/2026,"ALONSO SANZ, RUBÉN",Ruben.alonso82@hotmail.es ,621 170 322,Pozuelo de Alarcón (Madrid),Bono 10 clases,"90,00",tarjeta,N
+FV-24752,02/11/2026,"GUTIÉRREZ CORTÉS, SARA",sara.gutierrez@hotmail.es ,+34 628 06 33 86,pozuelo de alarcon,Mensual Ilimitado,"69,00",bizum,No
 FV-24760,02/11/2026,Nicolas Rodriguez Rubio,nicolas.rodriguez96@gmail.com,639-130-485,pozuelo de alarcon,Bono 10 clases,"90,00",bizum,S
-FV-24761,03/11/2026,Beatriz López Iglesias,beatriz.lopez@gmail.com,663-009-231,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,S
-FV-24025,04/11/2026,"DÍAZ PÉREZ, VÍCTOR",victor.diaz26@outlook.es,+34696873797,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,N
+FV-24761,03/11/2026,Beatriz López Iglesias,beatriz.lopez@hotmail.com,663-009-231,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",tarjeta,S
+FV-24025,04/11/2026,"DÍAZ PÉREZ, VÍCTOR",victor.diaz26@yahoo.es,+34696873797,POZUELO DE ALARCÓN,Mensual Ilimitado,"69,00",bizum,N
 FV-24047,05/11/2026,Irene Vázquez Sanz,irene.vazquez@hotmail.com,625-748-325,Pozuelo de Alarcón,Mensual Ilimitado,"69,00",tarjeta,
 FV-24487,05/11/2026,"JIMÉNEZ GARRIDO, JOAQUÍN",JOAQUIN.JIMENEZ33@GMAIL.COM ,662-720-072,Pozuelo,Bono 10 clases,"90,00",efectivo,N
-FV-24815,05/11/2026,"VÁZQUEZ JIMÉNEZ, JORGE",jorge.vazquez@hotmail.com,0034664627431,POZUELO DE ALARCÓN,Mensual Kids,"45,00",efectivo,S
+FV-24815,05/11/2026,"VÁZQUEZ JIMÉNEZ, JORGE",jorge.vazquez@hotmail.es,0034664627431,POZUELO DE ALARCÓN,Mensual Kids,"45,00",efectivo,S
 FV-24183,07/11/2026,Natalia Sánchez Rodríguez,,645348801,Madrid,Trimestral Ilimitado,"189,00",tarjeta,S
 FV-24289,07/11/2026,Iván González Rodríguez,ivan.gonzalez@gmail.com,687-165-185,Pozuelo ,Bono 10 clases,"90,00",tarjeta,No
-FV-24771,07/11/2026,Borja Díaz Alonso,borja.diaz@icloud.com,+34619246145,Aravaca (Madrid),Bono 10 clases,"90,00",tarjeta,si
+FV-24771,07/11/2026,Borja Díaz Alonso,borja.diaz@movistar.es,+34619246145,Aravaca (Madrid),Bono 10 clases,"90,00",tarjeta,si
 FV-24073,08/11/2026,Irene Iglesias García,irene.iglesias@gmail.com,(+34) 670824734,28220,Mensual Ilimitado,"69,00",domiciliación,
 FV-24766,08/11/2026,Irene Medina Navarro,irene.medina52@gmail.com,+34604100759,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",domiciliación,
-FV-24389,09/11/2026,"NAVARRO IBÁÑEZ, BEATRIZ",beatriz.navarro86@icloud.com,34627365993,28224,Bono 10 clases,"90,00",domiciliación,No
-FV-24050,11/11/2026,Samuel Iglesias Gomez,samuel.iglesias84@icloud.com,0034638908396,MADRID,Bono 10 clases,"90,00",tarjeta,
+FV-24389,09/11/2026,"NAVARRO IBÁÑEZ, BEATRIZ",beatriz.navarro86@live.com,34627365993,28224,Bono 10 clases,"90,00",domiciliación,No
+FV-24050,11/11/2026,Samuel Iglesias Gomez,samuel.iglesias84@movistar.es,0034638908396,MADRID,Bono 10 clases,"90,00",tarjeta,
 FV-24633,12/11/2026,Noelia Jiménez Rubio,noelia.jimenez72@gmail.com,+34 612 90 29 23,Pozuelo ,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24767,13/11/2026,"MUÑOZ GONZÁLEZ, MARIO",mario.munoz@gmail.com,607 145 358,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,
 FV-24089,14/11/2026,"RODRÍGUEZ ORTIZ, BORJA",Borja.rodriguez24@gmail.com,+34 678 69 47 88,Pozuelo de Alarcón,Bono 10 clases,"90,00",tarjeta,
 FV-24147,14/11/2026,Oscar Jimenez Sanchez,,696166246,Pozuelo de Alarcón,Bono 10 clases,"90,00",efectivo,
 FV-24195,15/11/2026,Joaquin Ramos Arranz,,658175513,Pozuelo de Alarcón (Madrid),Trimestral Ilimitado,"189,00",bizum,si
-FV-24756,17/11/2026,Iván Marín Otero,ivan.marin@hotmail.com,+34 625 79 40 50,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,N
-FV-24768,18/11/2026,Laura Navarro Otero,laura.navarro@outlook.es,34613533910,Pozuelo,Mensual Ilimitado,"69,00",bizum,N
-FV-24556,19/11/2026,Inés Gil Medina,ines.gil55@hotmail.com,630647072,MADRID,Mensual Ilimitado,"69,00",tarjeta,si
+FV-24756,17/11/2026,Iván Marín Otero,ivan.marin@outlook.es,+34 625 79 40 50,boadilla del monte,Mensual Ilimitado,"69,00",tarjeta,N
+FV-24768,18/11/2026,Laura Navarro Otero,laura.navarro@yahoo.es,34613533910,Pozuelo,Mensual Ilimitado,"69,00",bizum,N
+FV-24556,19/11/2026,Inés Gil Medina,ines.gil55@hotmail.es,630647072,MADRID,Mensual Ilimitado,"69,00",tarjeta,si
 FV-24663,20/11/2026,"GARCÍA RUBIO, ÍÑIGO",inigo.garcia@hotmail.com,665 219 458,28223,Mensual Ilimitado,"69,00",bizum,
 FV-24751,20/11/2026,Claudia Sánchez Iglesias,claudia.sanchez@gmail.com,634033608,28223,Mensual Ilimitado,"69,00",tarjeta,S
 FV-24764,20/11/2026,"SÁNCHEZ LÓPEZ, SAMUEL",samuel.sanchez12@gmail.com,695 712 009,pozuelo de alarcon,Bono 10 clases,"90,00",tarjeta,S
-FV-24231,24/11/2026,Jorge Vazquez Jimenez,jorge.vazquez@hotmail.com,0034664627431,28224,Mensual Ilimitado,"69,00",domiciliación,S
+FV-24231,24/11/2026,Jorge Vazquez Jimenez,jorge.vazquez@hotmail.es,0034664627431,28224,Mensual Ilimitado,"69,00",domiciliación,S
 FV-24508,26/11/2026,Rubén Álvarez Domínguez,ruben.alvarez@gmail.com,629967250,aravaca,Mensual Ilimitado,"69,00",efectivo,N
-FV-24097,29/11/2026,"ALONSO SANZ, RUBÉN",ruben.alonso82@hotmail.com,0034621170322,Pozuelo ,Bono 10 clases,"90,00",efectivo,N
+FV-24097,29/11/2026,"ALONSO SANZ, RUBÉN",ruben.alonso82@hotmail.es,0034621170322,Pozuelo ,Bono 10 clases,"90,00",efectivo,N

@@ -5,6 +5,7 @@
 // only touches rows that have no link yet. A second run changes nothing and reports zeros.
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import postgres from 'postgres';
 import * as C from '../src/lib/core';
 import { insertRaw, mutate, resolvePending } from '../src/lib/store';
@@ -22,17 +23,23 @@ async function main() {
   await sql.unsafe(fs.readFileSync(path.join(root, 'supabase/schema.sql'), 'utf8'));
   console.log('[db-setup] schema applied');
 
-  // Walk-ins and social messages were connected on 13 Dec 2026. A database matched before that is
-  // matched again from scratch once, so it holds the same result as a fresh load (and as "restore").
+  const files = { billing: 'src_billing', web_leads: 'src_web_leads', app_bookings: 'src_app_bookings', walk_ins: 'src_walk_ins', social: 'src_social_dms' } as const;
+
+  // If the source exports changed since the last load (a corrected set of files, or a source that
+  // was connected later), reload every raw table and match everything again from scratch, so the
+  // database always holds exactly what a fresh load of these files gives (and what "restore" gives).
+  const hash = createHash('sha256');
+  for (const f of Object.values(files)) hash.update(fs.readFileSync(path.join(root, 'data', f + '.csv')));
+  const dataHash = hash.digest('hex');
+  const [meta] = await sql`select data_hash from load_meta where id`;
   const [{ n: had }] = await sql`select count(*)::int as n from contact`;
-  const [{ n: walk }] = await sql`select count(*)::int as n from src_walk_ins`;
-  if (had > 0 && walk === 0) {
-    await sql`truncate consent_event, interaction, contact_identifier, contact_source_link, merge_log, review_item, resolution_run, staff_action, contact restart identity`;
+  if (had > 0 && meta?.data_hash !== dataHash) {
+    await sql`truncate consent_event, interaction, contact_identifier, contact_source_link, merge_log, review_item, resolution_run, staff_action, audit_label, contact restart identity`;
+    await sql.unsafe(`truncate ${Object.values(files).join(', ')}`);
     await sql`update crm_state set version = version + 1, next_contact_id = 1001, next_merge_id = 1, next_review_id = 1, next_run_id = 1 where id`;
-    console.log('[db-setup] new sources connected: matching everything again from scratch');
+    console.log('[db-setup] source files changed: reloading every raw table and matching again from scratch');
   }
 
-  const files = { billing: 'src_billing', web_leads: 'src_web_leads', app_bookings: 'src_app_bookings', walk_ins: 'src_walk_ins', social: 'src_social_dms' } as const;
   for (const [src, f] of Object.entries(files) as [C.SourceName, string][]) {
     const raws = C.parseCSV(fs.readFileSync(path.join(root, 'data', f + '.csv'), 'utf8'));
     const n = await insertRaw(sql, src, raws, 'initial');
@@ -51,6 +58,7 @@ async function main() {
     const label = Object.keys(L.st.contacts).length ? 'deploy' : 'initial';
     return resolvePending(L, label, false);
   });
+  await sql`insert into load_meta (id, data_hash) values (true, ${dataHash}) on conflict (id) do update set data_hash = excluded.data_hash, loaded_at = now()`;
   console.log('[db-setup] resolution:', counts ? JSON.stringify(counts) : 'nothing new to match');
   const q = await sql`select metric, n, d from data_quality_v`;
   for (const r of q) console.log(`[db-setup] ${r.metric}: ${r.n} / ${r.d}`);
