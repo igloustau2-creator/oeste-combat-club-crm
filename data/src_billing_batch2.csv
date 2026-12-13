@@ -1,0 +1,6 @@
+invoice_no,fecha_pago,nombre,email,telefono,localidad,plan,importe_eur,metodo,acepta_newsletter
+FV-24026,04/12/2026,Víctor Díaz Pérez,Victor.diaz26@outlook.es,0034696873797,Pozuelo,Mensual Ilimitado,"69,00",tarjeta,N
+FV-24488,04/12/2026,Joaquin Jimenez Garrido,joaquin.jimenez33@gmail.com,662-720-072,POZUELO DE ALARCÓN,Bono 10 clases,"90,00",bizum,N
+FV-24048,05/12/2026,"VÁZQUEZ SANZ, IRENE",IRENE.VAZQUEZ@HOTMAIL.COM,+34 625 74 83 25,28223,Mensual Ilimitado,"69,00",bizum,
+FV-24074,08/12/2026,Irene Iglesias García,irene.iglesias@gmail.com,0034670824734,MAJADAHONDA,Mensual Ilimitado,"69,00",bizum,
+FV-24634,12/12/2026,"JIMÉNEZ RUBIO, NOELIA",noelia.jimenez72@gmail.com,(+34) 612902923,28224,Mensual Ilimitado,"69,00",domiciliación,S

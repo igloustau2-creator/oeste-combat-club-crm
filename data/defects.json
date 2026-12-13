@@ -1,0 +1,55 @@
+{
+ "seed": 20261212,
+ "as_of": "2026-12-12",
+ "rows": {
+  "billing": [
+   824,
+   5
+  ],
+  "web_leads": [
+   204,
+   0
+  ],
+  "app_bookings": [
+   2092,
+   25
+  ]
+ },
+ "persons": 255,
+ "personaCount": {
+  "member": 142,
+  "prospect": 89,
+  "dropin": 18,
+  "kid": 6
+ },
+ "defects": {
+  "app_no_show": 136,
+  "app_cancelled": 133,
+  "billing_no_email_dropin": 40,
+  "two_emails_same_phone_people": 12,
+  "gmail_dot_or_plus_variant_people": 8,
+  "billing_blank_email_known_member": 15,
+  "household_child_on_parent_identifiers": 6,
+  "namesake_pairs_different_people": 3,
+  "same_person_new_email_and_phone": 5,
+  "phone_typed_in_name_field": 8,
+  "phone_truncated_invalid": 10,
+  "billing_unparseable_date": 5,
+  "foreign_mobile_people": 3,
+  "consent_conflict_optin_then_desk_no": 5,
+  "email_placeholder_or_broken": 6,
+  "exact_duplicate_web_submissions": 10
+ },
+ "formatting": {
+  "billing: email with leading/trailing space": 80,
+  "billing: phone not in bare 9-digit form": 733,
+  "billing: email with capitals": 148,
+  "billing: name as \"SURNAMES, FIRST\"": 293,
+  "web_leads: phone not in bare 9-digit form": 184,
+  "web_leads: name with double/edge spaces": 13,
+  "web_leads: email with leading/trailing space": 19,
+  "web_leads: email with capitals": 44,
+  "app_bookings: first name only": 700,
+  "app_bookings: phone not in bare 9-digit form": 1836
+ }
+}
