@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Oeste Combat Club CRM
 
-## Getting Started
+One customer record for a martial-arts gym in Pozuelo de Alarcón (Madrid), built from three systems that never agree with each other.
 
-First, run the development server:
+**Live site:** https://oeste-combat-club-crm.vercel.app
+The public gym website is the home page. The CRM is behind **Acceso staff** at the bottom: pick a role (manager, front desk or coach). There is no password.
+
+## Why the gym needs one source of truth
+
+The gym hears about the same person from three places. The front desk bills them, the website takes their trial-class request, and the booking app records every class they book. Each system has its own idea of who they are: a Gmail with dots in one, a mobile with +34 in another, a nickname in the third. Without one record, the gym can't answer simple questions: who stopped coming, who tried a class and never paid, who agreed to be messaged on WhatsApp. It also risks messaging a child or someone who withdrew consent. The CRM mints one contact per person, keeps every raw row untouched, and shows how each row was matched.
+
+## What it does
+
+| Tab | What staff see |
+|---|---|
+| Contacts | Everyone, with stage, who can be messaged and last activity. Each profile shows the timeline, consent per channel and the source rows behind it. |
+| Segments | Audiences stored as rules, counted live, with the consent floor applied. Export to CSV or copy for Google Sheets. |
+| Data quality | Usable email, consent, merged duplicates, unresolved rows, no activity in 24 months, reachable on no channel. Every figure has its denominator. |
+| Matching | The review queue (name + city matches are never merged without a person), the five matching rules, and an accuracy check. |
+| Insights | Trial funnel, drop-off risk, no-shows, busiest classes. |
+| Activity | Every staff action, with undo. The manager can restore the initial load. |
+| Rules | How each derived field is calculated, and the tables behind the CRM. |
+
+## Data model
+
+![Data model](docs/data-model.png)
+
+Raw source tables (`src_billing`, `src_web_leads`, `src_app_bookings`) are never edited. Every row gets one row in `contact_source_link` with the pass that placed it, the method and a score. A merge sets `merged_into` on the losing contact and is logged in `merge_log`, so it can always be undone. The full schema is in [`supabase/schema.sql`](supabase/schema.sql).
+
+## The identity rule
+
+The passes run in this order on every load. A second run over the same rows changes nothing.
+
+1. **Same email** (normalised; Gmail dots and +tags removed) → linked automatically.
+2. **Same phone, different emails** → merged, flagged and undoable.
+3. **No email, same phone** → linked automatically.
+4. **Same name and town, nothing else shared** → sent to the review queue, never merged automatically.
+5. **Nothing matched** → becomes its own contact.
+
+On the first load, 3,120 source rows become 269 contacts. Graded against a hand-labelled answer key that the resolver never reads, no contact mixes two people.
+
+## Stack
+
+- Next.js 16 (App Router, Server Components), TypeScript
+- Supabase Postgres, reached with `postgres` (porsager) through the transaction pooler
+- Vercel (Frankfurt), deploys from `main`
+- Vitest for the resolution and database tests
+
+## Run it locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+export DATABASE_URL=postgres://user:password@host:5432/db   # any Postgres 15+
+npm run db:setup     # creates the tables and loads data/ (safe to run again)
+npm run dev          # http://localhost:3000
+npm test             # needs TEST_DATABASE_URL for the database tests
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+On Vercel, `DATABASE_URL` is set in the project's environment variables, and every build runs `db:setup` before `next build`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Repository layout
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Path | What is there |
+|---|---|
+| `data/` | The three source exports, a late second batch, and the answer key used only for grading |
+| `src/lib/core/` | Normalising, the five matching passes, derived fields, segments |
+| `src/lib/server/` | Database access and staff actions |
+| `src/app/(site)/` | The public gym website |
+| `src/app/(crm)/` | The staff CRM |
+| `supabase/schema.sql` | Tables, constraints and the data-quality views |
+| `scripts/db-setup.ts` | Idempotent load into Postgres |
+| `tests/` | Resolution, normalising and database tests |
 
-## Learn More
+## About the data
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Every person in this repository is made up, generated by `scripts/generate-data.js`. Names, emails and phones belong to no one. The gym's contact details on the website are placeholders.
