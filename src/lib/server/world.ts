@@ -1,4 +1,5 @@
 import 'server-only';
+import { cache } from 'react';
 import * as C from '../core';
 import { loadState } from '../store';
 import { db } from './db';
@@ -16,28 +17,27 @@ export interface World {
 }
 
 // Everything the CRM shows is derived from the database on the server. Building it takes a few
-// hundred milliseconds, so each server instance keeps the last build and reuses it while
+// hundred milliseconds, so each server instance keeps the last finished build and reuses it while
 // crm_state.version is unchanged: every write bumps the version, so nobody sees stale data.
-const g = globalThis as unknown as { __occWorld?: World; __occBuilding?: Promise<World> };
+// Within one request the build is shared through React's cache(). It is never shared across
+// requests while unfinished: on serverless hosts a request can end and freeze its pending queries,
+// and a later request waiting on that promise would hang.
+const g = globalThis as unknown as { __occWorld?: World };
 
-export async function getWorld(): Promise<World> {
+export const getWorld = cache(async (): Promise<World> => {
   const sql = db();
   const [{ version }] = await sql`select version from crm_state where id`;
   if (g.__occWorld && g.__occWorld.version === Number(version)) return g.__occWorld;
-  if (g.__occBuilding) { const w = await g.__occBuilding; if (w.version === Number(version)) return w; }
-  g.__occBuilding = (async () => {
-    const L = await loadState(sql);
-    const contacts = C.build(L.rows, L.st);
-    const actions = (await sql`select * from staff_action order by action_id`).map(a => ({
-      action_id: Number(a.action_id), kind: a.kind, target_id: a.target_id == null ? null : Number(a.target_id), detail: a.detail, actor: a.actor,
-      at: new Date(a.at).toISOString(), undone_at: a.undone_at ? new Date(a.undone_at).toISOString() : null, undone_by: a.undone_by,
-    }));
-    const labels: Record<string, string> = {};
-    for (const r of await sql`select source_name, source_row_id, person_key from audit_label`) labels[r.source_name + ':' + r.source_row_id] = r.person_key;
-    const segments = (await sql`select segment_id, name, channel, criteria, why, built_in from segment order by built_in desc, created_at`) as unknown as World['segments'];
-    const w: World = { version: L.version, rows: L.rows, st: L.st, contacts, byId: Object.fromEntries(contacts.map(c => [c.contact_id, c])), actions, labels, segments };
-    g.__occWorld = w;
-    return w;
-  })();
-  try { return await g.__occBuilding; } finally { g.__occBuilding = undefined; }
-}
+  const L = await loadState(sql);
+  const contacts = C.build(L.rows, L.st);
+  const actions = (await sql`select * from staff_action order by action_id`).map(a => ({
+    action_id: Number(a.action_id), kind: a.kind, target_id: a.target_id == null ? null : Number(a.target_id), detail: a.detail, actor: a.actor,
+    at: new Date(a.at).toISOString(), undone_at: a.undone_at ? new Date(a.undone_at).toISOString() : null, undone_by: a.undone_by,
+  }));
+  const labels: Record<string, string> = {};
+  for (const r of await sql`select source_name, source_row_id, person_key from audit_label`) labels[r.source_name + ':' + r.source_row_id] = r.person_key;
+  const segments = (await sql`select segment_id, name, channel, criteria, why, built_in from segment order by built_in desc, created_at`) as unknown as World['segments'];
+  const w: World = { version: L.version, rows: L.rows, st: L.st, contacts, byId: Object.fromEntries(contacts.map(c => [c.contact_id, c])), actions, labels, segments };
+  if (!g.__occWorld || w.version >= g.__occWorld.version) g.__occWorld = w;
+  return w;
+});
