@@ -54,6 +54,38 @@ export default async function Matching() {
   return (
     <>
       <h2>{F.L('How people are matched', 'Cómo se identifica a cada persona')}</h2>
+      <h3 style={{ marginTop: 6 }}>{F.L('Review queue', 'Cola de revisión')} <span className="muted" style={{ fontWeight: 400 }}>· {open.length} {F.L('open', 'abiertos')}, {done.length} {F.L('decided', 'decididos')}</span></h3>
+      <p className="note">{F.L('"Same" merges them into one person, "Different" keeps them apart. Both can be undone.', '"Misma" los fusiona en una persona, "Distintas" los mantiene separados. Ambas se pueden deshacer.')}</p>
+      <div className="scroll"><table className="stack">
+        <colgroup><col style={{ width: '38%' }} /><col style={{ width: '34%' }} /><col style={{ width: '28%' }} /></colgroup>
+        <thead><tr><th>{F.L('Contacts', 'Contactos')}</th><th>{F.L('Why it needs a person', 'Por qué necesita revisión')}</th><th></th></tr></thead>
+        <tbody>
+          {open.concat(done).map(x => {
+            const d = decision(x.review_id);
+            const names = x.contacts.map(y => { const cc = w.byId[C.rootOf(w.st, y)]; return { y, name: cc?.name || String(y) }; });
+            return (
+              <tr key={x.review_id}>
+                <td title={names.map(n => n.name).join(' / ') + (R.pii && x.basis ? ' · ' + x.basis : '')}>{names.map((n, i) => <span key={n.y}>{i > 0 && <span className="muted"> / </span>}<Link href={`/contacts/${n.y}`}>{n.name}</Link></span>)}</td>
+                <td title={F.REASON()[x.reason] || x.reason}>{F.REASON()[x.reason] || x.reason}</td>
+                <td>{x.status === 'open'
+                  ? R.decide && <span className="row" style={{ gap: 6, flexWrap: 'nowrap' }}><ActionButton action={approveReview.bind(null, x.review_id)} label={F.L('Same', 'Misma')} title={F.L('Same person: merge', 'Misma persona: fusionar')} /><ActionButton action={rejectReview.bind(null, x.review_id)} label={F.L('Different', 'Distintas')} title={F.L('Different people: keep apart', 'Personas distintas: separar')} /></span>
+                  : <><span className="b">{F.status(x.status)}</span> {R.decide && d && <ActionButton action={undoAction.bind(null, d.action_id)} label={F.L('Undo', 'Deshacer')} />}</>}
+                </td>
+              </tr>
+            );
+          })}
+          {!w.st.review.length && <tr><td colSpan={3} className="muted">{F.L('Queue empty.', 'Cola vacía.')}</td></tr>}
+        </tbody>
+      </table></div>
+      {R.decide && <>
+        <div className="row" style={{ marginTop: 18 }}>
+          {!decIngested && <ActionButton action={importDecemberBatch} label={F.L('Import December batch (30 rows)', 'Importar lote de diciembre (30 filas)')} />}
+          <ActionButton action={rerunMatching} label={F.L('Run matching again', 'Volver a ejecutar')} />
+        </div>
+        <p className="note">{F.L('Running again over rows that already have a link finds nothing to do, so it never creates duplicates.', 'Volver a ejecutar sobre filas ya enlazadas no hace nada, así que nunca crea duplicados.')}</p>
+      </>}
+      <h3 style={{ marginTop: 30 }}>{F.L('The matching rules', 'Las reglas de emparejamiento')}</h3>
+
       <p><b>{F.L(
         `Of ${F.n(c0.input)} source rows in the first load, ${F.n(c0.p1.rows)} matched on email, ${F.n(c0.p2.rows)} on phone, ${F.n(c0.p3.merged)} contacts were merged on a shared phone, ${F.n(c0.p4.rows)} rows went to review and ${F.n(c0.p5.rows)} stayed on their own.`,
         `De ${F.n(c0.input)} filas de la primera carga, ${F.n(c0.p1.rows)} se unieron por email, ${F.n(c0.p2.rows)} por teléfono, ${F.n(c0.p3.merged)} contactos se fusionaron por teléfono compartido, ${F.n(c0.p4.rows)} filas fueron a revisión y ${F.n(c0.p5.rows)} quedaron solas.`)}</b>{' '}
@@ -70,7 +102,7 @@ export default async function Matching() {
         </table></div>
       </>}
 
-      <h3 style={{ marginTop: 22 }}>{F.L('Accuracy audit', 'Auditoría de precisión')}</h3>
+      <details className="more"><summary>{F.L('Accuracy audit: how often the rules got it right', 'Auditoría: cuántas veces aciertan las reglas')}</summary>
       <p className="note">{F.L('Front-desk staff hand-labelled who wrote each source row. The rules never read that key; it only grades them.', 'Recepción etiquetó a mano quién escribió cada fila. Las reglas nunca leen esa clave; solo sirve para evaluarlas.')}</p>
       <div className="grid g3">
         <div className="card"><div className="muted">{F.L('Contacts mixing two people', 'Contactos que mezclan a dos personas')}</div><div className="big" style={{ marginTop: 6 }}>{rec.over}</div></div>
@@ -82,35 +114,7 @@ export default async function Matching() {
         <tbody>{rec.split.map(x => <tr key={x.pid}><td>{x.pid}</td><td>{x.ids.map((i, k) => <span key={i}>{k > 0 && ', '}<Link href={`/contacts/${i}`}>{i}</Link></span>)}</td><td>{x.inReview ? <span className="b warn">{F.L('in review', 'en revisión')}</span> : <span className="b">{F.L('missed', 'perdido')}</span>}</td><td>{x.why}</td></tr>)}</tbody>
       </table></div></details>
 
-      <h3 style={{ marginTop: 22 }}>{F.L('Review queue', 'Cola de revisión')} <span className="muted" style={{ fontWeight: 400 }}>· {open.length} {F.L('open', 'abiertos')}, {done.length} {F.L('decided', 'decididos')}</span></h3>
-      <p className="note">{F.L('"Same person" merges the contacts; "Different people" keeps them apart for good. Both can be undone.', '"Misma persona" fusiona los contactos; "Personas distintas" los separa para siempre. Ambas se pueden deshacer.')}</p>
-      <div className="scroll"><table className="stack">
-        <thead><tr><th>#</th><th>{F.L('Reason', 'Motivo')}</th><th>{F.L('Contacts', 'Contactos')}</th><th>{F.L('Based on', 'Basado en')}</th><th></th></tr></thead>
-        <tbody>
-          {open.concat(done).map(x => {
-            const d = decision(x.review_id);
-            return (
-              <tr key={x.review_id}>
-                <td>{x.review_id}</td><td>{F.REASON()[x.reason] || x.reason}</td>
-                <td>{x.contacts.map(y => { const cc = w.byId[C.rootOf(w.st, y)]; return <div key={y}><Link href={`/contacts/${y}`}>{y}</Link> <span className="muted">{cc ? (cc.name || '') + (R.pii ? ' · ' + (cc.email || cc.phone || '') : '') : ''}</span></div>; })}</td>
-                <td><code>{R.pii ? x.basis : x.reason === 'name_city' ? x.basis : '•••'}</code></td>
-                <td>{x.status === 'open'
-                  ? R.decide && <span className="row" style={{ gap: 6 }}><ActionButton action={approveReview.bind(null, x.review_id)} label={F.L('Same person', 'Misma persona')} /><ActionButton action={rejectReview.bind(null, x.review_id)} label={F.L('Different people', 'Personas distintas')} /></span>
-                  : <><span className="b">{F.status(x.status)}</span> {R.decide && d && <ActionButton action={undoAction.bind(null, d.action_id)} label={F.L('Undo', 'Deshacer')} />}</>}
-                </td>
-              </tr>
-            );
-          })}
-          {!w.st.review.length && <tr><td colSpan={5} className="muted">{F.L('Queue empty.', 'Cola vacía.')}</td></tr>}
-        </tbody>
-      </table></div>
-      {R.decide && <>
-        <div className="row" style={{ marginTop: 18 }}>
-          {!decIngested && <ActionButton action={importDecemberBatch} label={F.L('Import December batch (30 rows)', 'Importar lote de diciembre (30 filas)')} />}
-          <ActionButton action={rerunMatching} label={F.L('Run matching again', 'Volver a ejecutar')} />
-        </div>
-        <p className="note">{F.L('Running again over rows that already have a link finds nothing to do, so it never creates duplicates.', 'Volver a ejecutar sobre filas ya enlazadas no hace nada, así que nunca crea duplicados.')}</p>
-      </>}
+      </details>
     </>
   );
 }

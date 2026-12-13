@@ -55,8 +55,8 @@ export function SearchBox({ label, initial }: { label: string; initial: string }
   const [v, setV] = useState(initial);
   const t = useRef<ReturnType<typeof setTimeout>>(undefined);
   return (
-    <label className="full">{label}
-      <input type="search" value={v} onChange={e => {
+    <label className="search">
+      <input type="search" placeholder={label} aria-label={label} value={v} onChange={e => {
         const q = e.target.value; setV(q); clearTimeout(t.current);
         t.current = setTimeout(() => { const p = new URLSearchParams(sp.toString()); if (q) p.set('q', q); else p.delete('q'); p.delete('page'); router.replace(`${path}?${p}`, { scroll: false }); }, 250);
       }} />
@@ -82,32 +82,6 @@ export function StackLabels() {
   return null;
 }
 
-/** "Download this page": every table on screen as one Excel workbook, one sheet per table. */
-export function DownloadPage({ label, title, filename, empty, failed }: { label: string; title: string; filename: string; empty: string; failed: string }) {
-  return (
-    <button type="button" title={title} onClick={async () => {
-      const tables = [...document.querySelectorAll<HTMLTableElement>('#view table')];
-      if (!tables.length) { toast(empty); return; }
-      try {
-        const X = await loadXLSX();
-        const wb = X.utils.book_new();
-        const used = new Set<string>();
-        const heads = [...document.querySelectorAll('#view h2,#view h3,#view summary')];
-        tables.forEach((t, i) => {
-          const c = t.cloneNode(true) as HTMLTableElement;
-          c.querySelectorAll('button,input,select').forEach(x => x.remove());
-          const hs = heads.filter(x => x.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_FOLLOWING);
-          let name = ((hs.length ? hs[hs.length - 1].textContent!.split('·')[0] : '') || 'Table ' + (i + 1)).replace(/[\\/?*[\]:]/g, ' ').trim().slice(0, 28) || 'Table';
-          while (used.has(name)) name = name.slice(0, 26) + ' ' + (i + 1);
-          used.add(name);
-          X.utils.book_append_sheet(wb, X.utils.table_to_sheet(c, { raw: true }), name);
-        });
-        X.writeFile(wb, filename);
-      } catch { toast(failed); }
-    }}>{label}</button>
-  );
-}
-
 // SheetJS (0.18.5, write-only use) is vendored in public/vendor and loaded on first download only.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type XLSX = any;
@@ -126,20 +100,72 @@ export function saveText(filename: string, text: string, type = 'text/csv;charse
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }
 
-/** Manager only: every table in the database as one Excel workbook, one sheet per table. */
-export function DownloadDatabase({ label, filename, busy, failed }: { label: string; filename: string; busy: string; failed: string }) {
-  const [pending, setPending] = useState(false);
+/** A small dropdown: a button that opens a panel. Closes on a click outside, on Escape, or after a choice. */
+export function Menu({ label, children, right, active }: { label: React.ReactNode; children: React.ReactNode; right?: boolean; active?: boolean }) {
+  const ref = useRef<HTMLDetailsElement>(null);
+  useEffect(() => {
+    const close = (e: Event) => {
+      const d = ref.current;
+      if (!d?.open) return;
+      if (e instanceof KeyboardEvent ? e.key === 'Escape' : !d.contains(e.target as Node)) d.open = false;
+    };
+    document.addEventListener('click', close);
+    document.addEventListener('keydown', close);
+    return () => { document.removeEventListener('click', close); document.removeEventListener('keydown', close); };
+  }, []);
   return (
-    <button type="button" className="btn" style={{ minHeight: 40, fontSize: 14, padding: '6px 14px', borderColor: '#555' }} disabled={pending} onClick={async () => {
-      setPending(true); toast(busy);
-      try {
-        const [res, X] = await Promise.all([fetch('/api/export/database', { cache: 'no-store' }), loadXLSX()]);
-        if (!res.ok) throw new Error(String(res.status));
-        const data: Record<string, Record<string, unknown>[]> = await res.json();
-        const wb = X.utils.book_new();
-        for (const [name, rows] of Object.entries(data)) X.utils.book_append_sheet(wb, X.utils.json_to_sheet(rows.length ? rows : [{}]), name.slice(0, 31));
-        X.writeFile(wb, filename);
-      } catch { toast(failed); } finally { setPending(false); }
-    }}>{pending ? '…' : label}</button>
+    <details ref={ref} className={`menu${right ? ' right' : ''}${active ? ' on' : ''}`}>
+      <summary>{label}</summary>
+      <div className="pop" onClick={e => { if ((e.target as Element).closest('a,button:not([data-keep])')) ref.current!.open = false; }}>{children}</div>
+    </details>
+  );
+}
+
+/** A page can hand the download menu a full list (e.g. every filtered contact, not only the 25 on screen). */
+type PageRows = { rows: Record<string, unknown>[]; sheet: string; filename: string };
+const W = () => window as unknown as { __occRows?: PageRows };
+export function PageRows(props: PageRows) {
+  useEffect(() => { W().__occRows = props; return () => { if (W().__occRows === props) W().__occRows = undefined; }; }, [props]);
+  return null;
+}
+
+/** The one download control: this page as Excel, and for the manager the whole database. */
+export function DownloadMenu({ label, page, db, filename, empty, busy, failed }: { label: string; page: string; db?: string; filename: string; empty: string; busy: string; failed: string }) {
+  const [pending, setPending] = useState(false);
+  const run = (f: () => Promise<void>) => async () => { setPending(true); try { await f(); } catch { toast(failed); } finally { setPending(false); } };
+  const thisPage = run(async () => {
+    const X = await loadXLSX();
+    const wb = X.utils.book_new();
+    const pr = W().__occRows;
+    if (pr) { X.utils.book_append_sheet(wb, X.utils.json_to_sheet(pr.rows.length ? pr.rows : [{}]), pr.sheet); X.writeFile(wb, pr.filename); return; }
+    const tables = [...document.querySelectorAll<HTMLTableElement>('#view table')];
+    if (!tables.length) { toast(empty); return; }
+    const used = new Set<string>();
+    const heads = [...document.querySelectorAll('#view h2,#view h3,#view summary')];
+    tables.forEach((t, i) => {
+      const c = t.cloneNode(true) as HTMLTableElement;
+      c.querySelectorAll('button,input,select').forEach(x => x.remove());
+      const hs = heads.filter(x => x.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_FOLLOWING);
+      let name = ((hs.length ? hs[hs.length - 1].textContent!.split('·')[0] : '') || 'Table ' + (i + 1)).replace(/[\\/?*[\]:]/g, ' ').trim().slice(0, 28) || 'Table';
+      while (used.has(name)) name = name.slice(0, 26) + ' ' + (i + 1);
+      used.add(name);
+      X.utils.book_append_sheet(wb, X.utils.table_to_sheet(c, { raw: true }), name);
+    });
+    X.writeFile(wb, filename);
+  });
+  const whole = run(async () => {
+    toast(busy);
+    const [res, X] = await Promise.all([fetch('/api/export/database', { cache: 'no-store' }), loadXLSX()]);
+    if (!res.ok) throw new Error(String(res.status));
+    const data: Record<string, Record<string, unknown>[]> = await res.json();
+    const wb = X.utils.book_new();
+    for (const [name, rows] of Object.entries(data)) X.utils.book_append_sheet(wb, X.utils.json_to_sheet(rows.length ? rows : [{}]), name.slice(0, 31));
+    X.writeFile(wb, filename.replace('.xlsx', '-database.xlsx'));
+  });
+  return (
+    <Menu right label={pending ? '…' : label + ' ▾'}>
+      <button type="button" onClick={thisPage}>{page}</button>
+      {db && <button type="button" onClick={whole}>{db}</button>}
+    </Menu>
   );
 }

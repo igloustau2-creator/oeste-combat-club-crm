@@ -107,7 +107,7 @@ export default async function Profile({ params }: PageProps<'/contacts/[id]'>) {
       </ShowMore>
 
       {pii && <>
-        <h3 style={{ marginTop: 26 }}>{F.L('Source rows behind this contact', 'Filas de origen de este contacto')}</h3>
+        <details className="more" style={{ marginTop: 26 }}><summary>{F.L('Source rows behind this contact', 'Filas de origen de este contacto')} ({c.rows.length})</summary>
         <p className="note">{F.L('Each row is stored exactly as it arrived. The link says which rule attached it.', 'Cada fila se guarda tal como llegó. El enlace indica qué regla la asoció.')}</p>
         <ShowMore total={c.rows.length} first={30} more={F.L(`Show all ${c.rows.length}`, `Ver las ${c.rows.length}`)} less={F.L('Show 30', 'Ver 30')}>
           <table className="stack">
@@ -126,6 +126,7 @@ export default async function Profile({ params }: PageProps<'/contacts/[id]'>) {
             </tbody>
           </table>
         </ShowMore>
+        </details>
       </>}
 
       {(merges.length > 0 || reviews.length > 0) && R.decide && <>

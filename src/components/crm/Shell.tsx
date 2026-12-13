@@ -5,7 +5,7 @@ import { fmtr } from '@/lib/crm/format';
 import { ROLES } from '@/lib/roles';
 import { AS_OF } from '@/lib/core';
 import { undoAction } from '@/app/actions';
-import { ActionButton, DownloadDatabase, DownloadPage, LangBar, SignOut } from './client';
+import { ActionButton, DownloadMenu, LangBar, SignOut } from './client';
 import { NavLinks } from './NavLinks';
 import { actionText, UNDOABLE } from './actionText';
 
@@ -16,20 +16,15 @@ export async function Strip() {
   const F = fmtr(lang);
   const w = await getWorld();
   const open = w.st.review.filter(x => x.status === 'open').length;
-  const web = w.rows.filter(r => r.batch === 'website').length;
   const last = [...w.actions].reverse().find(a => UNDOABLE.has(a.kind) && !a.undone_at);
   return (
     <div className="strip">
       <div className="wrap">
-        <span><b>{F.n(w.rows.length)}</b> {F.L('source rows', 'filas de origen')}</span>
-        <span>→ <b>{F.n(w.contacts.length)}</b> {F.L('people', 'personas')}</span>
-        {R.decide && <span><b>{open}</b> {F.L('to review', 'por revisar')}</span>}
-        {web > 0 && <span><b>{web}</b> {F.L('booked online', 'reservas web')}</span>}
+        <span>{F.n(w.contacts.length)} {F.L('people', 'personas')}{R.decide && open > 0 && <> · <b>{open}</b> {F.L('to review', 'por revisar')}</>}</span>
         <span className="sright">
           {R.decide && last && <ActionButton action={undoAction.bind(null, last.action_id)} label={F.L('Undo last', 'Deshacer')} title={actionText(last, F)} />}
-          <DownloadPage label={F.L('Download this page', 'Descargar esta página')} title={F.L('Every table on this screen, as an Excel file', 'Todas las tablas de esta pantalla, en Excel')}
-            filename={`oeste-combat-club-${AS_OF}.xlsx`} empty={F.L('There is no table on this screen.', 'No hay ninguna tabla en esta pantalla.')} failed={F.L('Could not build the workbook.', 'No se pudo generar el libro.')} />
-          {R.export && <DownloadDatabase label={F.L('Download database', 'Descargar base de datos')} filename={`oeste-combat-club-crm-${AS_OF}.xlsx`} busy={F.L('Preparing the workbook…', 'Preparando el libro…')} failed={F.L('Could not build the workbook.', 'No se pudo generar el libro.')} />}
+          <DownloadMenu label={F.L('Download', 'Descargar')} page={F.L('This page (Excel)', 'Esta página (Excel)')} db={R.export ? F.L('Whole database (Excel)', 'Base de datos completa (Excel)') : undefined}
+            filename={`oeste-combat-club-${AS_OF}.xlsx`} empty={F.L('There is no table on this screen.', 'No hay ninguna tabla en esta pantalla.')} busy={F.L('Preparing the workbook…', 'Preparando el libro…')} failed={F.L('Could not build the workbook.', 'No se pudo generar el libro.')} />
           <LangBar lang={lang} />
           <span className="who">{lang === 'es' ? R.es : R.en}</span>
           <SignOut label={F.L('Sign out', 'Salir')} />

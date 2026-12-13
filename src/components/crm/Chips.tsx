@@ -1,7 +1,11 @@
 import Link from 'next/link';
+import { Menu } from './client';
 
-/** Clickable filter bar. Each chip is a link that sets one query parameter, so filters are shareable URLs. */
-export function Chips({ base, params, name, options, value }: { base: string; params: Record<string, string>; name: string; options: [string, string][]; value: string }) {
+/**
+ * One filter as a dropdown: the button shows the current choice, the options appear on click.
+ * Each option is a link that sets one query parameter, so a filtered view is a shareable URL.
+ */
+export function FilterMenu({ base, params, name, label, options, value }: { base: string; params: Record<string, string>; name: string; label: string; options: [string, string][]; value: string }) {
   const href = (v: string) => {
     const p = new URLSearchParams(params);
     if (v) p.set(name, v); else p.delete(name);
@@ -9,11 +13,12 @@ export function Chips({ base, params, name, options, value }: { base: string; pa
     const s = p.toString();
     return s ? `${base}?${s}` : base;
   };
+  const cur = options.find(o => o[0] === value);
   return (
-    <div className="chips" role="group">
+    <Menu active={!!value} label={<>{label}{value && cur ? <>: <b>{cur[1]}</b></> : ''} ▾</>}>
       {options.map(([v, l]) => (
-        <Link key={v} href={href(v)} scroll={false} role="button" aria-pressed={value === v} className="chip">{l}</Link>
+        <Link key={v} href={href(v)} scroll={false} aria-current={value === v ? 'true' : undefined}>{l}</Link>
       ))}
-    </div>
+    </Menu>
   );
 }

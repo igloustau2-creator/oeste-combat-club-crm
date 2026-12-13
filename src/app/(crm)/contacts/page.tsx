@@ -1,10 +1,8 @@
 import Link from 'next/link';
 import * as C from '@/lib/core';
 import { crm } from '@/lib/server/crm';
-import { Chips } from '@/components/crm/Chips';
-import { SearchBox } from '@/components/crm/client';
-import { LifecycleBadge, MiniConsent, SourceBadges } from '@/components/crm/badges';
-import { ContactsDownload } from '@/components/crm/ContactsDownload';
+import { FilterMenu } from '@/components/crm/Chips';
+import { PageRows, SearchBox } from '@/components/crm/client';
 
 export const metadata = { title: 'Contacts · Oeste Combat Club CRM' };
 const PER = 25;
@@ -39,52 +37,63 @@ export default async function Contacts({ searchParams }: PageProps<'/contacts'>)
   const page = Math.min(Math.max(0, parseInt(get('page') || '1', 10) - 1 || 0), pages - 1);
   const shown = list.slice(page * PER, page * PER + PER);
   const pageHref = (n: number) => { const p = new URLSearchParams({ ...params, page: String(n + 1) }); return `/contacts?${p}`; };
-  // what the download contains depends on the role: the coach file has no email, phone, consent or spend
+  // "Download → This page" takes the whole filtered list, with the columns the role may see
   const rows = list.map(c => ({
     contact_id: c.contact_id, name: c.name,
     ...(pii ? { email: c.email, phone: c.phone, consent_email: c.reach_email, consent_whatsapp: c.reach_whatsapp, spend_eur: c.spend } : {}),
     discipline: c.top_discipline, lifecycle: c.lifecycle, classes_90d: c.classes_90d, sources: c.sources.join(' '), last_activity: c.last_activity,
   }));
+  const reach = (c: C.Contact) => [c.reach_email && 'Email', c.reach_whatsapp && 'WhatsApp'].filter(Boolean).join(' · ') || '—';
 
   return (
     <>
-      <div className="row" style={{ justifyContent: 'space-between', marginBottom: 12 }}>
-        <h2 style={{ margin: 0 }}>{F.L('Contacts', 'Contactos')}</h2>
-        <span className="row" style={{ alignItems: 'center' }}>
-          <span className="muted">{F.n(list.length)} {F.L('of', 'de')} {F.n(w.contacts.length)} {F.L('active contacts', 'contactos activos')} ({F.pct(list.length, w.contacts.length)})</span>
-          <ContactsDownload rows={rows} label={F.L('Download this list', 'Descargar esta lista')} sheet={F.L('Contacts', 'Contactos')} />
-        </span>
-      </div>
-      <div className="filters2">
+      <PageRows rows={rows} sheet={F.L('Contacts', 'Contactos')} filename={`oeste-combat-club-contacts-${C.AS_OF}.xlsx`} />
+      <h2>{F.L('Contacts', 'Contactos')}</h2>
+      <div className="toolbar">
         <SearchBox label={pii ? F.L('Search name, email, phone or id', 'Buscar nombre, email, teléfono o id') : F.L('Search name or id', 'Buscar nombre o id')} initial={q} />
-        <div className="frow"><span className="flab">{F.L('Lifecycle', 'Etapa')}</span><Chips base="/contacts" params={params} name="lc" value={lc} options={[['', F.L('All', 'Todas')], ...Object.entries(F.LC())]} /></div>
-        {pii && <div className="frow"><span className="flab">{F.L('Consent', 'Consentimiento')}</span><Chips base="/contacts" params={params} name="cs" value={cs} options={[['', F.L('All', 'Todos')], ['email', 'Email'], ['whatsapp', 'WhatsApp'], ['none', F.L('No channel', 'Sin canal')], ['withdrawn', F.L('Withdrawn', 'Retirado')]]} /></div>}
-        <div className="frow"><span className="flab">{F.L('Show', 'Mostrar')}</span><Chips base="/contacts" params={params} name="src" value={src} options={[['', F.L('Everyone', 'Todos')], ...Object.entries(F.SRC()), ['review', F.L('To review', 'Por revisar')], ['minor', F.L('Minors', 'Menores')]]} /></div>
+        <FilterMenu base="/contacts" params={params} name="lc" value={lc} label={F.L('Stage', 'Etapa')} options={[['', F.L('All stages', 'Todas')], ...Object.entries(F.LC())]} />
+        {pii && <FilterMenu base="/contacts" params={params} name="cs" value={cs} label={F.L('Can message', 'Contactable')} options={[['', F.L('Anyone', 'Todos')], ['email', F.L('By email', 'Por email')], ['whatsapp', F.L('By WhatsApp', 'Por WhatsApp')], ['none', F.L('No channel', 'Sin canal')], ['withdrawn', F.L('Withdrew consent', 'Retiró el consentimiento')]]} />}
+        <FilterMenu base="/contacts" params={params} name="src" value={src} label={F.L('Show', 'Mostrar')} options={[['', F.L('Everyone', 'Todos')], ...Object.entries(F.SRC()).map(([k, v]) => [k, F.L('From ', 'Desde ') + v.toLowerCase()] as [string, string]), ['review', F.L('Waiting for review', 'Pendientes de revisión')], ['minor', F.L('Minors', 'Menores')]]} />
+        {Object.keys(params).length > 0 && <Link href="/contacts" className="clear">{F.L('Clear', 'Quitar filtros')}</Link>}
+        <span className="muted count">{F.n(list.length)} {F.L('of', 'de')} {F.n(w.contacts.length)}</span>
       </div>
       <div className="scroll">
         <table className="stack">
-          <thead><tr><th>ID</th><th>{F.L('Name', 'Nombre')}</th>{pii ? <th>{F.L('Email / phone', 'Email / teléfono')}</th> : <th>{F.L('Discipline', 'Disciplina')}</th>}<th>{F.L('Lifecycle', 'Etapa')}</th>{pii ? <th>{F.L('Consent', 'Consentimiento')}</th> : <th>{F.L('Classes, 90 days', 'Clases, 90 días')}</th>}<th>{F.L('Sources', 'Orígenes')}</th><th>{F.L('Last activity', 'Última actividad')}</th>{pii && <th className="num">{F.L('Spend', 'Gasto')}</th>}</tr></thead>
+          <colgroup>
+            <col style={{ width: '26%' }} />
+            <col style={{ width: pii ? '28%' : '22%' }} />
+            <col style={{ width: '12%' }} />
+            {pii ? <col style={{ width: '14%' }} /> : <col style={{ width: '14%' }} />}
+            <col style={{ width: '12%' }} />
+            {pii && <col style={{ width: '8%' }} />}
+          </colgroup>
+          <thead><tr>
+            <th>{F.L('Name', 'Nombre')}</th>
+            <th>{pii ? F.L('Email or phone', 'Email o teléfono') : F.L('Discipline', 'Disciplina')}</th>
+            <th>{F.L('Stage', 'Etapa')}</th>
+            <th>{pii ? F.L('Can message', 'Contactable') : F.L('Classes, 90 days', 'Clases, 90 días')}</th>
+            <th>{F.L('Last activity', 'Última actividad')}</th>
+            {pii && <th className="num">{F.L('Spend', 'Gasto')}</th>}
+          </tr></thead>
           <tbody>
             {shown.map(c => (
               <tr key={c.contact_id}>
-                <td><Link href={`/contacts/${c.contact_id}`}>{c.contact_id}</Link></td>
-                <td><Link href={`/contacts/${c.contact_id}`} style={{ textDecoration: 'none' }}>{c.name || F.L('No usable name', 'Sin nombre válido')}</Link>{c.in_review && <> <span className="b warn">{F.L('review', 'revisar')}</span></>}{c.is_minor && <> <span className="b">{F.L('minor', 'menor')}</span></>}</td>
-                {pii ? <td>{c.email || c.phone || '—'}</td> : <td>{c.top_discipline || '—'}</td>}
-                <td><LifecycleBadge l={c.lifecycle} F={F} /></td>
-                {pii ? <td><span className="cs"><MiniConsent c={c} ch="email" F={F} /><MiniConsent c={c} ch="whatsapp" F={F} /></span></td> : <td className="num">{c.classes_90d}</td>}
-                <td><SourceBadges sources={c.sources} F={F} /></td>
-                <td>{F.dt(c.last_activity)}</td>
+                <td title={c.name || ''}><Link href={`/contacts/${c.contact_id}`}>{c.name || F.L('No usable name', 'Sin nombre válido')}</Link>{c.in_review && <span className="tag">{F.L('review', 'revisar')}</span>}{c.is_minor && <span className="tag">{F.L('minor', 'menor')}</span>}</td>
+                <td title={pii ? c.email || c.phone || '' : ''}>{pii ? c.email || c.phone || '—' : c.top_discipline || '—'}</td>
+                <td>{F.LC()[c.lifecycle]}</td>
+                <td>{pii ? reach(c) : c.classes_90d}</td>
+                <td>{F.dt((c.last_activity || '').slice(0, 10) || null)}</td>
                 {pii && <td className="num">{c.spend ? F.eur(c.spend) : '—'}</td>}
               </tr>
             ))}
-            {!shown.length && <tr><td colSpan={8} className="empty">{F.L('No contact matches these filters.', 'Ningún contacto cumple estos filtros.')}</td></tr>}
+            {!shown.length && <tr><td colSpan={6} className="empty">{F.L('No contact matches these filters.', 'Ningún contacto cumple estos filtros.')}</td></tr>}
           </tbody>
         </table>
       </div>
-      <div className="row pager" style={{ justifyContent: 'space-between', marginTop: 12, alignItems: 'center' }}>
-        {page > 0 ? <Link href={pageHref(page - 1)} scroll={false}>{F.L('Previous', 'Anterior')}</Link> : <span className="dis">{F.L('Previous', 'Anterior')}</span>}
-        <span className="muted" style={{ border: 0 }}>{F.L('Page', 'Página')} {page + 1} {F.L('of', 'de')} {pages}</span>
-        {page < pages - 1 ? <Link href={pageHref(page + 1)} scroll={false}>{F.L('Next', 'Siguiente')}</Link> : <span className="dis">{F.L('Next', 'Siguiente')}</span>}
+      <div className="pager">
+        {page > 0 ? <Link href={pageHref(page - 1)} scroll={false}>← {F.L('Previous', 'Anterior')}</Link> : <span className="dis">← {F.L('Previous', 'Anterior')}</span>}
+        <span className="muted">{F.L('Page', 'Página')} {page + 1} {F.L('of', 'de')} {pages}</span>
+        {page < pages - 1 ? <Link href={pageHref(page + 1)} scroll={false}>{F.L('Next', 'Siguiente')} →</Link> : <span className="dis">{F.L('Next', 'Siguiente')} →</span>}
       </div>
     </>
   );
