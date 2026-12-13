@@ -7,9 +7,7 @@ import { getWorld } from './world';
 
 /** Everything a CRM page needs: role (checked), language and the derived data. */
 export async function crm(view: ViewKey) {
-  console.log('[crm] ' + view + ' start');
   const [role, lang] = await Promise.all([getRole(), getLang()]);
-  console.log('[crm] ' + view + ' role ' + role);
   if (!role) redirect('/staff');
   const R = ROLES[role];
   const F = fmtr(lang);
