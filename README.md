@@ -1,13 +1,13 @@
 # Oeste Combat Club CRM
 
-One customer record for a martial-arts gym in Pozuelo de Alarcón (Madrid), built from three systems that never agree with each other.
+One customer record for a martial-arts gym in Pozuelo de Alarcón (Madrid), built from five sources that never agree with each other.
 
 **Live site:** https://oeste-combat-club-crm.vercel.app
 The public gym website is the home page. The CRM is behind **Acceso staff** at the bottom: pick a role (manager, front desk or coach). There is no password.
 
 ## Why the gym needs one source of truth
 
-The gym hears about the same person from three places. The front desk bills them, the website takes their trial-class request, and the booking app records every class they book. Each system has its own idea of who they are: a Gmail with dots in one, a mobile with +34 in another, a nickname in the third. Without one record, the gym can't answer simple questions: who stopped coming, who tried a class and never paid, who agreed to be messaged on WhatsApp. It also risks messaging a child or someone who withdrew consent. The CRM mints one contact per person, keeps every raw row untouched, and shows how each row was matched.
+The gym hears about the same person from five places. The front desk bills them and notes walk-ins, the website takes their trial-class request, the booking app records every class they book, and people ask questions on Instagram and Facebook. Each system has its own idea of who they are: a Gmail with dots in one, a mobile with +34 in another, a nickname or an Instagram handle in another. Without one record, the gym can't answer simple questions: who stopped coming, who tried a class and never paid, who agreed to be messaged on WhatsApp. It also risks messaging a child or someone who withdrew consent. The CRM mints one contact per person, keeps every raw row untouched, and shows how each row was matched.
 
 ## What it does
 
@@ -25,7 +25,7 @@ The gym hears about the same person from three places. The front desk bills them
 
 ![Data model](docs/data-model.png)
 
-Raw source tables (`src_billing`, `src_web_leads`, `src_app_bookings`) are never edited. Every row gets one row in `contact_source_link` with the pass that placed it, the method and a score. A merge sets `merged_into` on the losing contact and is logged in `merge_log`, so it can always be undone. The full schema is in [`supabase/schema.sql`](supabase/schema.sql).
+Raw source tables (`src_billing`, `src_web_leads`, `src_app_bookings`, `src_walk_ins`, `src_social_dms`) are never edited. Every row gets one row in `contact_source_link` with the pass that placed it, the method and a score. A merge sets `merged_into` on the losing contact and is logged in `merge_log`, so it can always be undone. The full schema is in [`supabase/schema.sql`](supabase/schema.sql).
 
 ## The identity rule
 
@@ -35,9 +35,11 @@ The passes run in this order on every load. A second run over the same rows chan
 2. **Same phone, different emails** → merged, flagged and undoable.
 3. **No email, same phone** → linked automatically.
 4. **Same name and town, nothing else shared** → sent to the review queue, never merged automatically.
-5. **Nothing matched** → becomes its own contact.
+5. **Nothing matched** → becomes its own contact. Messages from the same Instagram or Facebook account stay together, but a handle never joins anyone else.
 
-On the first load, 3,120 source rows become 269 contacts. Graded against a hand-labelled answer key that the resolver never reads, no contact mixes two people.
+Consent comes only from the web form's boxes, the billing newsletter answer and the walk-in sheet's paper ticks. A social-media message is never consent, even when it includes a phone number.
+
+On the first load, 3,329 source rows become 351 contacts. Graded against a hand-labelled answer key that the resolver never reads, no contact mixes two people.
 
 ## Stack
 
@@ -62,7 +64,7 @@ On Vercel, `DATABASE_URL` is set in the project's environment variables, and eve
 
 | Path | What is there |
 |---|---|
-| `data/` | The three source exports, a late second batch, and the answer key used only for grading |
+| `data/` | The five source exports, a late second batch, and the answer key used only for grading |
 | `src/lib/core/` | Normalising, the five matching passes, derived fields, segments |
 | `src/lib/server/` | Database access and staff actions |
 | `src/app/(site)/` | The public gym website |
